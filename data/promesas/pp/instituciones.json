@@ -1,0 +1,118 @@
+[
+  {
+    "id": "pp-ins-001",
+    "texto": "Derogaremos la Ley de Amnistía y prohibiremos que el derecho de gracia se utilice como contraprestación política para formar o mantener un Gobierno.",
+    "literal": true,
+    "pagina": 25,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "amnistía",
+      "Ley Orgánica 1/2024",
+      "derogación",
+      "indulto"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-ins-002",
+    "texto": "Los jueces y magistrados de todas las categorías elegirán a los doce vocales judiciales del Consejo General del Poder Judicial.",
+    "literal": true,
+    "pagina": 27,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Consejo General del Poder Judicial",
+      "Ley Orgánica del Poder Judicial",
+      "vocales",
+      "elección"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-ins-003",
+    "texto": "Aprobaremos un nuevo Estatuto del Ministerio Fiscal. El fiscal general tendrá un mandato único de cinco años y, como recomienda la Comisión Europea, no cesará con el Gobierno que lo propuso.",
+    "literal": true,
+    "pagina": 26,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Estatuto Orgánico del Ministerio Fiscal",
+      "Fiscal General del Estado",
+      "Ministerio Fiscal",
+      "mandato"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-ins-004",
+    "texto": "Promoveremos las reformas necesarias para que una segunda prórroga consecutiva provoque la disolución de las Cortes y la convocatoria de elecciones.",
+    "literal": true,
+    "pagina": 26,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "prórroga",
+      "Presupuestos Generales del Estado",
+      "disolución",
+      "Ley General Presupuestaria"
+    ],
+    "departamentos": [
+      "Presidencia",
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-ins-005",
+    "texto": "Iniciaremos en los primeros cien días la reforma de RTVE y EFE para recuperar su independencia.",
+    "literal": true,
+    "pagina": 27,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Corporación de Radio y Televisión Española",
+      "RTVE",
+      "Agencia EFE",
+      "radio y televisión de titularidad estatal"
+    ],
+    "departamentos": [
+      "Presidencia",
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-ins-006",
+    "texto": "Restableceremos las penas por malversación.",
+    "literal": true,
+    "pagina": 28,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "malversación",
+      "Código Penal",
+      "Ley Orgánica 10/1995",
+      "corrupción"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

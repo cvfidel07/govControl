@@ -1,0 +1,62 @@
+[
+  {
+    "id": "vox-cam-001",
+    "texto": "Rechazo explícito al acuerdo UE-Mercosur y de todo acuerdo comercial que obligue a nuestros productores a competir en desigualdad de condiciones. Inclusión de cláusulas espejo.",
+    "literal": true,
+    "pagina": 33,
+    "tipo": "resultado",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Mercosur",
+      "acuerdo comercial",
+      "cláusulas espejo",
+      "Unión Europea"
+    ],
+    "departamentos": [
+      "Agricultura",
+      "Economía",
+      "Exteriores"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-cam-002",
+    "texto": "Rechazo frontal a la propuesta de reducción del presupuesto de la PAC. Vinculación del reparto de fondos de la PAC a una nueva variable que prime la despoblación.",
+    "literal": true,
+    "pagina": 34,
+    "tipo": "resultado",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Política Agrícola Común",
+      "PAC",
+      "ayudas directas",
+      "Plan Estratégico",
+      "despoblación"
+    ],
+    "departamentos": [
+      "Agricultura"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-cam-003",
+    "texto": "Endurecimiento de las penas a los incendiarios.",
+    "literal": true,
+    "pagina": 34,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "incendio forestal",
+      "delitos de incendio",
+      "Código Penal",
+      "penas"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

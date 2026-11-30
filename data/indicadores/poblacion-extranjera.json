@@ -1,0 +1,33 @@
+{
+  "nombre": "Población extranjera residente",
+  "tematica": "inmigracion",
+  "descripcion": "Personas de nacionalidad extranjera que residen en España, según la Estadística Continua de Población del INE.",
+  "unidad": "personas",
+  "decimales": 0,
+  "sentido": "neutro",
+  "variacion": "relativa",
+  "fuente": {
+    "nombre": "INE (Estadística Continua de Población)",
+    "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.htm",
+    "api": "ine:ECP701"
+  },
+  "periodicidad": "trimestral",
+  "base": {
+    "valor": 7518237,
+    "periodo": "2026-T4",
+    "publicado": "2026-11-12"
+  },
+  "actual": {
+    "valor": 7518237,
+    "periodo": "2026-T4",
+    "publicado": "2026-11-12"
+  },
+  "historico": [
+    {
+      "valor": 7518237,
+      "periodo": "2026-T4",
+      "publicado": "2026-11-12"
+    }
+  ],
+  "nota": "Población a 1 de octubre de 2026, datos provisionales. Serie INE ECP701 («Total Nacional. Extranjera. Todas las edades. Total»); petición: https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/ECP701?nult=1. Cuenta la nacionalidad, no el lugar de nacimiento: las personas nacidas en el extranjero eran 10.433.091 en la misma fecha. El INE publica cada trimestre y revisa los datos provisionales. El periodo trimestral corresponde a la población a día 1 del trimestre (T4 2026 = 1 de octubre de 2026), como en la API del INE."
+}

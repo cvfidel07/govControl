@@ -1,0 +1,13 @@
+{
+  "nombre": "Vox",
+  "siglas": "Vox",
+  "color": "#5AC035",
+  "logo": "/logos/vox.svg",
+  "fuenteLogo": "https://commons.wikimedia.org/wiki/File:VOX_logo.svg",
+  "programa": {
+    "titulo": "Programa electoral. Elecciones generales 29 de noviembre de 2026. Es sentido común",
+    "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf",
+    "fecha": "2026-11-12",
+    "paginas": 66
+  }
+}

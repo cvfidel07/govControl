@@ -1,0 +1,32 @@
+{
+  "nombre": "Abandono temprano de la educación y la formación",
+  "tematica": "educacion",
+  "descripcion": "Porcentaje de jóvenes de 18 a 24 años que no han completado la segunda etapa de educación secundaria y no siguen estudiando ni formándose.",
+  "unidad": "%",
+  "decimales": 1,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "Ministerio de Educación, FP y Deportes (explotación de la EPA) / Eurostat",
+    "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/estadisticas/laborales/epa.html",
+    "api": "eurostat:edat_lfse_14?geo=ES&sex=T&wstatus=POP&age=Y18-24&unit=PC"
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 12.8,
+    "periodo": "2025",
+    "publicado": "2026-02-12"
+  },
+  "actual": {
+    "valor": 12.8,
+    "periodo": "2025",
+    "publicado": "2026-02-12"
+  },
+  "historico": [
+    {
+      "valor": 12.8,
+      "periodo": "2025",
+      "publicado": "2026-02-12"
+    }
+  ],
+  "nota": "Media anual de los cuatro trimestres de la EPA. La fecha es la de publicación de la nota resumen del Ministerio (año 2025); Eurostat da el mismo valor."
+}

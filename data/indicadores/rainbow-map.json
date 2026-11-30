@@ -1,0 +1,33 @@
+{
+  "nombre": "Rainbow Map (derechos LGTBI)",
+  "tematica": "convivencia",
+  "descripcion": "Grado de protección legal y políticas públicas para las personas LGTBI según ILGA-Europe, en porcentaje.",
+  "unidad": "%",
+  "decimales": 0,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "ILGA-Europe",
+    "url": "https://www.ilga-europe.org/report/rainbow-map-2026/",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 89,
+    "periodo": "2026",
+    "publicado": "2026-05-12"
+  },
+  "actual": {
+    "valor": 89,
+    "periodo": "2026",
+    "publicado": "2026-05-12"
+  },
+  "historico": [
+    {
+      "valor": 89,
+      "periodo": "2026",
+      "publicado": "2026-05-12"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Rainbow Map 2026: España obtiene un 89 % y ocupa el primer puesto de 49 países europeos. Mide leyes y políticas, no la situación social. Sin API: se actualiza a mano con cada edición, que se publica en mayo."
+}

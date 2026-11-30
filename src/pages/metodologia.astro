@@ -1,0 +1,341 @@
+---
+import Base from '../layouts/Base.astro';
+import { gobierno, indicadoresPorTematica, partidos, promesasPorPartido, resumenPartido } from '../datos';
+import { NOMBRE_WEB, REPO_URL, pesoEnTramite } from '../config/site';
+import { ESTADOS } from '../lib/estados';
+import { fecha, periodo } from '../lib/formato';
+
+const indicadores = indicadoresPorTematica.flatMap((g) => g.indicadores);
+const conApi = indicadores.filter((i) => i.fuente.api).length;
+---
+
+<Base title="Metodología" description={`Cómo se seleccionan y evalúan las promesas y los indicadores de ${NOMBRE_WEB}.`}>
+  <article class="contenedor metodologia">
+    <p class="antetitulo">Metodología</p>
+    <h1>Cómo se hace {NOMBRE_WEB}</h1>
+    <p class="entradilla">
+      {NOMBRE_WEB} sigue al Gobierno de España salido de las elecciones generales del {fecha(gobierno.elecciones)}: qué
+      prometieron los partidos que lo forman, qué han cumplido según el Boletín Oficial del Estado y cómo evoluciona el
+      país frente a su situación de partida. Esta página explica cada criterio para que cualquiera pueda comprobarlo.
+    </p>
+
+    <nav class="indice" aria-label="En esta página">
+      <ol>
+        <li><a href="#principios">Principios</a></li>
+        <li><a href="#promesas">Promesas</a></li>
+        <li><a href="#indicadores">Indicadores</a></li>
+        <li><a href="#actualizacion">Actualización semanal</a></li>
+        <li><a href="#fuentes">Fuentes y código</a></li>
+      </ol>
+    </nav>
+
+    <section id="principios">
+      <h2>Principios</h2>
+      <ul>
+        <li><strong>El mismo criterio para todos los partidos.</strong> Las mismas reglas de selección, de estado y de cálculo del porcentaje.</li>
+        <li><strong>Sin opinión.</strong> Las promesas se citan de forma literal o con un resumen fiel, junto a la página del programa. Los textos describen, no valoran.</li>
+        <li><strong>Todo con fuente.</strong> Ninguna promesa sin página del programa, ninguna promesa cumplida sin prueba y ningún indicador sin fuente y periodo.</li>
+        <li><strong>Revisión humana a posteriori.</strong> La revisión semanal se publica sola si pasa la validación automática. Una persona la revisa después y corrige los errores en público, en el historial del repositorio.</li>
+        <li><strong>Correlación no es causalidad.</strong> Los indicadores muestran cómo evoluciona el país durante el mandato, no que el Gobierno sea el único responsable.</li>
+        <li><strong>Independencia.</strong> {NOMBRE_WEB} no está afiliada a ningún partido, institución ni medio.</li>
+      </ul>
+    </section>
+
+    <section id="promesas">
+      <h2>Promesas</h2>
+      <h3>De dónde salen</h3>
+      <p>Del programa electoral oficial de cada partido para las elecciones del {fecha(gobierno.elecciones)}:</p>
+      <ul>
+        {
+          partidos.map((p) => {
+            const r = resumenPartido(p.id);
+            return (
+              <li>
+                <strong>{p.nombre}:</strong> <a href={p.programa.url} rel="external">{p.programa.titulo}</a> (
+                {fecha(p.programa.fecha)}
+                {p.programa.paginas && <>, {p.programa.paginas} páginas</>}). {r.total} promesas en{' '}
+                {promesasPorPartido.get(p.id)?.length ?? 0} temáticas.
+              </li>
+            );
+          })
+        }
+      </ul>
+
+      <h3>Qué cuenta como promesa</h3>
+      <ol>
+        <li>
+          <strong>Solo lo verificable.</strong> Una medida entra si se puede comprobar con una norma o un acto del BOE, con
+          los Presupuestos o con un dato oficial: «bajar el IVA de la luz al 5 %» sí; «impulsar la prosperidad» no.
+        </li>
+        <li>
+          <strong>Las más relevantes.</strong> De todas las medidas verificables se publican entre 40 y 60 por partido. Se
+          eligen por este orden: su peso en la campaña y en el debate público, su impacto (alcance estatal y número de
+          personas afectadas) y su concreción (una ley, una cifra o un plazo que se puedan comprobar sin ambigüedad).
+        </li>
+        <li>
+          <strong>Sin duplicados.</strong> Si dos medidas del mismo partido dicen lo mismo, se publica una. Las que
+          coinciden en los dos programas se registran en cada partido por separado.
+        </li>
+        <li>
+          <strong>Reparto por temáticas</strong> según el peso de cada bloque en el programa.
+        </li>
+      </ol>
+      <p>
+        Las medidas verificables que no se han seleccionado están listadas, con su página y el motivo, en el repositorio:
+        <a href={`${REPO_URL}/blob/main/docs/promesas-descartadas-pp.md`}>PP</a> y
+        <a href={`${REPO_URL}/blob/main/docs/promesas-descartadas-vox.md`}>Vox</a>.
+      </p>
+      <p>Cada promesa tiene un tipo:</p>
+      <ul>
+        <li><strong>Normativa:</strong> se cumple con una norma o un acto publicado en el BOE.</li>
+        <li><strong>Presupuestaria:</strong> depende de los Presupuestos Generales del Estado (que también salen en el BOE).</li>
+        <li><strong>De resultado:</strong> un objetivo medible, como una cifra de paro. Se comprueba con un dato oficial o una noticia.</li>
+      </ul>
+
+      <h3>Estados</h3>
+      <dl class="estados">
+        <dt><span class="estado estado--pendiente"><span class="estado__icono" aria-hidden="true">{ESTADOS.pendiente.icono}</span>{ESTADOS.pendiente.nombre}</span></dt>
+        <dd>No hay ninguna medida publicada.</dd>
+        <dt><span class="estado estado--en-tramite"><span class="estado__icono" aria-hidden="true">{ESTADOS['en-tramite'].icono}</span>{ESTADOS['en-tramite'].nombre}</span></dt>
+        <dd>Hay un primer paso real en el BOE (un anteproyecto, una norma que cumple solo una parte, una convocatoria…), pero no se cumple aún.</dd>
+        <dt><span class="estado estado--cumplida"><span class="estado__icono" aria-hidden="true">{ESTADOS.cumplida.icono}</span>{ESTADOS.cumplida.nombre}</span></dt>
+        <dd>Una o varias disposiciones la cumplen por completo, en su alcance y sus cifras. Las promesas normativas y presupuestarias solo se dan por cumplidas con el BOE; las de resultado, con un dato oficial o una noticia.</dd>
+        <dt><span class="estado estado--incumplida"><span class="estado__icono" aria-hidden="true">{ESTADOS.incumplida.icono}</span>{ESTADOS.incumplida.nombre}</span></dt>
+        <dd>Se ha hecho lo contrario o ya es imposible cumplirla. Solo se marca a mano y con justificación.</dd>
+      </dl>
+
+      <h3>Porcentaje de cumplimiento</h3>
+      <p class="formula cifra">% cumplidas = promesas cumplidas{pesoEnTramite > 0 && <> + {pesoEnTramite} × en trámite</>} / promesas totales del partido</p>
+      <p>
+        Se redondea a entero y se calcula de forma automática, nunca a mano. Las promesas totales incluyen las incumplidas.
+        {pesoEnTramite === 0 && ' Las promesas en trámite no suman: el porcentaje solo cuenta las cumplidas.'} El desglose por
+        estados aparece al pasar el ratón por el medidor de cada partido.
+      </p>
+    </section>
+
+    <section id="indicadores">
+      <h2>Indicadores</h2>
+      <p>
+        {indicadores.length} indicadores de fuentes oficiales e índices internacionales, agrupados en {indicadoresPorTematica.length}{' '}
+        temáticas. Se comparan los mismos indicadores antes y después: la selección no cambia durante el mandato.
+      </p>
+      <ul>
+        <li>
+          <strong>Valor base:</strong> el último dato publicado a {fecha(gobierno.fechaBase)}, el día siguiente a las
+          elecciones. Es una referencia fija: no se cambia nunca, y la validación automática rechaza cualquier cambio.
+        </li>
+        <li><strong>Valor actual:</strong> el último dato publicado. Ambos muestran el periodo al que se refieren.</li>
+        <li>
+          <strong>Variación:</strong> en puntos porcentuales si el indicador es un porcentaje, en puestos si es una
+          clasificación y en % de cambio si es una cantidad (personas, euros). Se marca como mejora o empeora según el
+          sentido del indicador; algunos, como la población extranjera o el precio de la vivienda, son neutros y no se
+          valoran.
+        </li>
+        <li>
+          <strong>Actualización:</strong> {conApi} indicadores se actualizan solos cada semana desde la API de su fuente.
+          El resto, sobre todo índices anuales, se actualiza a mano cuando sale la nueva edición: la revisión semanal avisa
+          cuando toca comprobarlos.
+        </li>
+      </ul>
+
+      <div class="tabla-envoltorio">
+        <table class="tabla-fuentes">
+          <caption class="solo-lectores">Fuente de cada indicador</caption>
+          <thead>
+            <tr>
+              <th scope="col">Indicador</th>
+              <th scope="col">Fuente</th>
+              <th scope="col">Periodicidad</th>
+              <th scope="col">Base</th>
+              <th scope="col">Actualización</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              indicadores.map((i) => (
+                <tr>
+                  <th scope="row">{i.nombre}</th>
+                  <td>
+                    <a href={i.fuente.url} rel="external">
+                      {i.fuente.nombre}
+                    </a>
+                  </td>
+                  <td>{i.periodicidad}</td>
+                  <td class="cifra">{periodo(i.base.periodo)}</td>
+                  <td>{i.fuente.api ? 'automática' : 'a mano'}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="actualizacion">
+      <h2>Actualización semanal</h2>
+      <p>Cada sábado por la mañana, de forma automática:</p>
+      <ol>
+        <li>Se descargan los sumarios del BOE de la semana (secciones I, III y V.B) desde su API de datos abiertos.</li>
+        <li>
+          Un algoritmo descarta lo que no tiene relación con ninguna promesa abierta, por palabras clave y ministerio, y deja
+          las candidatas.
+        </li>
+        <li>
+          Un modelo de inteligencia artificial (Claude, de Anthropic) lee el texto de cada candidata frente a las promesas,
+          con unos <a href={`${REPO_URL}/blob/main/docs/criterios-analisis.md`}>criterios publicados</a>, y propone
+          coincidencias con su justificación, una cita literal y un grado de confianza.
+        </li>
+        <li>
+          Solo se aplican de forma automática las propuestas con confianza suficiente: «cumplida» con confianza alta y «en
+          trámite» con confianza alta o media. Nunca se marca una promesa como incumplida ni se deshace un «cumplida» de forma
+          automática.
+        </li>
+        <li>Se consultan las APIs de los indicadores y se incorporan los datos nuevos.</li>
+        <li>
+          Todo llega como una pull request pública con un resumen legible. Si pasa la validación, se publica. Después, una
+          persona la revisa y corrige lo que haga falta con otra pull request.
+        </li>
+      </ol>
+      <p>
+        Cada revisión deja un informe en <a href={`${REPO_URL}/tree/main/data/revisiones`}>data/revisiones</a> con las
+        disposiciones analizadas, las propuestas (aplicadas o no) y los avisos.
+      </p>
+    </section>
+
+    <section id="fuentes">
+      <h2>Fuentes y código</h2>
+      <ul>
+        <li>
+          Todo el código, los datos y el historial de cambios están en <a href={REPO_URL}>GitHub</a>, con licencia MIT.
+          Cualquiera puede proponer una corrección con una pull request o avisar de un error con una incidencia.
+        </li>
+        <li>
+          Logos de los partidos:
+          {
+            partidos.map((p, i) => (
+              <>
+                {i > 0 && ', '}
+                {p.fuenteLogo ? <a href={p.fuenteLogo} rel="external">{p.siglas}</a> : p.siglas}
+              </>
+            ))
+          }{' '}
+          (Wikimedia Commons). Son marcas de sus titulares y se usan solo con fines informativos.
+        </li>
+      </ul>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .metodologia {
+    max-width: 780px;
+    padding-block: 36px 0;
+  }
+
+  h1 {
+    margin: 6px 0 12px;
+    font-size: 2.4rem;
+  }
+
+  .entradilla {
+    margin: 0 0 24px;
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    line-height: 1.5;
+  }
+
+  h2 {
+    margin: 40px 0 12px;
+    padding-top: 10px;
+    border-top: 3px solid var(--rule-strong);
+    font-size: 1.6rem;
+  }
+
+  h3 {
+    margin: 24px 0 8px;
+    font-size: 1.15rem;
+  }
+
+  li + li {
+    margin-top: 6px;
+  }
+
+  section {
+    scroll-margin-top: 56px;
+  }
+
+  .indice {
+    padding: 10px 16px;
+    border-block: 1px solid var(--rule);
+    font-size: 0.9rem;
+  }
+
+  .indice ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .indice li + li {
+    margin-top: 0;
+  }
+
+  .estados {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 16px;
+  }
+
+  .estados dd {
+    margin: 0;
+  }
+
+  .formula {
+    padding: 10px 14px;
+    border-left: 3px solid var(--rule-strong);
+    background: var(--surface-2);
+  }
+
+  .tabla-envoltorio {
+    overflow-x: auto;
+  }
+
+  .tabla-fuentes {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+
+  .tabla-fuentes th,
+  .tabla-fuentes td {
+    padding: 6px 10px 6px 0;
+    border-bottom: 1px solid var(--rule);
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .tabla-fuentes thead th {
+    border-bottom-color: var(--rule-strong);
+    color: var(--text-muted);
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .tabla-fuentes tbody th {
+    font-weight: 600;
+  }
+
+  @media (max-width: 640px) {
+    h1 {
+      font-size: 1.8rem;
+    }
+
+    .estados {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

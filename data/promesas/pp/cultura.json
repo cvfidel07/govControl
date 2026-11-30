@@ -1,0 +1,41 @@
+[
+  {
+    "id": "pp-cul-001",
+    "texto": "Derogaremos la Ley de Memoria Democrática y aprobaremos una Ley de Concordia.",
+    "literal": true,
+    "pagina": 37,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "memoria democrática",
+      "Ley 20/2022",
+      "concordia",
+      "derogación"
+    ],
+    "departamentos": [
+      "Presidencia",
+      "Memoria Democrática"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-cul-002",
+    "texto": "Recuperaremos el respeto y la promoción de las expresiones que mejor combinan tradición y futuro, empezando por la restitución del Premio Nacional de Tauromaquia",
+    "literal": true,
+    "pagina": 38,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Premio Nacional de Tauromaquia",
+      "tauromaquia",
+      "Premios Nacionales",
+      "cultura"
+    ],
+    "departamentos": [
+      "Cultura"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

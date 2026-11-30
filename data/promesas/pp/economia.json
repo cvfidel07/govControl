@@ -1,0 +1,119 @@
+[
+  {
+    "id": "pp-eco-001",
+    "texto": "Quien cobre el salario mínimo no pagará IRPF: por ley, el umbral subirá automáticamente cada vez que suba el SMI, para que ningún Gobierno pueda volver a cobrar impuestos a quien menos gana por el simple hecho de no tocar una cifra.",
+    "literal": true,
+    "pagina": 47,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "IRPF",
+      "Impuesto sobre la Renta de las Personas Físicas",
+      "salario mínimo",
+      "mínimo exento",
+      "rendimientos del trabajo"
+    ],
+    "departamentos": [
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-eco-002",
+    "texto": "Deflactaremos la tarifa y actualizaremos los principales parámetros del impuesto para impedir que la inflación vuelva a utilizarse como una subida encubierta de impuestos.",
+    "literal": true,
+    "pagina": 47,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "deflactación",
+      "tarifa",
+      "IRPF",
+      "Impuesto sobre la Renta de las Personas Físicas"
+    ],
+    "departamentos": [
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-eco-003",
+    "texto": "Reduciremos el IRPF de los trabajadores y autónomos de 18 a 35 años durante los cuatro primeros años en que paguen IRPF. La reducción será del 100% el primer año, del 75% el segundo, del 50% el tercero y del 25% el cuarto.",
+    "literal": true,
+    "pagina": 47,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "IRPF",
+      "jóvenes",
+      "reducción",
+      "Impuesto sobre la Renta de las Personas Físicas"
+    ],
+    "departamentos": [
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-eco-004",
+    "texto": "Mientras persista la actual crisis de inflación y de poder adquisitivo, aplicaremos un IVA del 0% a los alimentos básicos, incluidos la carne, el pescado y las conservas.",
+    "literal": true,
+    "pagina": 47,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "IVA",
+      "Impuesto sobre el Valor Añadido",
+      "alimentos",
+      "tipo impositivo"
+    ],
+    "departamentos": [
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-eco-005",
+    "texto": "Si eres autónomo y facturas menos de 85.000 euros, no tendrás que cobrar ni declarar el IVA.",
+    "literal": true,
+    "pagina": 46,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "IVA",
+      "Impuesto sobre el Valor Añadido",
+      "franquicia",
+      "autónomos",
+      "régimen especial"
+    ],
+    "departamentos": [
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-eco-006",
+    "texto": "Habrá menos ministerios, altos cargos y asesores.",
+    "literal": true,
+    "pagina": 13,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "reestructuración",
+      "departamentos ministeriales",
+      "estructura orgánica básica",
+      "altos cargos"
+    ],
+    "departamentos": [
+      "Presidencia",
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

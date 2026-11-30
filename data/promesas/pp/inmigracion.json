@@ -1,0 +1,121 @@
+[
+  {
+    "id": "pp-inm-001",
+    "texto": "Reformaremos la Ley de Extranjería para prohibir las regularizaciones masivas e indiscriminadas y para que el arraigo sea un reconocimiento individual excepcional, no una vía generalizada de regularización.",
+    "literal": true,
+    "pagina": 19,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "extranjería",
+      "arraigo",
+      "regularización",
+      "Ley Orgánica 4/2000"
+    ],
+    "departamentos": [
+      "Inclusión",
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-inm-002",
+    "texto": "Quien quiera renovar su residencia temporal en el régimen general deberá firmar un compromiso de integración. Será obligatorio aprender español, conocer la Constitución y los valores de la Unión Europea y, cuando corresponda, formarse para el empleo.",
+    "literal": true,
+    "pagina": 19,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "compromiso de integración",
+      "residencia temporal",
+      "extranjería",
+      "renovación"
+    ],
+    "departamentos": [
+      "Inclusión",
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-inm-003",
+    "texto": "Prohibiremos el uso del burka y el niqab en los espacios públicos.",
+    "literal": true,
+    "pagina": 19,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "burka",
+      "niqab",
+      "espacios públicos",
+      "ocultación del rostro"
+    ],
+    "departamentos": [
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-inm-004",
+    "texto": "La expulsión será la regla para los extranjeros condenados por delitos sexuales, delitos de sangre y multirreincidencia.",
+    "literal": true,
+    "pagina": 19,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "expulsión",
+      "extranjeros",
+      "Código Penal",
+      "extranjería"
+    ],
+    "departamentos": [
+      "Interior",
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-inm-005",
+    "texto": "Estableceremos criterios de prioridad en el acceso a determinadas ayudas, prestaciones y recursos públicos para procurar la asignación prioritaria a quienes mantengan un arraigo real, duradero y verificable con España.",
+    "literal": true,
+    "pagina": 32,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "prioridad",
+      "arraigo",
+      "prestaciones",
+      "ayudas",
+      "empadronamiento"
+    ],
+    "departamentos": [
+      "Inclusión",
+      "Derechos Sociales"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-inm-006",
+    "texto": "Aprobaremos una nueva Ley de Nacionalidad que refuerce las condiciones de acceso: residencia legal y continuada, conocimiento suficiente del español, de nuestra historia, instituciones, cultura y valores constitucionales, buena conducta cívica, ausencia de antecedentes penales y cumplimiento de las obligaciones tributarias y con la Seguridad Social.",
+    "literal": true,
+    "pagina": 39,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "nacionalidad",
+      "Código Civil",
+      "adquisición de la nacionalidad",
+      "residencia"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

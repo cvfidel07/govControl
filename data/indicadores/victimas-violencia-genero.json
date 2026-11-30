@@ -1,0 +1,34 @@
+{
+  "nombre": "Víctimas mortales por violencia de género",
+  "tematica": "convivencia",
+  "descripcion": "Mujeres asesinadas por sus parejas o exparejas en España durante el año, según la Delegación del Gobierno contra la Violencia de Género.",
+  "unidad": "víctimas",
+  "decimales": 0,
+  "sentido": "baja-mejor",
+  "variacion": "relativa",
+  "fuente": {
+    "nombre": "Delegación del Gobierno contra la Violencia de Género (Ministerio de Igualdad)",
+    "url": "https://violenciagenero.igualdad.gob.es/wp-content/uploads/VMMortales_2025_Act_2026_04_23.pdf",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 48,
+    "periodo": "2025",
+    "publicado": "2026-04-23"
+  },
+  "actual": {
+    "valor": 48,
+    "periodo": "2025",
+    "publicado": "2026-04-23"
+  },
+  "historico": [
+    {
+      "valor": 48,
+      "periodo": "2025",
+      "publicado": "2026-04-23"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Total del año completo 2025 (no el acumulado parcial de 2026), según la ficha estadística de 2025 actualizada el 23 de abril de 2026. Datos provisionales: a esa fecha seguían 2 casos de 2025 en investigación, así que la cifra puede revisarse. Sin API: se actualiza a mano con la ficha estadística, que la Delegación renueva cada vez que confirma un caso; el total del año se cierra en el boletín de diciembre, publicado en enero."
+}

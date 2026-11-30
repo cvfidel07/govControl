@@ -1,0 +1,31 @@
+{
+  "nombre": "Esperanza de vida al nacer",
+  "tematica": "sanidad",
+  "descripcion": "Años que viviría de media una persona nacida ese año si se mantuviera la mortalidad observada.",
+  "unidad": "años",
+  "decimales": 2,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "INE, Indicadores Demográficos Básicos",
+    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=1414",
+    "api": "ine:IDB53772"
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 84.05,
+    "periodo": "2025",
+    "publicado": "2026-11-18"
+  },
+  "actual": {
+    "valor": 84.05,
+    "periodo": "2025",
+    "publicado": "2026-11-18"
+  },
+  "historico": [
+    {
+      "valor": 84.05,
+      "periodo": "2025",
+      "publicado": "2026-11-18"
+    }
+  ]
+}

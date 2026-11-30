@@ -1,0 +1,32 @@
+{
+  "nombre": "Deuda pública (% del PIB)",
+  "tematica": "economia",
+  "descripcion": "Deuda de las Administraciones Públicas según el Protocolo de Déficit Excesivo, en porcentaje del PIB.",
+  "unidad": "%",
+  "decimales": 1,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "Banco de España",
+    "url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be1105.csv",
+    "api": "bde:DTNPDE2010_P0000P_PS_APU"
+  },
+  "periodicidad": "trimestral",
+  "base": {
+    "valor": 101.4,
+    "periodo": "2026-T2",
+    "publicado": "2026-11-12"
+  },
+  "actual": {
+    "valor": 101.4,
+    "periodo": "2026-T2",
+    "publicado": "2026-11-12"
+  },
+  "historico": [
+    {
+      "valor": 101.4,
+      "periodo": "2026-T2",
+      "publicado": "2026-11-12"
+    }
+  ],
+  "nota": "Boletín Estadístico del Banco de España, cuadro 11.5. El Banco de España no da la fecha de publicación en su API; se usa la fecha de difusión del mismo dato en Eurostat (gov_10q_ggdebt, 101,4 % en 2026-Q2), que es la que se pudo verificar."
+}

@@ -1,0 +1,34 @@
+{
+  "nombre": "Delitos e incidentes de odio registrados",
+  "tematica": "seguridad",
+  "descripcion": "Infracciones penales e incidentes de odio conocidos por las Fuerzas y Cuerpos de Seguridad en España durante el año.",
+  "unidad": "hechos",
+  "decimales": 0,
+  "sentido": "baja-mejor",
+  "variacion": "relativa",
+  "fuente": {
+    "nombre": "Ministerio del Interior (Informe sobre la evolución de los delitos de odio en España)",
+    "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Los-delitos-e-incidentes-de-odio-aumentaron-un-236-por-ciento-en-2025-y-registraron-la-mayor-cifra-de-la-serie-historica/",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 2417,
+    "periodo": "2025",
+    "publicado": "2026-06-03"
+  },
+  "actual": {
+    "valor": 2417,
+    "periodo": "2025",
+    "publicado": "2026-06-03"
+  },
+  "historico": [
+    {
+      "valor": 2417,
+      "periodo": "2025",
+      "publicado": "2026-06-03"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Total de 2025 según el «Informe sobre la evolución de los delitos e incidentes de odio en España 2025» (+23,6 % sobre 2024, la cifra más alta de la serie iniciada en 2014). Cuenta hechos conocidos por la policía, así que también depende de cuántos se denuncian. Sin API: se actualiza a mano con el informe anual, que Interior publica entre junio y julio."
+}

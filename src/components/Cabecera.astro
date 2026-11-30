@@ -1,0 +1,158 @@
+---
+// Cabecera tipo mancheta: nombre de la web, medidores de los partidos, última revisión y tema.
+import { partidos, ultimaRevision, gobierno } from '../datos';
+import { NOMBRE_WEB } from '../config/site';
+import { fecha } from '../lib/formato';
+import MedidorPartido from './MedidorPartido.astro';
+---
+
+<header class="cabecera">
+  <div class="contenedor cabecera__fila">
+    <div class="cabecera__marca">
+      <a href="/" class="cabecera__nombre">{NOMBRE_WEB}</a>
+      <p class="cabecera__lema">Seguimiento del Gobierno de España tras las elecciones del {fecha(gobierno.elecciones)}</p>
+    </div>
+    <div class="cabecera__medidores" aria-label="Promesas cumplidas por partido">
+      {partidos.map((p) => <MedidorPartido partido={p} />)}
+    </div>
+  </div>
+  <nav class="navegacion" aria-label="Secciones">
+    <div class="contenedor navegacion__fila">
+      <ul>
+        <li><a href="/#promesas">Promesas</a></li>
+        <li><a href="/#indicadores">Indicadores</a></li>
+        <li><a href="/metodologia/">Metodología</a></li>
+      </ul>
+      <div class="navegacion__extra">
+        <span class="atenuado navegacion__revision">
+          {ultimaRevision ? <>Revisado el {fecha(ultimaRevision.fecha)}</> : <>Datos a {fecha(gobierno.fechaBase)}</>}
+        </span>
+        <button type="button" class="boton boton--tema" data-cambiar-tema aria-label="Cambiar entre modo claro y oscuro">
+          <svg class="icono-sol" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+            <path
+              d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"></path>
+          </svg>
+          <svg class="icono-luna" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<style>
+  .cabecera {
+    border-bottom: 1px solid var(--rule);
+    background: var(--bg);
+  }
+
+  .cabecera__fila {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+    padding-block: 18px 14px;
+  }
+
+  .cabecera__nombre {
+    font-family: var(--font-serif);
+    font-size: 2.1rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    text-decoration: none;
+  }
+
+  .cabecera__lema {
+    margin: 6px 0 0;
+    color: var(--text-muted);
+    font-family: var(--font-serif);
+    font-size: 0.95rem;
+    font-style: italic;
+  }
+
+  .cabecera__medidores {
+    display: flex;
+    gap: 12px;
+  }
+
+  .navegacion {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    border-top: 1px solid var(--rule-strong);
+    background: var(--bg);
+  }
+
+  .navegacion__fila {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 44px;
+  }
+
+  .navegacion ul {
+    display: flex;
+    gap: 22px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .navegacion a {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .navegacion a:hover {
+    text-decoration: underline;
+  }
+
+  .navegacion__extra {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.8rem;
+  }
+
+  .boton--tema {
+    padding: 5px 8px;
+  }
+
+  :global([data-theme='light']) .icono-luna,
+  :global([data-theme='dark']) .icono-sol {
+    display: none;
+  }
+
+  @media (max-width: 640px) {
+    .cabecera__fila {
+      padding-block: 12px 10px;
+    }
+
+    .cabecera__nombre {
+      font-size: 1.6rem;
+    }
+
+    .cabecera__lema {
+      display: none;
+    }
+
+    .navegacion ul {
+      gap: 14px;
+    }
+
+    .navegacion__revision {
+      display: none;
+    }
+  }
+</style>

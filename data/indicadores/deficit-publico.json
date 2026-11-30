@@ -1,0 +1,33 @@
+{
+  "nombre": "Déficit público (% del PIB)",
+  "tematica": "economia",
+  "descripcion": "Déficit de las Administraciones Públicas en el año, en porcentaje del PIB.",
+  "unidad": "%",
+  "decimales": 1,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "Eurostat (notificación PDE, datos de la IGAE)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+    "api": "eurostat:gov_10dd_edpt1?geo=ES&unit=PC_GDP&sector=S13&na_item=B9",
+    "factor": -1
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 2.4,
+    "periodo": "2025",
+    "publicado": "2026-10-21"
+  },
+  "actual": {
+    "valor": 2.4,
+    "periodo": "2025",
+    "publicado": "2026-10-21"
+  },
+  "historico": [
+    {
+      "valor": 2.4,
+      "periodo": "2025",
+      "publicado": "2026-10-21"
+    }
+  ],
+  "nota": "El valor es el déficit en positivo: Eurostat publica la capacidad (+) o necesidad (−) de financiación (B9), que para 2025 es −2,4. Al actualizar, hay que cambiar el signo del dato de la API. Fecha de publicación: notificación PDE de octubre de 2026."
+}

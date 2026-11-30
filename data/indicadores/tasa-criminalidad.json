@@ -1,0 +1,33 @@
+{
+  "nombre": "Tasa de criminalidad convencional",
+  "tematica": "seguridad",
+  "descripcion": "Delitos convencionales (todos los no cometidos por medios informáticos) registrados por cada 1.000 habitantes, según el Balance de Criminalidad del Ministerio del Interior.",
+  "unidad": "por 1.000 hab.",
+  "decimales": 1,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "Ministerio del Interior (Balance de Criminalidad)",
+    "url": "https://estadisticasdecriminalidad.ses.mir.es/publico/portalestadistico/dam/jcr:23d540f0-d4aa-40a9-a3c4-6378b6f3e017/Balance%20de%20Criminalidad%20Segundo%20Trimestre%202026.pdf",
+    "api": null
+  },
+  "periodicidad": "trimestral",
+  "base": {
+    "valor": 40.5,
+    "periodo": "2026-T2",
+    "publicado": "2026-09-18"
+  },
+  "actual": {
+    "valor": 40.5,
+    "periodo": "2026-T2",
+    "publicado": "2026-09-18"
+  },
+  "historico": [
+    {
+      "valor": 40.5,
+      "periodo": "2026-T2",
+      "publicado": "2026-09-18"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Tasa que publica el Balance de Criminalidad del segundo trimestre de 2026 (acumulado de enero a junio, 1.217.476 infracciones penales en total). Es la tasa de criminalidad convencional: la cibercriminalidad se publica aparte (10,0 por 1.000 habitantes en el mismo balance) y no está incluida. La fecha de publicación es aproximada: el PDF está fechado el 14 de septiembre de 2026 y la difusión pública es del 18. Sin API: se actualiza a mano con cada balance trimestral, que sale unos dos meses y medio después del cierre del trimestre (el del tercer trimestre suele salir en diciembre)."
+}

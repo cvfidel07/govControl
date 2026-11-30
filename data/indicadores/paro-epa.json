@@ -1,0 +1,32 @@
+{
+  "nombre": "Tasa de paro (EPA)",
+  "tematica": "empleo",
+  "descripcion": "Porcentaje de la población activa que está en paro, según la Encuesta de Población Activa.",
+  "unidad": "%",
+  "decimales": 2,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "INE (EPA)",
+    "url": "https://www.ine.es/consul/serie.do?s=EPA452434",
+    "api": "ine:EPA452434"
+  },
+  "periodicidad": "trimestral",
+  "base": {
+    "valor": 10.18,
+    "periodo": "2026-T3",
+    "publicado": "2026-10-27"
+  },
+  "actual": {
+    "valor": 10.18,
+    "periodo": "2026-T3",
+    "publicado": "2026-10-27"
+  },
+  "historico": [
+    {
+      "valor": 10.18,
+      "periodo": "2026-T3",
+      "publicado": "2026-10-27"
+    }
+  ],
+  "nota": "La serie antigua EPA815 ya no se actualiza; la vigente es EPA452434."
+}

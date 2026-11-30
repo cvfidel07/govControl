@@ -1,0 +1,61 @@
+[
+  {
+    "id": "pp-cam-001",
+    "texto": "Mejoraremos los seguros agrarios y crearemos un seguro de ingresos y rentas frente a alteraciones del mercado.",
+    "literal": true,
+    "pagina": 49,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "seguros agrarios",
+      "Plan de Seguros Agrarios Combinados",
+      "seguro de ingresos",
+      "rentas agrarias"
+    ],
+    "departamentos": [
+      "Agricultura"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-cam-002",
+    "texto": "Reformaremos con el sector la Ley de la Cadena Alimentaria para mejorar la información sobre costes y márgenes.",
+    "literal": true,
+    "pagina": 50,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "cadena alimentaria",
+      "Ley 12/2013",
+      "costes de producción",
+      "márgenes"
+    ],
+    "departamentos": [
+      "Agricultura"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-cam-003",
+    "texto": "Reformaremos la Ley de Montes para mantener la prevención durante todo el año, con gestión activa del monte y apoyo a la agricultura y ganadería preventivas.",
+    "literal": true,
+    "pagina": 20,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Ley de Montes",
+      "Ley 43/2003",
+      "incendios forestales",
+      "prevención",
+      "gestión forestal"
+    ],
+    "departamentos": [
+      "Transición Ecológica",
+      "Agricultura"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

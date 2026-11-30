@@ -1,0 +1,34 @@
+{
+  "nombre": "Llegadas irregulares",
+  "tematica": "inmigracion",
+  "descripcion": "Inmigrantes llegados de forma irregular a España por vía marítima y terrestre durante el año, según el Ministerio del Interior.",
+  "unidad": "personas",
+  "decimales": 0,
+  "sentido": "neutro",
+  "variacion": "relativa",
+  "fuente": {
+    "nombre": "Ministerio del Interior (informe quincenal de inmigración irregular)",
+    "url": "https://www.interior.gob.es/opencms/export/sites/default/.galleries/galeria-de-prensa/documentos-y-multimedia/balances-e-informes/2025/23_informe_quincenal_acumulado_01-01_al_31-12-2025.pdf",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 36775,
+    "periodo": "2025",
+    "publicado": "2026-01-12"
+  },
+  "actual": {
+    "valor": 36775,
+    "periodo": "2025",
+    "publicado": "2026-01-12"
+  },
+  "historico": [
+    {
+      "valor": 36775,
+      "periodo": "2025",
+      "publicado": "2026-01-12"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Total del año completo 2025 (del 1 de enero al 31 de diciembre), no el acumulado parcial de 2026: 32.925 por vía marítima y el resto, 3.850, por vía terrestre. Datos acumulados provisionales. La fecha de publicación es la que da el Portal de Transparencia para el informe. Sin API: Interior publica un informe quincenal acumulado y el total del año sale a principios de enero."
+}

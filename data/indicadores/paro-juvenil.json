@@ -1,0 +1,32 @@
+{
+  "nombre": "Paro juvenil (menores de 25 años)",
+  "tematica": "empleo",
+  "descripcion": "Porcentaje de los activos menores de 25 años que están en paro, en serie mensual desestacionalizada.",
+  "unidad": "%",
+  "decimales": 1,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "Eurostat",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+    "api": "eurostat:une_rt_m?geo=ES&age=Y_LT25&s_adj=SA&sex=T&unit=PC_ACT"
+  },
+  "periodicidad": "mensual",
+  "base": {
+    "valor": 22.8,
+    "periodo": "2026-09",
+    "publicado": "2026-11-24"
+  },
+  "actual": {
+    "valor": 22.8,
+    "periodo": "2026-09",
+    "publicado": "2026-11-24"
+  },
+  "historico": [
+    {
+      "valor": 22.8,
+      "periodo": "2026-09",
+      "publicado": "2026-11-24"
+    }
+  ],
+  "nota": "Octubre de 2026 aún no tiene dato para España. Eurostat no da la fecha de la primera publicación de cada mes; se usa la fecha de difusión del conjunto de datos (DISSEMINATION_TIMESTAMP_DATA)."
+}

@@ -1,0 +1,33 @@
+{
+  "nombre": "Freedom in the World",
+  "tematica": "instituciones",
+  "descripcion": "Puntuación global de libertad de España (derechos políticos y libertades civiles) según Freedom House, de 0 a 100.",
+  "unidad": "puntos",
+  "decimales": 0,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "Freedom House",
+    "url": "https://freedomhouse.org/country/spain/freedom-world/2026",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 91,
+    "periodo": "2026",
+    "publicado": "2026-03-19"
+  },
+  "actual": {
+    "valor": 91,
+    "periodo": "2026",
+    "publicado": "2026-03-19"
+  },
+  "historico": [
+    {
+      "valor": 91,
+      "periodo": "2026",
+      "publicado": "2026-03-19"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Edición «Freedom in the World 2026», que evalúa lo ocurrido en 2025: 37/40 en derechos políticos y 54/60 en libertades civiles (estado «Libre»). Sin API: se actualiza a mano con cada informe anual, que suele salir entre febrero y marzo."
+}

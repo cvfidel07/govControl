@@ -1,0 +1,42 @@
+[
+  {
+    "id": "vox-emp-001",
+    "texto": "Apoyo a los trabajadores autónomos. Cuota de cero euros si los ingresos no llegan al Salario Mínimo Interprofesional y, superado dicho umbral, una cuota progresiva desde los 50 euros en función de sus ingresos.",
+    "literal": true,
+    "pagina": 9,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "trabajadores autónomos",
+      "Régimen Especial de Trabajadores Autónomos",
+      "cotización",
+      "rendimientos netos",
+      "cuota"
+    ],
+    "departamentos": [
+      "Seguridad Social"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-emp-002",
+    "texto": "Derogar la legislación laboral de Sánchez que ha agravado la precariedad, desincentivado la contratación y empeorado una situación ya de por sí insostenible, que ha maquillado las cifras de temporalidad y que beneficia al duopolio sindical que ha traicionado a los trabajadores.",
+    "literal": true,
+    "pagina": 13,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "reforma laboral",
+      "Estatuto de los Trabajadores",
+      "Real Decreto-ley 32/2021",
+      "contratación temporal",
+      "mercado de trabajo"
+    ],
+    "departamentos": [
+      "Trabajo"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

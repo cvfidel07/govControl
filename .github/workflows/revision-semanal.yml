@@ -1,0 +1,166 @@
+# Revisión semanal: BOE de la semana e indicadores. Claude analiza las candidatas con la suscripción
+# (CLAUDE_CODE_OAUTH_TOKEN) o con la API (ANTHROPIC_API_KEY); sin ninguno, solo el algoritmo.
+# Abre siempre una pull request con la GitHub App de govControl y activa el auto-merge: se fusiona
+# sola si pasa «Validar datos».
+name: Revisión semanal
+
+on:
+  schedule:
+    # Sábado 08:00 UTC: ya ha salido el BOE del sábado y se ha renovado el límite semanal de Claude.
+    - cron: '0 8 * * 6'
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: 'Primer día del BOE (AAAA-MM-DD). Vacío: el día siguiente a la última revisión.'
+        required: false
+      hasta:
+        description: 'Último día del BOE (AAAA-MM-DD). Vacío: hoy.'
+        required: false
+      modelo:
+        description: 'Modelo de Claude. Vacío: la variable MODELO_ANALISIS o claude-opus-5-5.'
+        required: false
+
+permissions:
+  contents: read # la escritura va con el token de la GitHub App
+  id-token: write # lo pide la Claude Code Action
+
+concurrency: revision-semanal
+
+jobs:
+  revision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      MODELO_ANALISIS: ${{ inputs.modelo || vars.MODELO_ANALISIS || 'claude-opus-5-5' }}
+    steps:
+      - name: Comprobar secretos
+        id: secretos
+        env:
+          APP_ID: ${{ secrets.GOVCONTROL_APP_ID }}
+          APP_KEY: ${{ secrets.GOVCONTROL_APP_PRIVATE_KEY }}
+          OAUTH: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$APP_ID" ] || [ -z "$APP_KEY" ]; then
+            echo "::warning::Faltan GOVCONTROL_APP_ID o GOVCONTROL_APP_PRIVATE_KEY: no se puede abrir la pull request. Revisión cancelada."
+            echo "app=no" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "app=si" >> "$GITHUB_OUTPUT"
+          if [ -n "$OAUTH" ] && [ -n "$API_KEY" ]; then
+            echo "::warning::Existen CLAUDE_CODE_OAUTH_TOKEN y ANTHROPIC_API_KEY: se usa la suscripción. Borra uno de los dos."
+          fi
+          if [ -n "$OAUTH" ]; then
+            echo "modo=suscripcion" >> "$GITHUB_OUTPUT"
+          elif [ -n "$API_KEY" ]; then
+            echo "modo=api" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Sin CLAUDE_CODE_OAUTH_TOKEN ni ANTHROPIC_API_KEY: revisión solo con el algoritmo, sin cambios de promesas."
+            echo "modo=algoritmo" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.secretos.outputs.app == 'si'
+
+      - uses: actions/setup-node@v4
+        if: steps.secretos.outputs.app == 'si'
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - run: npm ci
+        if: steps.secretos.outputs.app == 'si'
+
+      - name: Preparar (BOE y prefiltro)
+        if: steps.secretos.outputs.app == 'si'
+        id: preparar
+        env:
+          DESDE: ${{ inputs.desde }}
+          HASTA: ${{ inputs.hasta }}
+        run: |
+          args=()
+          if [ -n "$DESDE" ]; then args+=(--desde "$DESDE"); fi
+          if [ -n "$HASTA" ]; then args+=(--hasta "$HASTA"); fi
+          npm run revision:preparar -- "${args[@]}"
+          echo "candidatas=$(node -p 'require("./.revision/candidatas.json").length')" >> "$GITHUB_OUTPUT"
+          echo "inicio=$(date +%s)" >> "$GITHUB_OUTPUT"
+
+      - name: Análisis con Claude
+        id: claude
+        if: steps.secretos.outputs.app == 'si' && steps.secretos.outputs.modo != 'algoritmo' && steps.preparar.outputs.candidatas != '0'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ steps.secretos.outputs.modo == 'suscripcion' && secrets.CLAUDE_CODE_OAUTH_TOKEN || '' }}
+          anthropic_api_key: ${{ steps.secretos.outputs.modo == 'api' && secrets.ANTHROPIC_API_KEY || '' }}
+          github_token: ${{ github.token }}
+          prompt: |
+            Sigue al pie de la letra las instrucciones de .revision/instrucciones.md.
+            Lee solo archivos de .revision/ y escribe solo .revision/analisis.json.
+          claude_args: |
+            --model ${{ env.MODELO_ANALISIS }}
+            --permission-mode default
+            --allowedTools Read,Glob,Grep,Write
+            --max-turns 400
+
+      - name: Comprobar que Claude solo ha escrito en .revision/
+        if: steps.secretos.outputs.app == 'si'
+        run: |
+          # .revision/ está en .gitignore: cualquier cambio visible es un archivo que no debía tocar.
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::warning::El análisis ha modificado archivos fuera de .revision/; se descartan."
+            git status --porcelain
+            git checkout -- .
+            git clean -fd -e .revision -e node_modules
+          fi
+
+      - name: Aplicar cambios, actualizar indicadores y escribir el informe
+        if: steps.secretos.outputs.app == 'si'
+        env:
+          MODO_ANALISIS: ${{ steps.secretos.outputs.modo }}
+          INICIO: ${{ steps.preparar.outputs.inicio }}
+          CLAUDE_RESULTADO: ${{ steps.claude.outcome }}
+        run: |
+          export DURACION_ANALISIS=$(( $(date +%s) - INICIO ))
+          if [ "$MODO_ANALISIS" = "algoritmo" ]; then
+            npm run revision:aplicar -- --sin-claude
+          else
+            if [ "$CLAUDE_RESULTADO" = "failure" ]; then
+              echo "::warning::El paso de Claude falló; se aplica lo que haya escrito, si es válido."
+            fi
+            npm run revision:aplicar
+          fi
+
+      - name: Validar los datos resultantes
+        if: steps.secretos.outputs.app == 'si'
+        run: npm run build
+
+      - uses: actions/create-github-app-token@v2
+        if: steps.secretos.outputs.app == 'si'
+        id: app
+        with:
+          app-id: ${{ secrets.GOVCONTROL_APP_ID }}
+          private-key: ${{ secrets.GOVCONTROL_APP_PRIVATE_KEY }}
+
+      - name: Abrir la pull request con auto-merge
+        if: steps.secretos.outputs.app == 'si'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          APP_SLUG: ${{ steps.app.outputs.app-slug }}
+        run: |
+          fecha=$(TZ=Europe/Madrid date +%F)
+          rama="revision/$fecha"
+          usuario_id=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
+          git config user.name "${APP_SLUG}[bot]"
+          git config user.email "${usuario_id}+${APP_SLUG}[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git checkout -b "$rama"
+          git add data/
+          git commit -m "Revisión semanal $fecha"
+          git push --force origin "$rama"
+          if gh pr view "$rama" --json number > /dev/null 2>&1; then
+            gh pr edit "$rama" --body-file .revision/resumen.md
+          else
+            gh pr create --base main --head "$rama" --title "Revisión semanal $fecha" --body-file .revision/resumen.md
+          fi
+          gh pr merge "$rama" --auto --squash

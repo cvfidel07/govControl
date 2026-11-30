@@ -1,0 +1,32 @@
+{
+  "nombre": "PIB, variación interanual",
+  "tematica": "economia",
+  "descripcion": "Crecimiento del producto interior bruto en volumen respecto al mismo trimestre del año anterior.",
+  "unidad": "%",
+  "decimales": 1,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "INE (Contabilidad Nacional Trimestral)",
+    "url": "https://www.ine.es/consul/serie.do?s=CNTR6654",
+    "api": "ine:CNTR6654"
+  },
+  "periodicidad": "trimestral",
+  "base": {
+    "valor": 2.6632,
+    "periodo": "2026-T3",
+    "publicado": "2026-10-30"
+  },
+  "actual": {
+    "valor": 2.6632,
+    "periodo": "2026-T3",
+    "publicado": "2026-10-30"
+  },
+  "historico": [
+    {
+      "valor": 2.6632,
+      "periodo": "2026-T3",
+      "publicado": "2026-10-30"
+    }
+  ],
+  "nota": "Serie corregida de estacionalidad y calendario, índices de volumen encadenados. El dato del tercer trimestre de 2026 es provisional (avance de la CNTR) y el INE puede revisarlo."
+}

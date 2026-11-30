@@ -1,0 +1,33 @@
+{
+  "nombre": "Salario medio bruto anual",
+  "tematica": "empleo",
+  "descripcion": "Ganancia media bruta anual por trabajador, según la Encuesta Anual de Estructura Salarial.",
+  "unidad": "€",
+  "decimales": 0,
+  "sentido": "sube-mejor",
+  "variacion": "relativa",
+  "fuente": {
+    "nombre": "INE (Encuesta Anual de Estructura Salarial)",
+    "url": "https://www.ine.es/consul/serie.do?s=EAES741",
+    "api": "ine:EAES741"
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 29540.26,
+    "periodo": "2024",
+    "publicado": "2026-05-28"
+  },
+  "actual": {
+    "valor": 29540.26,
+    "periodo": "2024",
+    "publicado": "2026-05-28"
+  },
+  "historico": [
+    {
+      "valor": 29540.26,
+      "periodo": "2024",
+      "publicado": "2026-05-28"
+    }
+  ],
+  "nota": "Ambos sexos, total nacional. La encuesta se publica con casi año y medio de desfase."
+}

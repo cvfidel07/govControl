@@ -1,0 +1,61 @@
+[
+  {
+    "id": "vox-cul-001",
+    "texto": "Superación de las divisivas leyes ideológicas que enfrentan a los españoles, tales como la de Memoria Democrática, que dañan la convivencia y dividen y enfrentan a los españoles tratando de imponer una verdad oficial.",
+    "literal": true,
+    "pagina": 30,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Memoria Democrática",
+      "Ley 20/2022",
+      "derogación"
+    ],
+    "departamentos": [
+      "Memoria Democrática",
+      "Presidencia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-cul-002",
+    "texto": "Prohibición del burka y el niqab en todos los espacios públicos y lugares donde se presten servicios públicos, con particular atención a centros educativos o entornos donde se vea comprometida la seguridad.",
+    "literal": true,
+    "pagina": 42,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "burka",
+      "niqab",
+      "velo integral",
+      "espacios públicos",
+      "seguridad ciudadana"
+    ],
+    "departamentos": [
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-cul-003",
+    "texto": "Dotar de la máxima protección jurídica a los símbolos de la Nación, especialmente la Bandera, el Escudo y el Himno o la Corona. Las penas por las ofensas y ultrajes a España y sus símbolos o emblemas deben agravarse para que ninguna afrenta a ellos quede impune.",
+    "literal": true,
+    "pagina": 56,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "ultrajes a España",
+      "símbolos",
+      "bandera",
+      "Código Penal",
+      "penas"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

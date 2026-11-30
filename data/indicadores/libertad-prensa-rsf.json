@@ -1,0 +1,33 @@
+{
+  "nombre": "Clasificación mundial de la libertad de prensa",
+  "tematica": "libertades",
+  "descripcion": "Posición de España en la Clasificación Mundial de la Libertad de Prensa de Reporteros sin Fronteras, sobre 180 países.",
+  "unidad": "posición",
+  "decimales": 0,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "Reporteros sin Fronteras (RSF)",
+    "url": "https://rsf.org/en/country/spain",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 29,
+    "periodo": "2026",
+    "publicado": "2026-04-30"
+  },
+  "actual": {
+    "valor": 29,
+    "periodo": "2026",
+    "publicado": "2026-04-30"
+  },
+  "historico": [
+    {
+      "valor": 29,
+      "periodo": "2026",
+      "publicado": "2026-04-30"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Clasificación 2026: puesto 29 de 180, con una puntuación de 75,42 sobre 100. Sin API: se actualiza a mano con cada clasificación, que se publica a finales de abril o principios de mayo, en torno al Día Mundial de la Libertad de Prensa."
+}

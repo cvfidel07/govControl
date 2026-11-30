@@ -1,0 +1,101 @@
+[
+  {
+    "id": "pp-fam-001",
+    "texto": "Acordaremos con las Comunidades Autónomas que el Estado financie la mitad del coste de cada plaza de cero a tres años, pública o concertada, y las Comunidades, la otra mitad. Al terminar la legislatura, la etapa será gratuita para todas las familias que la soliciten.",
+    "literal": true,
+    "pagina": 44,
+    "tipo": "presupuestaria",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "primer ciclo de Educación Infantil",
+      "escuelas infantiles",
+      "plazas",
+      "gratuidad"
+    ],
+    "departamentos": [
+      "Educación"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-fam-002",
+    "texto": "Todos los mínimos familiares se actualizarán con la inflación. Refundiremos las deducciones familiares del IRPF en una sola, reembolsable, con un único trámite y abono mensual.",
+    "literal": true,
+    "pagina": 43,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "deducción",
+      "familia",
+      "IRPF",
+      "mínimo por descendientes",
+      "abono anticipado"
+    ],
+    "departamentos": [
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-fam-003",
+    "texto": "Ningún menor de 14 años podrá tener una cuenta en redes sociales, y hasta los 16 necesitará autorización de sus padres.",
+    "literal": true,
+    "pagina": 45,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "menores",
+      "entornos digitales",
+      "redes sociales",
+      "verificación de edad",
+      "protección de las personas menores"
+    ],
+    "departamentos": [
+      "Transformación Digital",
+      "Juventud"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-fam-004",
+    "texto": "Pacto de Estado por la Dependencia con financiación estable y plurianual; el Estado hará efectiva la aportación del 50 % del coste público del sistema, las familias se deducirán el 40 % de lo que paguen por la atención profesional de un mayor dependiente y el Estado cotizará por quien deje de trabajar o reduzca su jornada para cuidar a un familiar dependiente.",
+    "literal": false,
+    "pagina": 35,
+    "tipo": "presupuestaria",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "dependencia",
+      "autonomía personal",
+      "nivel mínimo de protección",
+      "cuidadores no profesionales"
+    ],
+    "departamentos": [
+      "Derechos Sociales",
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-fam-005",
+    "texto": "Revisaremos las normas que hayan generado inseguridad jurídica en nombre de la igualdad, como la Ley Trans, y eliminaremos la libre autodeterminación registral del sexo, para reforzar la seguridad jurídica y proteger a los menores.",
+    "literal": true,
+    "pagina": 35,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Ley 4/2023",
+      "personas trans",
+      "rectificación registral",
+      "mención relativa al sexo"
+    ],
+    "departamentos": [
+      "Igualdad"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

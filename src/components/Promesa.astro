@@ -1,0 +1,122 @@
+---
+import type { Partido, Promesa } from '../datos';
+import { fecha } from '../lib/formato';
+import { ESTADOS, TIPOS } from '../lib/estados';
+
+interface Props {
+  promesa: Promesa;
+  partido: Partido;
+}
+
+const { promesa, partido } = Astro.props;
+const estado = ESTADOS[promesa.estado];
+const urlPagina = `${partido.programa.url}#page=${promesa.pagina}`;
+---
+
+<li class="promesa" data-estado={promesa.estado} id={promesa.id}>
+  <span class={`estado estado--${promesa.estado} promesa__estado`}>
+    <span class="estado__icono" aria-hidden="true">{estado.icono}</span>
+    {estado.nombre}
+  </span>
+  <div class="promesa__cuerpo">
+    <p class="promesa__texto">
+      {promesa.literal ? <q>{promesa.texto}</q> : promesa.texto}
+    </p>
+    <p class="promesa__meta atenuado">
+      <a href={urlPagina} rel="external">Programa, p. {promesa.pagina}</a>
+      {!promesa.literal && <span>· resumen</span>}
+      <span>· {TIPOS[promesa.tipo]}</span>
+    </p>
+    {
+      promesa.justificacion && (
+        <p class="promesa__justificacion">
+          <strong>Por qué:</strong> {promesa.justificacion}
+        </p>
+      )
+    }
+    {
+      promesa.evidencias.length > 0 && (
+        <ul class="promesa__evidencias">
+          {promesa.evidencias.map((e) => (
+            <li>
+              <a href={e.url} rel="external">
+                {e.clase === 'boe' ? <span class="cifra">{e.boe}</span> : <span>{e.medio}</span>}
+              </a>{' '}
+              <span class="atenuado cifra">{fecha(e.fecha)}</span>
+              <span class="promesa__evidencia-titulo">{e.titulo}</span>
+              {e.nota && <span class="atenuado">{e.nota}</span>}
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</li>
+
+<style>
+  .promesa {
+    display: grid;
+    grid-template-columns: 118px 1fr;
+    gap: 4px 14px;
+    padding: 12px 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .promesa:first-child {
+    border-top: 0;
+  }
+
+  .promesa__estado {
+    padding-top: 2px;
+  }
+
+  .promesa__texto {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.02rem;
+    line-height: 1.45;
+  }
+
+  .promesa__texto q {
+    quotes: '«' '»';
+  }
+
+  .promesa__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 6px;
+    margin: 4px 0 0;
+    font-size: 0.8rem;
+  }
+
+  .promesa__justificacion {
+    margin: 6px 0 0;
+    font-size: 0.85rem;
+  }
+
+  .promesa__evidencias {
+    margin: 8px 0 0;
+    padding: 0 0 0 12px;
+    border-left: 2px solid var(--rule);
+    font-size: 0.85rem;
+    list-style: none;
+  }
+
+  .promesa__evidencias li + li {
+    margin-top: 6px;
+  }
+
+  .promesa__evidencias a {
+    font-weight: 600;
+  }
+
+  .promesa__evidencia-titulo {
+    display: block;
+  }
+
+  @media (max-width: 640px) {
+    .promesa {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

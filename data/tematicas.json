@@ -1,0 +1,32 @@
+{
+  "promesas": [
+    { "id": "economia", "corta": "eco", "nombre": "Economía y fiscalidad" },
+    { "id": "empleo", "corta": "emp", "nombre": "Empleo y pensiones" },
+    { "id": "vivienda", "corta": "viv", "nombre": "Vivienda" },
+    { "id": "sanidad", "corta": "san", "nombre": "Sanidad" },
+    { "id": "educacion", "corta": "edu", "nombre": "Educación" },
+    { "id": "familia", "corta": "fam", "nombre": "Familia y política social" },
+    { "id": "inmigracion", "corta": "inm", "nombre": "Inmigración" },
+    { "id": "seguridad", "corta": "seg", "nombre": "Seguridad y justicia" },
+    { "id": "instituciones", "corta": "ins", "nombre": "Instituciones y regeneración" },
+    { "id": "territorial", "corta": "ter", "nombre": "Modelo territorial" },
+    { "id": "energia", "corta": "ene", "nombre": "Energía y medio ambiente" },
+    { "id": "campo", "corta": "cam", "nombre": "Campo y mundo rural" },
+    { "id": "exterior", "corta": "ext", "nombre": "Defensa y exterior" },
+    { "id": "cultura", "corta": "cul", "nombre": "Cultura e identidad" }
+  ],
+  "indicadores": [
+    { "id": "economia", "nombre": "Economía" },
+    { "id": "empleo", "nombre": "Empleo" },
+    { "id": "vivienda", "nombre": "Vivienda" },
+    { "id": "social", "nombre": "Social" },
+    { "id": "sanidad", "nombre": "Sanidad" },
+    { "id": "educacion", "nombre": "Educación" },
+    { "id": "instituciones", "nombre": "Instituciones" },
+    { "id": "libertades", "nombre": "Libertades" },
+    { "id": "convivencia", "nombre": "Convivencia" },
+    { "id": "seguridad", "nombre": "Seguridad" },
+    { "id": "inmigracion", "nombre": "Inmigración" },
+    { "id": "energia", "nombre": "Energía y clima" }
+  ]
+}

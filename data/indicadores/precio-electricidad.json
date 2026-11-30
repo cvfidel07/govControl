@@ -1,0 +1,32 @@
+{
+  "nombre": "Precio medio de la electricidad en el mercado mayorista",
+  "tematica": "energia",
+  "descripcion": "Media mensual del precio del mercado diario de electricidad en España.",
+  "unidad": "€/MWh",
+  "decimales": 2,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "OMIE",
+    "url": "https://www.omie.es/es/market-results/daily/daily-market/day-ahead-price?scope=monthly",
+    "api": "omie:INT_MERCADO_DIARIO_MIN_MAX_9"
+  },
+  "periodicidad": "mensual",
+  "base": {
+    "valor": 166.66,
+    "periodo": "2026-10",
+    "publicado": "2026-10-30"
+  },
+  "actual": {
+    "valor": 166.66,
+    "periodo": "2026-10",
+    "publicado": "2026-10-30"
+  },
+  "historico": [
+    {
+      "valor": 166.66,
+      "periodo": "2026-10",
+      "publicado": "2026-10-30"
+    }
+  ],
+  "nota": "Último mes completo. Media de los precios medios aritméticos diarios de España del fichero mensual de OMIE https://www.omie.es/sites/default/files/dados/AGNO_<AAAA>/MES_<MM>/TXT/INT_MERCADO_DIARIO_MIN_MAX_9_01_<MM>_<AAAA>_<DD>_<MM>_<AAAA>.TXT (DD = último día del mes; columna «Precio medio aritmético de España»). La fecha es la de emisión del fichero, que ya incluye el precio del último día del mes."
+}

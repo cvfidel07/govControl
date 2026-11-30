@@ -1,0 +1,13 @@
+{
+  "nombre": "Partido Popular",
+  "siglas": "PP",
+  "color": "#1E4B8F",
+  "logo": "/logos/pp.svg",
+  "fuenteLogo": "https://commons.wikimedia.org/wiki/File:Logo_del_PP_(2022).svg",
+  "programa": {
+    "titulo": "Reconstrucción nacional. El programa del cambio necesario para España",
+    "url": "https://programaelectoralpp.com/programa-electoral.pdf",
+    "fecha": "2026-11-10",
+    "paginas": 64
+  }
+}

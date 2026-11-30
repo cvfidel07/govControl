@@ -1,0 +1,33 @@
+{
+  "nombre": "World Happiness Report: puntuación de España",
+  "tematica": "social",
+  "descripcion": "Valoración media de la propia vida en una escala de 0 a 10 (media de tres años), según el World Happiness Report.",
+  "unidad": "puntos",
+  "decimales": 3,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "World Happiness Report",
+    "url": "https://worldhappiness.report/data-sharing/",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 6.54,
+    "periodo": "2025",
+    "publicado": "2026-03-19"
+  },
+  "actual": {
+    "valor": 6.54,
+    "periodo": "2025",
+    "publicado": "2026-03-19"
+  },
+  "historico": [
+    {
+      "valor": 6.54,
+      "periodo": "2025",
+      "publicado": "2026-03-19"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Informe 2026, media de 2023 a 2025 (puesto 41). Sin API: se actualiza a mano con el Excel «Data for Figure 2.1» de https://worldhappiness.report/data-sharing/ (columna «Life evaluation (3-year average)», fila Spain del último año)."
+}

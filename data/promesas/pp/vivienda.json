@@ -1,0 +1,144 @@
+[
+  {
+    "id": "pp-viv-001",
+    "texto": "Construiremos un millón de viviendas.",
+    "literal": true,
+    "pagina": 41,
+    "tipo": "resultado",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "vivienda",
+      "suelo",
+      "construcción",
+      "vivienda asequible"
+    ],
+    "departamentos": [
+      "Vivienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-viv-002",
+    "texto": "Aprobaremos una nueva Ley del Suelo para agilizar el planeamiento urbanístico y reforzar su seguridad jurídica.",
+    "literal": true,
+    "pagina": 41,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Ley de Suelo",
+      "suelo",
+      "planeamiento urbanístico",
+      "rehabilitación urbana"
+    ],
+    "departamentos": [
+      "Vivienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-viv-003",
+    "texto": "Derogaremos la Ley de Vivienda. Recuperaremos la seguridad jurídica que necesitan propietarios e inquilinos. Eliminaremos las zonas tensionadas y el índice de precios, que han introducido más intervención, más incertidumbre y menos oferta en el mercado del alquiler.",
+    "literal": true,
+    "pagina": 42,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "derecho a la vivienda",
+      "Ley 12/2023",
+      "zonas de mercado residencial tensionado",
+      "índice de precios",
+      "arrendamientos urbanos"
+    ],
+    "departamentos": [
+      "Vivienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-viv-004",
+    "texto": "Reduciremos el IVA de la compra de primera vivienda del 10% al 4% para menores de 40 años y permitiremos que se pague de forma fraccionada al ritmo de la hipoteca.",
+    "literal": true,
+    "pagina": 43,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "IVA",
+      "Impuesto sobre el Valor Añadido",
+      "primera vivienda",
+      "jóvenes",
+      "tipo reducido"
+    ],
+    "departamentos": [
+      "Hacienda",
+      "Vivienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-viv-005",
+    "texto": "Ampliaremos el aval público, que cubre hasta el 20% del valor de la vivienda, a los compradores menores de 40 años, con la posibilidad de ampliar el límite de edad hasta los 50, para que tener unos padres con ahorros deje de ser condición para comprar una vivienda.",
+    "literal": true,
+    "pagina": 43,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "avales",
+      "ICO",
+      "primera vivienda",
+      "jóvenes",
+      "hipoteca"
+    ],
+    "departamentos": [
+      "Economía",
+      "Vivienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-viv-006",
+    "texto": "Los jóvenes menores de 40 años podrán aportar hasta 2.000 euros al año a una cuenta de ahorro para la compra de su primera vivienda, con una deducción fiscal del 20% de lo aportado.",
+    "literal": true,
+    "pagina": 43,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "cuenta ahorro vivienda",
+      "deducción",
+      "IRPF",
+      "primera vivienda",
+      "jóvenes"
+    ],
+    "departamentos": [
+      "Hacienda",
+      "Vivienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-viv-007",
+    "texto": "Aprobaremos una ley para que el propietario pueda recuperar su vivienda en 48 horas desde el primer día.",
+    "literal": true,
+    "pagina": 43,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "ocupación ilegal",
+      "desalojo",
+      "Ley de Enjuiciamiento Civil",
+      "usurpación",
+      "allanamiento"
+    ],
+    "departamentos": [
+      "Justicia",
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

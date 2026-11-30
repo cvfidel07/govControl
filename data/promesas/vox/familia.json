@@ -1,0 +1,63 @@
+[
+  {
+    "id": "vox-fam-001",
+    "texto": "Todos los beneficios que ahora existen para las familias numerosas se aumentarán y se extenderán a todas las familias de manera progresiva desde el primer hijo, intensificando las ayudas y bonificaciones en función del número de hijos.",
+    "literal": true,
+    "pagina": 51,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "familias numerosas",
+      "protección a las familias",
+      "Ley 40/2003",
+      "título de familia",
+      "bonificaciones"
+    ],
+    "departamentos": [
+      "Derechos Sociales",
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-fam-002",
+    "texto": "Cotización a la Seguridad Social financiada por el Estado para los españoles dedicados al cuidado de sus hijos.",
+    "literal": true,
+    "pagina": 51,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "cotización",
+      "Seguridad Social",
+      "cuidado de hijos",
+      "jubilación",
+      "Ley General de la Seguridad Social"
+    ],
+    "departamentos": [
+      "Seguridad Social"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-fam-003",
+    "texto": "Gratuidad real de la educación infantil de 0 a 3 años, dentro del plan nacional de natalidad y apoyo a las familias.",
+    "literal": false,
+    "pagina": 51,
+    "tipo": "presupuestaria",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "educación infantil",
+      "primer ciclo",
+      "gratuidad",
+      "escuelas infantiles",
+      "0 a 3 años"
+    ],
+    "departamentos": [
+      "Educación"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

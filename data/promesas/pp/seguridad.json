@@ -1,0 +1,79 @@
+[
+  {
+    "id": "pp-seg-001",
+    "texto": "Ampliaremos la prisión permanente revisable a quien haga desaparecer a su víctima y a los depredadores sexuales.",
+    "literal": true,
+    "pagina": 17,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "prisión permanente revisable",
+      "Código Penal",
+      "Ley Orgánica 10/1995"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-seg-002",
+    "texto": "Reconoceremos a Policía Nacional y Guardia Civil como profesiones de riesgo, culminaremos el acuerdo de equiparación salarial y actualizaremos las dietas.",
+    "literal": true,
+    "pagina": 17,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "profesión de riesgo",
+      "Policía Nacional",
+      "Guardia Civil",
+      "equiparación salarial",
+      "jubilación anticipada"
+    ],
+    "departamentos": [
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-seg-003",
+    "texto": "Garantizaremos la fiabilidad de los dispositivos que vigilan las órdenes de alejamiento. El sistema pasará a depender del Ministerio del Interior, con supervisión continua de las fuerzas de seguridad, y conservaremos íntegros sus datos para que sirvan como prueba.",
+    "literal": true,
+    "pagina": 17,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "dispositivos telemáticos",
+      "violencia de género",
+      "medidas de alejamiento",
+      "pulseras"
+    ],
+    "departamentos": [
+      "Interior",
+      "Igualdad"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-seg-004",
+    "texto": "Reformaremos con urgencia el Sistema Nacional de Protección Civil, constituiremos el Mecanismo Nacional de Respuesta y crearemos un mando único de protección civil y emergencias, con las competencias, capacidades, recursos y medios necesarios para planificar y dirigir las emergencias de alcance nacional y coordinar todos los medios del Estado.",
+    "literal": true,
+    "pagina": 20,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "protección civil",
+      "emergencias",
+      "Sistema Nacional de Protección Civil",
+      "Ley 17/2015"
+    ],
+    "departamentos": [
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

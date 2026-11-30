@@ -1,0 +1,81 @@
+[
+  {
+    "id": "pp-emp-001",
+    "texto": "Las pensiones mantendrán su poder adquisitivo y subirán cada año con el IPC; también se asegura a los más jóvenes que sus futuras pensiones mantendrán su poder adquisitivo.",
+    "literal": false,
+    "pagina": 34,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "revalorización",
+      "pensiones",
+      "Seguridad Social",
+      "clases pasivas"
+    ],
+    "departamentos": [
+      "Seguridad Social",
+      "Inclusión"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-emp-002",
+    "texto": "Los nuevos autónomos no pagarán cuota a la Seguridad Social durante su primer año, ni durante el segundo si sus ingresos no llegan al salario mínimo.",
+    "literal": true,
+    "pagina": 46,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "trabajadores autónomos",
+      "cotización",
+      "cuota",
+      "Régimen Especial de Trabajadores Autónomos"
+    ],
+    "departamentos": [
+      "Seguridad Social",
+      "Trabajo"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-emp-003",
+    "texto": "Protegeremos mejor a quien padezca enfermedades severas y de larga duración con hasta el 100% de la base reguladora.",
+    "literal": true,
+    "pagina": 46,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "incapacidad temporal",
+      "base reguladora",
+      "prestación",
+      "Seguridad Social"
+    ],
+    "departamentos": [
+      "Seguridad Social",
+      "Inclusión"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-emp-004",
+    "texto": "Cada trabajador tendrá un cheque de formación, que conservará, aunque cambie de empresa, para formarse donde elija.",
+    "literal": true,
+    "pagina": 45,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "formación profesional para el empleo",
+      "cheque de formación",
+      "inteligencia artificial",
+      "trabajadores"
+    ],
+    "departamentos": [
+      "Trabajo"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

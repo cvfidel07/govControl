@@ -1,0 +1,32 @@
+{
+  "nombre": "Índice de Gini",
+  "tematica": "social",
+  "descripcion": "Mide la desigualdad en la distribución de la renta, de 0 (igualdad total) a 100 (desigualdad máxima).",
+  "unidad": "índice",
+  "decimales": 1,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "INE, Encuesta de Condiciones de Vida",
+    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=60143",
+    "api": "ine:ECV4838"
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 30.8,
+    "periodo": "2025",
+    "publicado": "2026-02-05"
+  },
+  "actual": {
+    "valor": 30.8,
+    "periodo": "2025",
+    "publicado": "2026-02-05"
+  },
+  "historico": [
+    {
+      "valor": 30.8,
+      "periodo": "2025",
+      "publicado": "2026-02-05"
+    }
+  ],
+  "nota": "Coeficiente de Gini sin alquiler imputado, total nacional, escala 0-100. Año de la encuesta (los ingresos se refieren al año anterior)."
+}

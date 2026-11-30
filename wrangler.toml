@@ -1,0 +1,4 @@
+# Proyecto de Cloudflare Pages: web 100 % estática (dist/), sin funciones de servidor.
+name = "govcontrol"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-30"

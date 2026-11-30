@@ -1,0 +1,33 @@
+{
+  "nombre": "Rule of Law Index",
+  "tematica": "instituciones",
+  "descripcion": "Grado de cumplimiento del Estado de derecho según el World Justice Project, de 0 a 1.",
+  "unidad": "puntos",
+  "decimales": 2,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "World Justice Project",
+    "url": "https://worldjusticeproject.org/rule-of-law-index/downloads/WJPIndex2026.pdf",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 0.71,
+    "periodo": "2026",
+    "publicado": "2026-10-21"
+  },
+  "actual": {
+    "valor": 0.71,
+    "periodo": "2026",
+    "publicado": "2026-10-21"
+  },
+  "historico": [
+    {
+      "valor": 0.71,
+      "periodo": "2026",
+      "publicado": "2026-10-21"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Edición «WJP Rule of Law Index 2026»: España obtiene 0,71 y ocupa el puesto 25 de 143. La fecha de publicación procede de la cobertura de prensa del lanzamiento (21 de octubre de 2026). Sin API: se actualiza a mano con cada edición, que suele salir en octubre."
+}

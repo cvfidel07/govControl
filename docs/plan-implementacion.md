@@ -1,6 +1,6 @@
 # govControl — Plan de implementación
 
-30 nov 2026 · @cvfidel07 · Estado: listo para ejecutar en cuanto se aprueben las decisiones de la [especificación](especificacion.md)
+30 nov 2026 · @cvfidel07 · Estado: listo para ejecutar; las decisiones de la [especificación](especificacion.md) están cerradas
 
 Este documento es el prompt de trabajo: lo ejecuta Claude Code entero, de principio a fin, abierto en `F:\DEV\govControl`. Cada fase termina con una comprobación. Si alguna falla, se corrige antes de pasar a la siguiente.
 
@@ -14,10 +14,11 @@ Este documento es el prompt de trabajo: lo ejecuta Claude Code entero, de princi
   - `server/github.ts`: apertura de pull requests por API;
   - `README.md`: tono y estructura de la documentación.
 - **No inventes datos.** Ninguna promesa sin página del programa oficial y ningún valor de indicador sin fuente y periodo. Si un dato no se puede verificar, se deja fuera y se anota en `docs/pendientes.md`.
-- Las decisiones abiertas se implementan con la opción recomendada de la especificación, pero detrás de configuración, para poder cambiarlas sin reescribir código:
-  - D1: el modo de análisis lo decide si existe `ANTHROPIC_API_KEY`;
-  - D3: un parámetro `pesoEnTramite` en `src/config/site.ts`.
-- Antes de escribir el código que llama a la API de Claude, carga la skill `claude-api` y sigue su documentación de TypeScript para el SDK (`@anthropic-ai/sdk`), las structured outputs y el prompt caching. Modelo: `claude-opus-5-5`.
+- Las decisiones van detrás de configuración, para poder cambiarlas sin reescribir código:
+  - D1: el modo de análisis lo decide el secreto que exista (`CLAUDE_CODE_OAUTH_TOKEN`, `ANTHROPIC_API_KEY` o ninguno), y el modelo es una variable del workflow (por defecto `claude-opus-5-5`);
+  - D3: un parámetro `pesoEnTramite` en `src/config/site.ts`, a 0.
+- El análisis con Claude **no usa el SDK**: lo hace la Claude Code Action (`anthropics/claude-code-action`) en el workflow. Antes de escribir el workflow, consulta su documentación actual (entradas, permisos y cómo pasar el modelo y el token de la suscripción).
+- Se hace **todo de una vez**, en una sola rama. @cvfidel07 lo revisa al final.
 - Todo el texto de la web, el código (nombres de dominio), los comentarios y la documentación van en español, igual que en `fgcEventWeb`.
 - No hagas commit, push ni cambios en GitHub o Cloudflare sin preguntar. Al terminar, resume lo hecho y lo que queda para @cvfidel07 ([Fase 9](#fase-9--pasos-manuales-de-cvfidel07)).
 - Las fases 2 y 3 (investigación) son las más largas y se pueden paralelizar con subagentes: uno por partido para las promesas y uno por bloque de temáticas para los indicadores. Cada subagente devuelve JSON con fuentes, y el agente principal valida y revisa una muestra a mano.
@@ -28,7 +29,7 @@ Archivos que se crean (la licencia MIT ya existe):
 
 ```
 .gitattributes        * text=auto eol=lf
-.gitignore            node_modules/ dist/ .astro/ .env .env.* .dev.vars .wrangler/
+.gitignore            node_modules/ dist/ .astro/ .env .env.* .dev.vars .wrangler/ .revision/
 .node-version         24
 package.json          name "govcontrol", type module, scripts dev/build/preview/check/revision
 astro.config.mjs      site: "https://govcontrol.pages.dev"
@@ -38,9 +39,10 @@ README.md             qué es, cómo editar los datos, desarrollo, flujo semanal
 ```
 
 - Dependencias: `astro`, `@fontsource-variable/source-serif-4` y `@fontsource-variable/inter` (o Public Sans).
-- Dependencias de desarrollo: `@astrojs/check`, `typescript`, `wrangler`, `tsx` (para los scripts) y `@anthropic-ai/sdk`. Usa las últimas versiones estables y ejecuta `npm install`.
+- Dependencias de desarrollo: `@astrojs/check`, `typescript`, `wrangler` y `tsx` (para los scripts). Usa las últimas versiones estables y ejecuta `npm install`.
 - Scripts:
-  - `"revision": "tsx scripts/revision-semanal.ts"`;
+  - `"revision:preparar": "tsx scripts/revision-semanal.ts preparar"`;
+  - `"revision:aplicar": "tsx scripts/revision-semanal.ts aplicar"`;
   - `"check": "astro check && tsc -p scripts"` (con su propio `scripts/tsconfig.json`).
 
 **Comprobación:** `npm run build` genera `dist/` con una página vacía.
@@ -49,9 +51,10 @@ README.md             qué es, cómo editar los datos, desarrollo, flujo semanal
 
 1. `src/datos/schema.ts`: esquemas Zod de partido, temática, promesa, evidencia, indicador, gobierno y revisión, exactamente como en la especificación. Reglas:
    - `id` de promesa con el formato `<partido>-<tematica-corta>-NNN`, único en todo el repo;
-   - `estado: "cumplida"` exige al menos una evidencia con `boe` y `url` de `boe.es`;
+   - una evidencia es de `clase` `boe` (con `boe` y `url` de `boe.es`) o `noticia` (con `medio` y `url`);
+   - `estado: "cumplida"` exige al menos una evidencia; si el `tipo` es `normativa` o `presupuestaria`, al menos una de clase `boe`;
    - `estado: "incumplida"` exige `justificacion`;
-   - `tipo: "resultado"` puede llevar `indicador` (id de un indicador existente) en lugar de evidencias del BOE;
+   - `tipo: "resultado"` puede llevar además `indicador` (id de un indicador existente) como referencia;
    - fechas ISO;
    - los periodos de los indicadores siguen el formato `AAAA`, `AAAA-MM`, `AAAA-T[1-4]`, `AAAA-S[12]` o `AAAA-MM-DD`;
    - `sentido` es `sube-mejor`, `baja-mejor` o `neutro`.
@@ -82,19 +85,20 @@ README.md             qué es, cómo editar los datos, desarrollo, flujo semanal
    - Defensa y exterior;
    - Cultura e identidad.
 3. Extrae las promesas con los criterios de «Qué cuenta como promesa» de la especificación: solo medidas concretas y verificables, con texto literal y página. Clasifica el `tipo` y añade 3–6 `palabrasClave` y los ministerios probables (`departamentos`) para el prefiltro.
-4. Revisión de calidad:
+4. Selección por relevancia (D10): de todas las verificables, publica las más relevantes en el contexto actual (debate público, peso en la campaña y en el programa, impacto). Escribe el criterio, idéntico para los dos partidos, para la página de metodología. Lista las descartadas en `docs/promesas-descartadas-<partido>.md`, con su página y el motivo.
+5. Revisión de calidad:
    - aplica el mismo criterio de extracción a los dos partidos;
    - no dupliques promesas dentro de un mismo partido;
    - revisa a mano una muestra del 10 % comparándola con el PDF;
    - anota en `docs/pendientes.md` las dudas de clasificación.
-5. Todas las promesas empiezan en `pendiente`. Si ya hay toma de posesión, la fase 6 se ejecuta en modo relleno desde esa fecha.
+6. Todas las promesas empiezan en `pendiente`.
 
 **Comprobación:** build correcto y un recuento por partido y temática en el resumen final.
 
 ## Fase 3 — Investigación: indicadores y valor base
 
 1. Para cada indicador de la tabla de la especificación, confirma la serie exacta, la URL pública, si tiene API (INE `servicios.ine.es/wstempus`, Eurostat, Banco de España, Banco Mundial, REE…) y el código de la serie.
-2. Rellena `base` con el último dato publicado de un periodo anterior a la toma de posesión, o el último disponible si aún no la hay, y márcalo como provisional en `data/gobierno.json`. Cada valor necesita periodo y fecha de publicación, y `historico` empieza con ese mismo dato.
+2. Rellena `base` con el último dato publicado a 30-11-2026 (D5). Es definitivo desde ya: no hay base provisional. Cada valor necesita periodo y fecha de publicación, `actual` empieza igual que `base` y `historico` empieza con ese mismo dato.
 3. Los que no tengan API llevan `"api": null` y una `nota` sobre cómo actualizarlos (D4).
 4. Añade los indicadores relevantes que falten, con la misma ficha completa, y quita los que no tengan una fuente fiable.
 
@@ -111,7 +115,7 @@ Componentes Astro, sin framework de cliente:
 | `MedidorPartido.astro` | Logo, anillo o barra SVG con el % en el color del partido y `title`/tooltip con el desglose. Enlaza a `#promesas-<partido>` |
 | `SeccionPromesas.astro` | Barra de filtros (todas, cumplidas, en trámite, pendientes, incumplidas; expandir/contraer todo) y un `<details id="promesas-<partido>">` por partido |
 | `BloqueTematica.astro` | `<details>` con «X de N cumplidas» en el `<summary>` |
-| `Promesa.astro` | Icono y texto de estado, texto de la promesa, «Programa, p. N ↗», evidencias con enlace al BOE y fecha |
+| `Promesa.astro` | Icono y texto de estado, texto de la promesa, «Programa, p. N ↗», evidencias con enlace (BOE o noticia, distinguidas) y fecha |
 | `SeccionIndicadores.astro` | `<details>` por temática con tabla de indicadores |
 | `FilaIndicador.astro` | Base, actual, variación (en pp si la unidad es %, si no en % relativo) coloreada según `sentido`, fuente |
 | `pages/index.astro` | Ancla y pestaña «Promesas» e «Indicadores» |
@@ -147,28 +151,32 @@ obtener(serie: string): Promise<{ valor: number; periodo: string; publicado: str
 
 ## Fase 6 — Revisión semanal del BOE
 
-`scripts/revision-semanal.ts`, con las opciones `--desde AAAA-MM-DD --hasta AAAA-MM-DD --simular`. Por defecto revisa los últimos 7 días.
+`scripts/revision-semanal.ts` tiene dos subcomandos, porque entre ellos corre la Claude Code Action:
 
-1. **Sumarios:** `GET https://www.boe.es/datosabiertos/api/boe/sumario/AAAAMMDD` con `Accept: application/json`, para cada día. Un 404 significa que ese día no hubo BOE. Quédate con las secciones I (Disposiciones generales) y III (Otras disposiciones), y en la V solo los anuncios de departamentos relevantes. Descarta lo que ya esté en `data/boe-revisados.json`.
+**`preparar`**, con las opciones `--desde AAAA-MM-DD --hasta AAAA-MM-DD`. Por defecto va desde el día siguiente al `hasta` del último informe de `data/revisiones/` hasta hoy.
+
+1. **Sumarios:** `GET https://www.boe.es/datosabiertos/api/boe/sumario/AAAAMMDD` con `Accept: application/json`, para cada día. Un 404 significa que ese día no hubo BOE. Quédate con las secciones I (Disposiciones generales) y III (Otras disposiciones), y en la V solo los anuncios de departamentos relevantes.
 2. **Prefiltro:** puntuación por coincidencia de departamento y de palabras clave con cada promesa no cumplida. Pasan las disposiciones que superan el umbral, con un máximo configurable (100 por defecto).
-3. **Análisis** (D1):
-   - **Sin `ANTHROPIC_API_KEY`:** propone `en-tramite` para las coincidencias más fuertes, con confianza «baja».
-   - **Con `ANTHROPIC_API_KEY`:**
-     - descarga el texto de cada candidata (`https://www.boe.es/diario_boe/xml.php?id=<id>`), recortando los anexos largos y avisando del recorte en el informe, nunca en silencio;
-     - el system prompt lleva el catálogo de promesas pendientes y en trámite (id, texto, tipo), con `cache_control`;
-     - el mensaje lleva la disposición;
-     - la respuesta usa structured outputs con este esquema: `{ coincidencias: [{ promesa, estadoPropuesto: "en-tramite" | "cumplida", justificacion, cita, confianza: "alta" | "media" | "baja" }] }`;
-     - el prompt explica las reglas de la especificación: cumplir frente a dar un primer paso, y no inferir intenciones;
-     - modelo `claude-opus-5-5`, con `effort` configurable (por defecto `medium`);
-     - gestiona `stop_reason: "refusal"` y los errores con las clases tipadas del SDK.
-4. **Aplicar:**
-   - añade evidencias y cambia estados solo si mejoran: nunca pasa de `cumplida` a otro estado ni marca `incumplida` de forma automática;
-   - guarda los ids revisados en `boe-revisados.json`;
-   - ejecuta `actualizar-indicadores`;
-   - escribe `data/revisiones/<fecha>.json` con las disposiciones revisadas, los cambios, los tokens consumidos y el coste estimado.
-5. **Resumen** en Markdown para el cuerpo de la pull request: tabla de promesas cambiadas (partido, promesa, antes → después, BOE con enlace, confianza, justificación), indicadores actualizados, indicadores anuales que toca revisar a mano y coste.
+3. **Material para el análisis** en `.revision/` (en `.gitignore`):
+   - `candidatas/<id>.txt`: el texto de cada candidata (`https://www.boe.es/diario_boe/xml.php?id=<id>`), recortando los anexos largos y avisando del recorte en el informe, nunca en silencio;
+   - `catalogo.json`: las promesas pendientes y en trámite (id, texto, tipo);
+   - `instrucciones.md`: generado a partir de `docs/criterios-analisis.md` (las reglas de la especificación: cumplir frente a dar un primer paso, no inferir intenciones, citar el texto literal) y el esquema de salida.
 
-**Comprobación:** ejecutar con `--simular` sobre una semana pasada real del BOE (sin clave, y con clave si ya existe) y revisar que las propuestas tienen sentido.
+**Análisis** (D1), entre los dos subcomandos:
+
+- **Con `CLAUDE_CODE_OAUTH_TOKEN` o `ANTHROPIC_API_KEY`:** la Claude Code Action lee `.revision/instrucciones.md` y escribe `.revision/analisis.json` con este esquema: `{ disposiciones: [{ boe, coincidencias: [{ promesa, estadoPropuesto: "en-tramite" | "cumplida", justificacion, cita, confianza: "alta" | "media" | "baja" }] }] }`. Las herramientas permitidas se limitan a leer y escribir dentro de `.revision/`.
+- **Sin ninguno:** `aplicar --sin-claude` no cambia ninguna promesa: lista las candidatas del prefiltro en la pull request, porque con auto-merge sus falsos positivos se publicarían sin revisión.
+
+**`aplicar`**, con la opción `--simular`:
+
+1. Valida `.revision/analisis.json` con Zod. Si no es válido, no aplica ningún cambio de promesas, lo dice en el informe y sigue con los indicadores.
+2. Comprueba que cada `promesa` existe y que cada `boe` estaba entre las candidatas.
+3. Añade evidencias y cambia estados solo si mejoran y con confianza suficiente («cumplida» con alta, «en trámite» con alta o media): nunca pasa de `cumplida` a otro estado ni marca `incumplida` de forma automática.
+4. Ejecuta `actualizar-indicadores`.
+5. Escribe `data/revisiones/<fecha>.json` con el rango de fechas, las candidatas y su análisis, los cambios, el modelo usado y la duración.
+6. Escribe el **resumen** en Markdown para el cuerpo de la pull request (`.revision/resumen.md`): tabla de promesas cambiadas (partido, promesa, antes → después, prueba con enlace, confianza, justificación), indicadores actualizados e indicadores anuales que toca revisar a mano.
+
+**Comprobación:** ejecutar `preparar` sobre una semana pasada real del BOE, después `aplicar --sin-claude --simular` y, con Claude Code en local (`claude -p` con las mismas instrucciones), `aplicar --simular`. Revisar que las propuestas tienen sentido.
 
 ## Fase 7 — GitHub Actions
 
@@ -179,13 +187,15 @@ obtener(serie: string): Promise<{ valor: number; periodo: string; publicado: str
 ```yaml
 on:
   schedule:
-    - cron: '0 7 * * 5'        # viernes 07:00 UTC
+    - cron: '0 8 * * 6'        # sábado 08:00 UTC, tras el BOE del sábado y la renovación del límite semanal
   workflow_dispatch:
     inputs:
       desde: { required: false }
       hasta: { required: false }
+      modelo: { required: false }
 permissions:
   contents: read               # la escritura va con el token de la GitHub App
+  id-token: write              # lo pide la Claude Code Action
 concurrency: revision-semanal
 ```
 
@@ -194,9 +204,11 @@ Pasos:
 1. checkout;
 2. setup-node con `.node-version`;
 3. `npm ci`;
-4. `actions/create-github-app-token` con los secretos `GOVCONTROL_APP_ID` y `GOVCONTROL_APP_PRIVATE_KEY` (D2a);
-5. `npm run revision` con `ANTHROPIC_API_KEY` (opcional);
-6. si hay cambios en `data/`, crea la rama `revision/<fecha>`, hace commit con la identidad de la App y abre la pull request con `gh pr create --body-file` usando el token de la App.
+4. `actions/create-github-app-token` con los secretos `GOVCONTROL_APP_ID` y `GOVCONTROL_APP_PRIVATE_KEY` (D2);
+5. `npm run revision:preparar`;
+6. si hay candidatas y existe `CLAUDE_CODE_OAUTH_TOKEN` o `ANTHROPIC_API_KEY`: `anthropics/claude-code-action` con el prompt «sigue `.revision/instrucciones.md`», el token de la suscripción (o la clave), el modelo de la entrada `modelo` o de la variable de repositorio `MODELO_ANALISIS` (por defecto `claude-opus-5-5`) y las herramientas limitadas a `.revision/`. Si fallan las dos, el workflow avisa y sigue sin Claude;
+7. `npm run revision:aplicar` (con `--sin-claude` si no hubo análisis);
+8. crea la rama `revision/<fecha>`, hace commit con la identidad de la App, abre la pull request con `gh pr create --body-file .revision/resumen.md` y activa el auto-merge con `gh pr merge --auto --squash`, todo con el token de la App. Siempre hay pull request, porque siempre hay informe.
 
 Si los secretos de la App no existen, el workflow termina con un aviso claro en lugar de fallar en silencio.
 
@@ -233,19 +245,20 @@ Una vez subido el primer commit a `main`:
    - permisos de repositorio: Contents en Read & write y Pull requests en Read & write;
    - instalarla **solo** en `govControl`;
    - guardar el App ID y una clave privada como secretos del repositorio: `GOVCONTROL_APP_ID` y `GOVCONTROL_APP_PRIVATE_KEY`.
-3. **Clave de Claude** (si D1 = B):
-   - en console.anthropic.com, crear el workspace `govcontrol` con un límite de gasto mensual;
-   - crear una API key en ese workspace y guardarla como secreto `ANTHROPIC_API_KEY`.
+3. **Token de la suscripción de Claude:**
+   - en tu PC, `claude setup-token` con tu cuenta Pro;
+   - guardar el token como secreto del repositorio `CLAUDE_CODE_OAUTH_TOKEN`;
+   - **no** crear también `ANTHROPIC_API_KEY`: si existe, tiene preferencia y se cobra por la API.
 4. **Protección de rama** (Settings → Rules → Rulesets → New branch ruleset, objetivo `main`, activo):
    - Restrict deletions;
    - Block force pushes;
-   - Require a pull request before merging;
+   - Require a pull request before merging, **sin aprobaciones obligatorias** (si no, el auto-merge no funciona);
    - Require status checks to pass, con el check del job de «Validar datos»;
    - en la lista de bypass, Repository admin solo para pull requests, para poder fusionar las tuyas.
-
-   Opcional: exigir 1 aprobación. En ese caso tú apruebas las pull requests de la App.
-5. **Actions:**
+5. **Repositorio y Actions:**
+   - Settings → General → Pull Requests → Allow auto-merge;
    - Settings → Actions → General → Workflow permissions en Read repository contents;
    - Fork pull request workflows → Require approval for all outside collaborators.
-6. Lanzar `Revisión semanal` a mano (`workflow_dispatch`) para comprobar que abre la pull request. Si ya hay toma de posesión, hacerlo con `desde` = esa fecha para rellenar el periodo.
-7. Cuando haya toma de posesión: poner la fecha en `data/gobierno.json` y fijar los valores base definitivos en una pull request revisada a mano. A partir de ahí, la CI los protege.
+6. Lanzar `Revisión semanal` a mano (`workflow_dispatch`) para comprobar que abre la pull request y que se fusiona sola.
+7. Tras las primeras semanas, mirar en claude.ai qué parte del límite semanal gasta el análisis y, si hace falta, bajar el máximo de candidatas o cambiar `MODELO_ANALISIS` a Sonnet o Haiku.
+8. Cuando haya toma de posesión, poner la fecha en `data/gobierno.json`. Es solo informativa: no cambia los valores base.

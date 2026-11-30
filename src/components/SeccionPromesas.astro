@@ -1,0 +1,216 @@
+---
+// Promesas: barra de filtros y un desplegable por partido, con otro por temática dentro.
+import { partidos, promesasPorPartido, resumenPartido, resumir } from '../datos';
+import { ESTADOS } from '../lib/estados';
+import LogoPartido from './LogoPartido.astro';
+import Promesa from './Promesa.astro';
+
+const filtros = [
+  { valor: 'todas', nombre: 'Todas' },
+  { valor: 'cumplida', nombre: ESTADOS.cumplida.plural },
+  { valor: 'en-tramite', nombre: ESTADOS['en-tramite'].plural },
+  { valor: 'pendiente', nombre: ESTADOS.pendiente.plural },
+  { valor: 'incumplida', nombre: ESTADOS.incumplida.plural },
+];
+---
+
+<section class="seccion contenedor" id="promesas" aria-labelledby="titulo-promesas">
+  <h2 class="seccion__titulo" id="titulo-promesas">Promesas</h2>
+  <p class="seccion__entradilla">
+    Medidas concretas y verificables de los programas electorales con los que PP y Vox concurrieron a las elecciones.
+    Una promesa se da por cumplida cuando una disposición del BOE (o, si no pasa por el BOE, una noticia) lo demuestra.{' '}
+    <a href="/metodologia/#promesas">Cómo se seleccionan y se evalúan</a>.
+  </p>
+
+  <div class="filtros" role="toolbar" aria-label="Filtrar promesas">
+    <div class="filtros__grupo" role="group" aria-label="Estado">
+      {
+        filtros.map((f) => (
+          <button type="button" class="boton" data-filtro={f.valor} aria-pressed={f.valor === 'todas' ? 'true' : 'false'}>
+            {f.valor !== 'todas' && (
+              <span class={`estado__icono estado--${f.valor}`} aria-hidden="true">
+                {ESTADOS[f.valor as keyof typeof ESTADOS].icono}
+              </span>
+            )}
+            {f.nombre}
+          </button>
+        ))
+      }
+    </div>
+    <div class="filtros__grupo">
+      <button type="button" class="boton" data-desplegar="abrir">Expandir todo</button>
+      <button type="button" class="boton" data-desplegar="cerrar">Contraer todo</button>
+    </div>
+  </div>
+  <p class="filtros__vacio atenuado" data-sin-resultados hidden>Ninguna promesa con ese estado.</p>
+
+  {
+    partidos.map((partido) => {
+      const r = resumenPartido(partido.id);
+      const grupos = promesasPorPartido.get(partido.id) ?? [];
+      return (
+        <details class="partido" id={`promesas-${partido.id}`} style={`--color-partido: ${partido.color}`}>
+          <summary class="partido__resumen">
+            <span class="triangulo" aria-hidden="true">▸</span>
+            <LogoPartido partido={partido} alto={32} />
+            <span class="partido__nombre">{partido.nombre}</span>
+            <span class="partido__barra" aria-hidden="true">
+              <span style={`width: ${r.porcentaje}%`} />
+            </span>
+            <span class="partido__cifras cifra">
+              <strong>{r.porcentaje} %</strong>
+              <span class="atenuado">
+                {r.cumplidas} de {r.total} cumplidas
+              </span>
+            </span>
+          </summary>
+          <div class="partido__cuerpo">
+            <p class="partido__desglose atenuado cifra">
+              {r.cumplidas} cumplidas · {r.enTramite} en trámite · {r.pendientes} pendientes · {r.incumplidas} incumplidas
+              · Fuente: <a href={partido.programa.url} rel="external">{partido.programa.titulo}</a>
+            </p>
+            {grupos.length === 0 && <p class="atenuado">Todavía no hay promesas registradas.</p>}
+            {grupos.map(({ tematica, promesas }) => {
+              const rt = resumir(promesas);
+              return (
+                <details class="tematica" data-tematica>
+                  <summary class="tematica__resumen">
+                    <span class="triangulo" aria-hidden="true">▸</span>
+                    <span class="tematica__nombre">{tematica.nombre}</span>
+                    <span class="tematica__cifras atenuado cifra">
+                      {rt.cumplidas} de {rt.total} cumplidas
+                      {rt.enTramite > 0 && <> · {rt.enTramite} en trámite</>}
+                    </span>
+                  </summary>
+                  <ul class="tematica__lista">
+                    {promesas.map((p) => (
+                      <Promesa promesa={p} partido={partido} />
+                    ))}
+                  </ul>
+                </details>
+              );
+            })}
+          </div>
+        </details>
+      );
+    })
+  }
+</section>
+
+<style>
+  .filtros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+    padding-block: 10px;
+    border-block: 1px solid var(--rule);
+  }
+
+  .filtros__grupo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .boton[aria-pressed='true'] .estado__icono {
+    color: inherit;
+  }
+
+  .partido {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .partido__resumen {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    padding-block: 16px;
+    scroll-margin-top: 56px;
+  }
+
+  .partido {
+    scroll-margin-top: 56px;
+  }
+
+  .partido__nombre {
+    font-family: var(--font-serif);
+    font-size: 1.45rem;
+    font-weight: 600;
+  }
+
+  .partido__barra {
+    flex: 1 1 160px;
+    max-width: 320px;
+    height: 8px;
+    background: var(--surface-2);
+    box-shadow: inset 0 0 0 1px var(--rule);
+  }
+
+  .partido__barra span {
+    display: block;
+    height: 100%;
+    background: var(--color-partido);
+  }
+
+  .partido__cifras {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+    font-size: 0.9rem;
+  }
+
+  .partido__cuerpo {
+    padding: 0 0 16px 24px;
+  }
+
+  .partido__desglose {
+    margin: 0 0 10px;
+    font-size: 0.82rem;
+  }
+
+  .tematica {
+    border-top: 1px solid var(--rule);
+  }
+
+  .tematica__resumen {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 12px;
+    padding-block: 10px;
+  }
+
+  .tematica__nombre {
+    font-weight: 600;
+  }
+
+  .tematica__cifras {
+    margin-left: auto;
+    font-size: 0.82rem;
+  }
+
+  .tematica__lista {
+    margin: 0 0 8px;
+    padding: 0 0 0 24px;
+    list-style: none;
+  }
+
+  @media (max-width: 640px) {
+    .partido__cuerpo {
+      padding-left: 0;
+    }
+
+    .tematica__lista {
+      padding-left: 0;
+    }
+
+    .partido__barra {
+      order: 5;
+      flex-basis: 100%;
+      max-width: none;
+    }
+  }
+</style>

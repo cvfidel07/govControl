@@ -1,0 +1,58 @@
+---
+import { REPO_URL, NOMBRE_WEB } from '../config/site';
+import { ultimaRevision } from '../datos';
+import { fecha } from '../lib/formato';
+---
+
+<footer class="pie">
+  <div class="contenedor">
+    <ul class="pie__enlaces">
+      <li><a href="/metodologia/">Metodología</a></li>
+      <li><a href={REPO_URL}>Código fuente</a></li>
+      <li><a href={`${REPO_URL}/blob/main/LICENSE`}>Licencia MIT</a></li>
+      {
+        ultimaRevision && (
+          <li>
+            <a href={`${REPO_URL}/blob/main/data/revisiones/${ultimaRevision.fecha}.json`}>
+              Última revisión: {fecha(ultimaRevision.fecha)}
+            </a>
+          </li>
+        )
+      }
+    </ul>
+    <p>
+      {NOMBRE_WEB} es una web independiente. No está afiliada a ningún partido político, institución ni medio de
+      comunicación. Los indicadores muestran cómo evoluciona el país durante el mandato, no que el Gobierno sea su único
+      responsable.
+    </p>
+    <p>
+      Los nombres y logotipos de los partidos son marcas de sus titulares y se usan solo con fines informativos.
+    </p>
+  </div>
+</footer>
+
+<style>
+  .pie {
+    margin-top: 48px;
+    padding-block: 24px 40px;
+    border-top: 3px solid var(--rule-strong);
+    color: var(--text-muted);
+    font-size: 0.82rem;
+  }
+
+  .pie__enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+    margin: 0 0 14px;
+    padding: 0;
+    color: var(--text);
+    font-weight: 600;
+    list-style: none;
+  }
+
+  .pie p {
+    max-width: 75ch;
+    margin: 0 0 8px;
+  }
+</style>

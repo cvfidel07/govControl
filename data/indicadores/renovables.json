@@ -1,0 +1,32 @@
+{
+  "nombre": "Renovables en la generación eléctrica",
+  "tematica": "energia",
+  "descripcion": "Porcentaje de la electricidad generada en el sistema eléctrico nacional que procede de fuentes renovables.",
+  "unidad": "%",
+  "decimales": 1,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "Red Eléctrica (REData)",
+    "url": "https://www.ree.es/es/datos/generacion",
+    "api": "ree:generacion/evolucion-renovable-no-renovable?time_trunc=month"
+  },
+  "periodicidad": "mensual",
+  "base": {
+    "valor": 48.5,
+    "periodo": "2026-10",
+    "publicado": "2026-11-11"
+  },
+  "actual": {
+    "valor": 48.5,
+    "periodo": "2026-10",
+    "publicado": "2026-11-11"
+  },
+  "historico": [
+    {
+      "valor": 48.5,
+      "periodo": "2026-10",
+      "publicado": "2026-11-11"
+    }
+  ],
+  "nota": "Último mes completo. Dato provisional de REE; la fecha de publicación es la de última actualización que da la API (last-update). Valor = percentage de la serie «Renovable» × 100."
+}

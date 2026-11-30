@@ -1,0 +1,48 @@
+---
+// Logo oficial del partido o, si no hay, sus siglas en su color.
+import type { Partido } from '../datos';
+
+interface Props {
+  partido: Partido;
+  /** Alto en px. */
+  alto?: number;
+}
+
+const { partido, alto = 28 } = Astro.props;
+---
+
+{
+  partido.logo ? (
+    <img class="logo" src={partido.logo} alt={partido.siglas} height={alto} style={`height: ${alto}px`} />
+  ) : (
+    <span class="siglas" style={`--color-partido: ${partido.color}; font-size: ${alto * 0.6}px`}>
+      {partido.siglas}
+    </span>
+  )
+}
+
+<style>
+  .logo {
+    display: block;
+    width: auto;
+    max-width: 90px;
+    object-fit: contain;
+  }
+
+  /* Los logos oficiales son para fondo claro: en modo oscuro van sobre una pastilla blanca. */
+  :global([data-theme='dark']) .logo {
+    box-sizing: content-box;
+    padding: 2px 5px;
+    border-radius: 3px;
+    background: #fff;
+  }
+
+  .siglas {
+    padding: 0.15em 0.4em;
+    border-radius: 2px;
+    background: var(--color-partido);
+    color: #fff;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+  }
+</style>

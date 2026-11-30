@@ -1,0 +1,34 @@
+{
+  "nombre": "Afiliados a la Seguridad Social",
+  "tematica": "empleo",
+  "descripcion": "Media mensual de trabajadores afiliados en alta laboral a la Seguridad Social (serie original).",
+  "unidad": "personas",
+  "decimales": 0,
+  "sentido": "sube-mejor",
+  "variacion": "relativa",
+  "fuente": {
+    "nombre": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+    "url": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10/EST290",
+    "api": null
+  },
+  "periodicidad": "mensual",
+  "base": {
+    "valor": 22624165,
+    "periodo": "2026-10",
+    "publicado": "2026-11-04"
+  },
+  "actual": {
+    "valor": 22624165,
+    "periodo": "2026-10",
+    "publicado": "2026-11-04"
+  },
+  "historico": [
+    {
+      "valor": 22624165,
+      "periodo": "2026-10",
+      "publicado": "2026-11-04"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Sin API pública utilizable. Se actualiza a mano con la nota de prensa mensual del Ministerio (primeros días de cada mes) o con la «Afiliación media mensual» de la Seguridad Social, tomando la media de afiliados de la serie original. El dato de octubre de 2026 sale de la nota de prensa del 4-11-2026."
+}

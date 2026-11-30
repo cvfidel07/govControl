@@ -1,0 +1,33 @@
+{
+  "nombre": "Espera media para intervención quirúrgica",
+  "tematica": "sanidad",
+  "descripcion": "Promedio de días que llevan esperando los pacientes pendientes de una intervención quirúrgica no urgente en el Sistema Nacional de Salud.",
+  "unidad": "días",
+  "decimales": 0,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "Ministerio de Sanidad, Sistema de Información de Listas de Espera del SNS",
+    "url": "https://www.sanidad.gob.es/estadEstudios/estadisticas/inforRecopilaciones/listaEspera.htm",
+    "api": null
+  },
+  "periodicidad": "semestral",
+  "base": {
+    "valor": 122,
+    "periodo": "2025-12",
+    "publicado": "2026-09-24"
+  },
+  "actual": {
+    "valor": 122,
+    "periodo": "2025-12",
+    "publicado": "2026-09-24"
+  },
+  "historico": [
+    {
+      "valor": 122,
+      "periodo": "2025-12",
+      "publicado": "2026-09-24"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Situación a 31 de diciembre de 2025, versión rectificada publicada el 24 de septiembre de 2026 por la corrección de los datos de Castilla-La Mancha (la versión inicial daba 121 días; no consta su fecha de publicación). Sin API: se actualiza a mano con el informe «Indicadores Resumen» (PDF), fila TOTAL de la columna «Tiempo medio de espera»."
+}

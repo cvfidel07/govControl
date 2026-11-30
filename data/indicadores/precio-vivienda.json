@@ -1,0 +1,31 @@
+{
+  "nombre": "Índice de Precios de Vivienda (interanual)",
+  "tematica": "vivienda",
+  "descripcion": "Variación del precio de la vivienda libre, nueva y de segunda mano, respecto al mismo trimestre del año anterior.",
+  "unidad": "%",
+  "decimales": 1,
+  "sentido": "neutro",
+  "fuente": {
+    "nombre": "INE (Índice de Precios de Vivienda)",
+    "url": "https://www.ine.es/consul/serie.do?s=IPV1376",
+    "api": "ine:IPV1376"
+  },
+  "periodicidad": "trimestral",
+  "base": {
+    "valor": 12.2,
+    "periodo": "2026-T2",
+    "publicado": "2026-09-07"
+  },
+  "actual": {
+    "valor": 12.2,
+    "periodo": "2026-T2",
+    "publicado": "2026-09-07"
+  },
+  "historico": [
+    {
+      "valor": 12.2,
+      "periodo": "2026-T2",
+      "publicado": "2026-09-07"
+    }
+  ]
+}

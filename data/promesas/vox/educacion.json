@@ -1,0 +1,80 @@
+[
+  {
+    "id": "vox-edu-001",
+    "texto": "Igualar las oportunidades para todos los alumnos españoles: unificar currículo, evaluaciones nacionales e inspección. Reválidas y EVAU única.",
+    "literal": true,
+    "pagina": 41,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "enseñanzas mínimas",
+      "currículo",
+      "evaluación",
+      "prueba de acceso a la universidad",
+      "reválida"
+    ],
+    "departamentos": [
+      "Educación"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-edu-002",
+    "texto": "Se garantizará la educación en español en todo el territorio nacional.",
+    "literal": true,
+    "pagina": 41,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "lengua castellana",
+      "lengua vehicular",
+      "enseñanza",
+      "lenguas cooficiales"
+    ],
+    "departamentos": [
+      "Educación"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-edu-003",
+    "texto": "Derogación de la LOMLOE y recuperación de una enseñanza basada en el esfuerzo, el saber, el mérito, la exigencia, la disciplina y la responsabilidad personal.",
+    "literal": true,
+    "pagina": 41,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Ley Orgánica de Educación",
+      "LOMLOE",
+      "Ley Orgánica 3/2020",
+      "derogación"
+    ],
+    "departamentos": [
+      "Educación"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-edu-004",
+    "texto": "Establecimiento de un número máximo por aula de alumnos procedentes de otras culturas o con dominio insuficiente del español. Creación de aulas específicas de nivelación, donde los alumnos que se incorporen tarde al sistema español alcancen el nivel requerido antes de integrarse en su clase, sin ralentizar a sus compañeros y con más posibilidades de éxito para ellos mismos.",
+    "literal": true,
+    "pagina": 42,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "ratio",
+      "alumnado extranjero",
+      "aulas de enlace",
+      "escolarización",
+      "incorporación tardía"
+    ],
+    "departamentos": [
+      "Educación"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

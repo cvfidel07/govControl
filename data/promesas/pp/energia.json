@@ -1,0 +1,83 @@
+[
+  {
+    "id": "pp-ene-001",
+    "texto": "Eliminaremos el calendario de cierre de Almaraz, Ascó, Vandellós, Cofrentes y Trillo. En los primeros cien días de Gobierno tramitaremos la extensión de su vida útil con el visto bueno del Consejo de Seguridad Nuclear, garantizando la seguridad de las instalaciones.",
+    "literal": true,
+    "pagina": 54,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "central nuclear",
+      "autorización de explotación",
+      "Almaraz",
+      "renovación",
+      "Consejo de Seguridad Nuclear"
+    ],
+    "departamentos": [
+      "Transición Ecológica",
+      "Energía"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-ene-002",
+    "texto": "Eliminaremos de inmediato el impuesto del 7% a la producción eléctrica y reduciremos la carga fiscal del recibo.",
+    "literal": true,
+    "pagina": 54,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "impuesto sobre el valor de la producción de energía eléctrica",
+      "energía eléctrica",
+      "tributos",
+      "Ley 15/2012"
+    ],
+    "departamentos": [
+      "Hacienda",
+      "Transición Ecológica"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-ene-003",
+    "texto": "Los hogares más vulnerables tendrán una Tarifa Social Única que sustituirá y mejorará los actuales bonos eléctrico y térmico.",
+    "literal": true,
+    "pagina": 54,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "bono social",
+      "consumidor vulnerable",
+      "bono social térmico",
+      "tarifa social"
+    ],
+    "departamentos": [
+      "Transición Ecológica",
+      "Energía"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-ene-004",
+    "texto": "Promoveremos un Pacto Nacional del Agua. Dentro del Plan Nacional de Infraestructuras, movilizaremos hasta 40.000 millones de euros en inversiones hasta 2030.",
+    "literal": true,
+    "pagina": 37,
+    "tipo": "presupuestaria",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "agua",
+      "infraestructuras hidráulicas",
+      "desalación",
+      "regadíos",
+      "Plan Hidrológico"
+    ],
+    "departamentos": [
+      "Transición Ecológica"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

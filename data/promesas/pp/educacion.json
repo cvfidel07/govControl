@@ -1,0 +1,78 @@
+[
+  {
+    "id": "pp-edu-001",
+    "texto": "Acordaremos con docentes, inspectores, expertos y familias un nuevo marco educativo que sustituya a la LOMLOE.",
+    "literal": true,
+    "pagina": 51,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Ley Orgánica de Educación",
+      "LOMLOE",
+      "Ley Orgánica 3/2020",
+      "sistema educativo"
+    ],
+    "departamentos": [
+      "Educación"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-edu-002",
+    "texto": "Garantizaremos el derecho constitucional de recibir enseñanza en castellano en todas las etapas del sistema educativo y en toda la Nación, desde el respeto a las lenguas cooficiales de cada una de las Comunidades y en cumplimiento de las sentencias judiciales.",
+    "literal": true,
+    "pagina": 32,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "lengua castellana",
+      "enseñanza",
+      "lengua vehicular",
+      "lenguas cooficiales"
+    ],
+    "departamentos": [
+      "Educación"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-edu-003",
+    "texto": "En la ESO volverá a pasarse de curso con las asignaturas aprobadas. El alumno que vaya mal tendrá refuerzo obligatorio antes de tener que repetir.",
+    "literal": true,
+    "pagina": 52,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Educación Secundaria Obligatoria",
+      "promoción",
+      "evaluación",
+      "enseñanzas mínimas"
+    ],
+    "departamentos": [
+      "Educación"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-edu-004",
+    "texto": "España tendrá su mejor resultado en PISA en cuatro años.",
+    "literal": true,
+    "pagina": 51,
+    "tipo": "resultado",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "PISA",
+      "evaluación",
+      "competencias",
+      "rendimiento"
+    ],
+    "departamentos": [
+      "Educación"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "nombre": "Global Peace Index",
+  "tematica": "convivencia",
+  "descripcion": "Nivel de paz interna y externa del país según el Institute for Economics & Peace; cuanto más baja la puntuación, más pacífico.",
+  "unidad": "puntos",
+  "decimales": 3,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "Institute for Economics & Peace",
+    "url": "https://www.visionofhumanity.org/wp-content/uploads/2026/06/Global-Peace-Index-2026-Report.pdf",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 1.654,
+    "periodo": "2026",
+    "publicado": "2026-06-09"
+  },
+  "actual": {
+    "valor": 1.654,
+    "periodo": "2026",
+    "publicado": "2026-06-09"
+  },
+  "historico": [
+    {
+      "valor": 1.654,
+      "periodo": "2026",
+      "publicado": "2026-06-09"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Edición «Global Peace Index 2026»: España obtiene 1,654 y ocupa el puesto 27 de 163. El informe se publicó en junio de 2026; la fecha exacta no figura en la fuente y se usa la primera cobertura verificable (9 de junio de 2026). Sin API: se actualiza a mano con cada edición, que sale en junio."
+}

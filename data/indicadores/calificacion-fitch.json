@@ -1,0 +1,36 @@
+{
+  "nombre": "Calificación soberana (Fitch)",
+  "tematica": "economia",
+  "descripcion": "Nota de Fitch a la deuda a largo plazo del Reino de España, en una escala de 1 a 22 (AAA = 22).",
+  "unidad": "escala 1-22",
+  "decimales": 0,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "Fitch (vía Tesoro Público)",
+    "url": "https://www.tesoro.es/deuda-publica/calificacion-crediticia",
+    "api": null
+  },
+  "periodicidad": "irregular",
+  "base": {
+    "valor": 17,
+    "periodo": "2025-09-26",
+    "publicado": "2025-09-26",
+    "etiqueta": "A"
+  },
+  "actual": {
+    "valor": 17,
+    "periodo": "2025-09-26",
+    "publicado": "2025-09-26",
+    "etiqueta": "A"
+  },
+  "historico": [
+    {
+      "valor": 17,
+      "periodo": "2025-09-26",
+      "publicado": "2025-09-26",
+      "etiqueta": "A"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Perspectiva estable. Sin API: se actualiza a mano con la tabla de calificaciones del Tesoro Público o el comunicado de la agencia. El periodo es la fecha de la última acción de calificación que recoge el Tesoro."
+}

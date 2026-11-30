@@ -1,0 +1,106 @@
+[
+  {
+    "id": "vox-ene-001",
+    "texto": "Bajada masiva de los impuestos de la energía eléctrica a familias, empresas e industrias españolas. Fin de la doble imposición.",
+    "literal": true,
+    "pagina": 11,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Impuesto Especial sobre la Electricidad",
+      "valor de la producción de energía eléctrica",
+      "energía eléctrica",
+      "IVA",
+      "tipo impositivo"
+    ],
+    "departamentos": [
+      "Hacienda",
+      "Transición Ecológica"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-ene-002",
+    "texto": "Fin del tope regulatorio a la inversión en redes eléctricas. Eliminar el tope a la inversión en redes para que España tenga la red eléctrica que necesita para crecer, contratar y construir vivienda.",
+    "literal": true,
+    "pagina": 11,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "redes de transporte",
+      "distribución de energía eléctrica",
+      "límite de inversión",
+      "planificación",
+      "retribución"
+    ],
+    "departamentos": [
+      "Transición Ecológica",
+      "Energía"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-ene-003",
+    "texto": "Recuperar urgentemente el plan nuclear nacional. Se garantizará la supervivencia de las centrales nucleares actuales, derogando el calendario de cierre.",
+    "literal": true,
+    "pagina": 12,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "centrales nucleares",
+      "energía nuclear",
+      "cierre",
+      "autorización de explotación",
+      "Plan General de Residuos Radiactivos"
+    ],
+    "departamentos": [
+      "Transición Ecológica",
+      "Energía"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-ene-004",
+    "texto": "Revertir las normativas que atacan frontalmente a la industria nacional (prohibición de motores de combustión, impuestos a las emisiones de CO2) inspiradas en el Pacto Verde Europeo, la Agenda 2030 y otros acuerdos no sometidos a votación por los españoles.",
+    "literal": true,
+    "pagina": 11,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "cambio climático",
+      "motores de combustión",
+      "emisiones de CO2",
+      "derechos de emisión",
+      "Ley 7/2021"
+    ],
+    "departamentos": [
+      "Transición Ecológica",
+      "Industria"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-ene-005",
+    "texto": "Acabar con todas las imposiciones climáticas como el Pacto Verde que castigan nuestra industria, nuestro campo o que coartan la libertad de circulación de los españoles, como la imposición de ZBE.",
+    "literal": true,
+    "pagina": 29,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "zonas de bajas emisiones",
+      "Ley 7/2021",
+      "cambio climático",
+      "movilidad"
+    ],
+    "departamentos": [
+      "Transición Ecológica",
+      "Transportes"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "nombre": "Índice de precios del alquiler (interanual)",
+  "tematica": "vivienda",
+  "descripcion": "Variación anual del precio de la vivienda en alquiler, según el Índice de Precios de Vivienda en Alquiler.",
+  "unidad": "%",
+  "decimales": 1,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "INE (Índice de Precios de Vivienda en Alquiler)",
+    "url": "https://www.ine.es/consul/serie.do?s=IPVA5016",
+    "api": "ine:IPVA5016"
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 3.5,
+    "periodo": "2024",
+    "publicado": "2026-05-11"
+  },
+  "actual": {
+    "valor": 3.5,
+    "periodo": "2024",
+    "publicado": "2026-05-11"
+  },
+  "historico": [
+    {
+      "valor": 3.5,
+      "periodo": "2024",
+      "publicado": "2026-05-11"
+    }
+  ],
+  "nota": "Total nacional, todos los tipos de vivienda. El índice se publica con más de un año de desfase."
+}

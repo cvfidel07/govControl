@@ -1,0 +1,41 @@
+[
+  {
+    "id": "pp-ext-001",
+    "texto": "Aprobaremos una ley de programación y financiación de la defensa, con objetivos de personal y material a medio y largo plazo.",
+    "literal": true,
+    "pagina": 21,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "defensa",
+      "programación",
+      "financiación",
+      "Fuerzas Armadas"
+    ],
+    "departamentos": [
+      "Defensa"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-ext-002",
+    "texto": "Aumentar los efectivos de las Fuerzas Armadas, reconocer a los militares como profesión de riesgo y mejorar sus retribuciones.",
+    "literal": false,
+    "pagina": 21,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Fuerzas Armadas",
+      "profesión de riesgo",
+      "retribuciones",
+      "carrera militar",
+      "efectivos"
+    ],
+    "departamentos": [
+      "Defensa"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

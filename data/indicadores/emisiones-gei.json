@@ -1,0 +1,32 @@
+{
+  "nombre": "Emisiones de gases de efecto invernadero",
+  "tematica": "energia",
+  "descripcion": "Emisiones brutas de gases de efecto invernadero de España, sin contar las absorciones del sector forestal y de usos del suelo (LULUCF).",
+  "unidad": "Mt CO2-eq",
+  "decimales": 2,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "MITECO, Inventario Nacional de GEI / Eurostat",
+    "url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/sistema-espanol-de-inventario-sei-/inventario-gases-efecto-invernadero.html",
+    "api": "eurostat:env_air_gge?geo=ES&unit=MIO_T&airpol=GHG&src_crf=TOTX4_MEMO"
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 270.74,
+    "periodo": "2025",
+    "publicado": "2026-08-03"
+  },
+  "actual": {
+    "valor": 270.74,
+    "periodo": "2025",
+    "publicado": "2026-08-03"
+  },
+  "historico": [
+    {
+      "valor": 270.74,
+      "periodo": "2025",
+      "publicado": "2026-08-03"
+    }
+  ],
+  "nota": "Avance del inventario de 2025 de MITECO (estimación provisional; el inventario definitivo de 2025 se elabora en el cuarto trimestre de 2026). La fecha es la de última modificación del PDF de la nota de avance, que no indica fecha. La API de Eurostat da el inventario definitivo con más retraso (último dato hoy: 2024, 267,71 Mt)."
+}

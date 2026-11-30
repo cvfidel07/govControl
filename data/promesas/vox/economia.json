@@ -1,0 +1,102 @@
+[
+  {
+    "id": "vox-eco-001",
+    "texto": "Reforma del sistema de tributación sobre la renta (IRPF). Simplificación y bajada del IRPF. Reducción del tipo aplicable del IRPF para cada contribuyente o familia en función del número de hijos.",
+    "literal": true,
+    "pagina": 9,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Impuesto sobre la Renta de las Personas Físicas",
+      "IRPF",
+      "tipos de gravamen",
+      "mínimo por descendientes",
+      "reforma tributaria"
+    ],
+    "departamentos": [
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-eco-002",
+    "texto": "Rebaja del tipo reducido y del tipo general del IVA atendiendo prioritariamente a productos esenciales y de primera necesidad.",
+    "literal": true,
+    "pagina": 9,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Impuesto sobre el Valor Añadido",
+      "IVA",
+      "tipo reducido",
+      "tipo general",
+      "primera necesidad"
+    ],
+    "departamentos": [
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-eco-003",
+    "texto": "Reducir el tipo del Impuesto de Sociedades con el fin de promover la dinamización de nuestra economía, el crecimiento de nuestras empresas y la creación efectiva de empleo.",
+    "literal": true,
+    "pagina": 9,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Impuesto sobre Sociedades",
+      "tipo de gravamen",
+      "Ley 27/2014"
+    ],
+    "departamentos": [
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-eco-004",
+    "texto": "Ley de Unidad de Mercado: lo que es legal en una región de España lo es en toda España; cualquier empresa, profesional o producto que ya opere legalmente en una Comunidad Autónoma podrá hacerlo en el resto del territorio nacional sin trámites, licencias ni registros adicionales.",
+    "literal": false,
+    "pagina": 28,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "unidad de mercado",
+      "Ley 20/2013",
+      "garantía de la unidad de mercado",
+      "licencias",
+      "libre circulación"
+    ],
+    "departamentos": [
+      "Economía",
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-eco-005",
+    "texto": "Reducir progresivamente hasta su eliminación total las subvenciones a partidos, sindicatos, patronales, ONGs, observatorios y otros organismos ideológicos.",
+    "literal": true,
+    "pagina": 29,
+    "tipo": "presupuestaria",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "subvenciones",
+      "partidos políticos",
+      "organizaciones sindicales",
+      "organizaciones empresariales",
+      "Presupuestos Generales del Estado"
+    ],
+    "departamentos": [
+      "Hacienda",
+      "Trabajo"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "vox-san-001",
+    "texto": "Misma atención de calidad para todos los españoles: tarjeta sanitaria única con historia clínica compartida en todo el territorio nacional.",
+    "literal": true,
+    "pagina": 37,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "tarjeta sanitaria",
+      "historia clínica",
+      "Sistema Nacional de Salud",
+      "interoperabilidad"
+    ],
+    "departamentos": [
+      "Sanidad"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-san-002",
+    "texto": "Garantizar que el desconocimiento de las lenguas regionales no sea en ningún caso impedimento para el acceso por oposición a plazas de personal sanitario ni un perjuicio para los pacientes.",
+    "literal": true,
+    "pagina": 37,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "personal estatutario",
+      "lenguas cooficiales",
+      "acceso",
+      "servicios de salud",
+      "requisitos"
+    ],
+    "departamentos": [
+      "Sanidad"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-san-003",
+    "texto": "Plan nacional de reducción de listas de espera y mejora de la atención sanitaria.",
+    "literal": true,
+    "pagina": 37,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "listas de espera",
+      "plan",
+      "tiempos máximos de acceso",
+      "Consejo Interterritorial"
+    ],
+    "departamentos": [
+      "Sanidad"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

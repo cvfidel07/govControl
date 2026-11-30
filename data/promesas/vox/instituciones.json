@@ -1,0 +1,100 @@
+[
+  {
+    "id": "vox-ins-001",
+    "texto": "Modificar la Ley Orgánica del Poder Judicial para que los doce vocales de procedencia judicial del Consejo General del Poder Judicial sean elegidos mediante voto personal, directo y secreto por y entre los propios jueces y magistrados, terminando con el sistema de cuotas partidistas.",
+    "literal": true,
+    "pagina": 55,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Ley Orgánica del Poder Judicial",
+      "Consejo General del Poder Judicial",
+      "vocales",
+      "elección"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-ins-002",
+    "texto": "Derogar tres normas por cada una que se apruebe. Cada ley nueva tendrá que identificar, en su propio texto, qué tres normas vigentes deroga. Sin esa identificación, no se tramita ni se aprueba.",
+    "literal": true,
+    "pagina": 28,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Ley del Gobierno",
+      "calidad normativa",
+      "buena regulación",
+      "derogación",
+      "simplificación normativa"
+    ],
+    "departamentos": [
+      "Presidencia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-ins-003",
+    "texto": "Silencio administrativo positivo y declaración responsable como regla general. Si la Administración no contesta en plazo, el ciudadano ha de poder seguir adelante con su proyecto. Y si una actividad no entraña riesgo, basta con declararla para empezar a ejercerla.",
+    "literal": true,
+    "pagina": 28,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "silencio administrativo",
+      "declaración responsable",
+      "Procedimiento Administrativo Común",
+      "Ley 39/2015"
+    ],
+    "departamentos": [
+      "Función Pública",
+      "Presidencia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-ins-004",
+    "texto": "Prohibir los indultos para delitos relacionados con la corrupción política, la forma política del Estado o la integridad territorial.",
+    "literal": true,
+    "pagina": 56,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "indulto",
+      "gracia de indulto",
+      "Ley de 18 de junio de 1870",
+      "corrupción"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-ins-005",
+    "texto": "Limpiar RTVE de comisarios políticos, acabar con el despilfarro y ponerla al servicio de los españoles. Reforma integral de la Radio y la Televisión pública para que preste un verdadero servicio público informando con objetividad y pluralidad.",
+    "literal": true,
+    "pagina": 58,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Corporación de Radio y Televisión Española",
+      "RTVE",
+      "Ley 17/2006",
+      "consejo de administración"
+    ],
+    "departamentos": [
+      "Presidencia",
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

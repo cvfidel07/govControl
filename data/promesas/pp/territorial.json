@@ -1,0 +1,60 @@
+[
+  {
+    "id": "pp-ter-001",
+    "texto": "Recuperaremos en el Código Penal el delito de sedición, adaptado a la legislación contemporánea, y el de convocatoria de referéndum ilegal.",
+    "literal": true,
+    "pagina": 15,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "sedición",
+      "Código Penal",
+      "referéndum ilegal",
+      "orden constitucional"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-ter-002",
+    "texto": "Convocar la Conferencia de Presidentes al inicio de la legislatura para sentar las bases de un nuevo modelo de financiación autonómica, acordado de forma multilateral en el Consejo de Política Fiscal y Financiera y llevado a las Cortes, con un fondo de nivelación transitorio financiado por el Estado hasta que entre en vigor el nuevo sistema.",
+    "literal": false,
+    "pagina": 33,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "financiación autonómica",
+      "Comunidades Autónomas",
+      "fondo de nivelación",
+      "Consejo de Política Fiscal y Financiera"
+    ],
+    "departamentos": [
+      "Hacienda",
+      "Política Territorial"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-ter-003",
+    "texto": "Propondremos la reforma del Reglamento de la Cámara para que los debates parlamentarios se desarrollen en la lengua común de todos los españoles.",
+    "literal": true,
+    "pagina": 37,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Reglamento del Congreso",
+      "lengua castellana",
+      "lenguas cooficiales",
+      "debates parlamentarios"
+    ],
+    "departamentos": [
+      "Presidencia"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

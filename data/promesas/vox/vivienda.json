@@ -1,0 +1,103 @@
+[
+  {
+    "id": "vox-viv-001",
+    "texto": "Reforma de la Ley del Suelo. Volver a ver grúas en los cielos. Incrementar de manera sustancial y sostenida en el tiempo la construcción de vivienda nueva: ampliación de suelo disponible, agilización de procedimientos, supresión de trabas regulatorias innecesarias, simplificación administrativa.",
+    "literal": true,
+    "pagina": 23,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Ley de Suelo",
+      "Rehabilitación Urbana",
+      "texto refundido",
+      "suelo",
+      "urbanismo"
+    ],
+    "departamentos": [
+      "Vivienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-viv-002",
+    "texto": "Recuperar la seguridad jurídica y una oferta de alquileres estable, abundante y asequible. Derogación de la Ley de Vivienda.",
+    "literal": true,
+    "pagina": 23,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "derecho a la vivienda",
+      "Ley 12/2023",
+      "derogación",
+      "arrendamientos urbanos"
+    ],
+    "departamentos": [
+      "Vivienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-viv-003",
+    "texto": "Desalojo de la vivienda okupada en menos de 24 horas y recuperación inmediata de la posesión por su legítimo titular, el propietario.",
+    "literal": true,
+    "pagina": 24,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "ocupación ilegal",
+      "desalojo",
+      "Enjuiciamiento Civil",
+      "recuperación de la posesión",
+      "usurpación"
+    ],
+    "departamentos": [
+      "Justicia",
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-viv-004",
+    "texto": "Prohibición del arrendamiento a inmigrantes ilegales. Exigir la verificación previa de la residencia legal como requisito obligatorio para la formalización de contratos de alquiler, control del fraude en el empadronamiento por parte de okupas e inmigrantes ilegales, impidiendo que disfruten de los derechos que ello concede y fin de los pisos patera, domicilios ficticios y alojamientos ilegales.",
+    "literal": true,
+    "pagina": 24,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "arrendamientos urbanos",
+      "residencia legal",
+      "contrato de arrendamiento",
+      "empadronamiento",
+      "extranjeros"
+    ],
+    "departamentos": [
+      "Vivienda",
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-viv-005",
+    "texto": "La primera vivienda habitual de una familia española no paga impuestos. Tipo 0% de IVA para la compra de tu primera vivienda habitual -de nueva construcción- y bonificación 100% del ITP para la compra de tu primera vivienda habitual -de segunda mano-.",
+    "literal": true,
+    "pagina": 24,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Impuesto sobre el Valor Añadido",
+      "vivienda habitual",
+      "Transmisiones Patrimoniales",
+      "tipo cero",
+      "adquisición de vivienda"
+    ],
+    "departamentos": [
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "pp-san-001",
+    "texto": "Pondremos en marcha, de acuerdo con las Comunidades Autónomas y respetando sus competencias de gestión, un plan urgente de reducción de listas de espera para asegurar una atención ágil y de calidad.",
+    "literal": true,
+    "pagina": 52,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "listas de espera",
+      "plan",
+      "Sistema Nacional de Salud",
+      "Consejo Interterritorial"
+    ],
+    "departamentos": [
+      "Sanidad"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-san-002",
+    "texto": "En Atención Primaria, al menos 4.500 médicos más.",
+    "literal": true,
+    "pagina": 52,
+    "tipo": "resultado",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Atención Primaria",
+      "médicos",
+      "plazas",
+      "formación sanitaria especializada"
+    ],
+    "departamentos": [
+      "Sanidad"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-san-003",
+    "texto": "Aprobaremos un Plan Nacional de Salud Mental 2027-2037, con financiación garantizada, para que deje de ser una asignatura pendiente de nuestro Estado del bienestar.",
+    "literal": true,
+    "pagina": 53,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "salud mental",
+      "plan",
+      "prevención del suicidio",
+      "Sistema Nacional de Salud"
+    ],
+    "departamentos": [
+      "Sanidad"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "pp-san-004",
+    "texto": "Aprobaremos una ley nacional de cuidados paliativos con el fin de que nadie se vea empujado a la aceleración de la muerte por falta de alternativas ni tenga que afrontarla en soledad.",
+    "literal": true,
+    "pagina": 54,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "cuidados paliativos",
+      "ley",
+      "final de la vida",
+      "atención domiciliaria"
+    ],
+    "departamentos": [
+      "Sanidad"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

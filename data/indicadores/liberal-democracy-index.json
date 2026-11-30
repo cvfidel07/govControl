@@ -1,0 +1,33 @@
+{
+  "nombre": "Liberal Democracy Index (V-Dem)",
+  "tematica": "instituciones",
+  "descripcion": "Índice de democracia liberal del instituto V-Dem, que combina la calidad electoral con los límites al poder y los derechos individuales, de 0 a 1.",
+  "unidad": "puntos",
+  "decimales": 2,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "V-Dem Institute (Universidad de Gotemburgo)",
+    "url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 0.74,
+    "periodo": "2025",
+    "publicado": "2026-03-17"
+  },
+  "actual": {
+    "valor": 0.74,
+    "periodo": "2025",
+    "publicado": "2026-03-17"
+  },
+  "historico": [
+    {
+      "valor": 0.74,
+      "periodo": "2025",
+      "publicado": "2026-03-17"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Valor de España para el año 2025 en el «Democracy Report 2026» (apéndice de países, conjunto de datos v16), puesto 21 del mundo. V-Dem revisa cada año los valores de años anteriores. Sin API estable: se actualiza a mano con el Democracy Report, que sale cada marzo."
+}

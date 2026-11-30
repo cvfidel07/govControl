@@ -1,0 +1,262 @@
+---
+// Indicadores: un desplegable por temática con la tabla base / actual / variación / fuente.
+import { gobierno, indicadoresPorTematica } from '../datos';
+import { fecha, periodo, valor, variacion } from '../lib/formato';
+
+const todos = indicadoresPorTematica.flatMap((g) => g.indicadores);
+const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ? i.actual.publicado : max), '');
+---
+
+<section class="seccion contenedor" id="indicadores" aria-labelledby="titulo-indicadores">
+  <h2 class="seccion__titulo" id="titulo-indicadores">Indicadores</h2>
+  <p class="seccion__entradilla">
+    Cómo estaba España antes del nuevo Gobierno y cómo evoluciona, según fuentes oficiales e índices internacionales.
+    El valor base es el último dato publicado a {fecha(gobierno.fechaBase)} y no cambia nunca. Los indicadores muestran
+    la evolución del país durante el mandato, no que el Gobierno sea su único responsable.{' '}
+    <a href="/metodologia/#indicadores">Más sobre los indicadores</a>.
+  </p>
+
+  <div class="filtros-indicadores">
+    <button type="button" class="boton" data-desplegar-indicadores="abrir">Expandir todo</button>
+    <button type="button" class="boton" data-desplegar-indicadores="cerrar">Contraer todo</button>
+  </div>
+
+  {todos.length === 0 && <p class="atenuado">Todavía no hay indicadores registrados.</p>}
+
+  {
+    indicadoresPorTematica.map(({ tematica, indicadores }, i) => (
+      <details class="grupo" open={i === 0} data-grupo-indicadores>
+        <summary class="grupo__resumen">
+          <span class="triangulo" aria-hidden="true">▸</span>
+          <h3 class="grupo__titulo">{tematica.nombre}</h3>
+          <span class="atenuado grupo__cuenta">
+            {indicadores.length} {indicadores.length === 1 ? 'indicador' : 'indicadores'}
+          </span>
+        </summary>
+        <div class="tabla-envoltorio">
+          <table class="tabla">
+            <thead>
+              <tr>
+                <th scope="col">Indicador</th>
+                <th scope="col" class="num">Valor base</th>
+                <th scope="col" class="num">Valor actual</th>
+                <th scope="col" class="num">Variación</th>
+                <th scope="col">Fuente</th>
+              </tr>
+            </thead>
+            <tbody>
+              {indicadores.map((ind) => {
+                const v = variacion(ind);
+                return (
+                  <tr id={`indicador-${ind.id}`}>
+                    <th scope="row">
+                      <span class="tabla__nombre">{ind.nombre}</span>
+                      {ind.descripcion && <span class="tabla__descripcion atenuado">{ind.descripcion}</span>}
+                    </th>
+                    <td class="num" data-titulo="Valor base">
+                      <span class="cifra tabla__valor">{valor(ind.base, ind)}</span>
+                      <span class="tabla__periodo atenuado">{periodo(ind.base.periodo)}</span>
+                    </td>
+                    <td class="num" data-titulo="Valor actual">
+                      <span class="cifra tabla__valor">{valor(ind.actual, ind)}</span>
+                      <span class="tabla__periodo atenuado">{periodo(ind.actual.periodo)}</span>
+                    </td>
+                    <td class={`num tendencia--${v.tendencia}`} data-titulo="Variación" title={v.descripcion}>
+                      <span class="cifra">
+                        <span aria-hidden="true">{v.flecha}</span> {v.texto}
+                      </span>
+                      {(v.tendencia === 'mejora' || v.tendencia === 'empeora') && (
+                        <span class="tabla__periodo">{v.tendencia}</span>
+                      )}
+                      <span class="solo-lectores">{v.descripcion}</span>
+                    </td>
+                    <td data-titulo="Fuente">
+                      <a href={ind.fuente.url} rel="external">
+                        {ind.fuente.nombre}
+                      </a>
+                      {ind.nota && (
+                        <details class="tabla__nota atenuado">
+                          <summary>Nota</summary>
+                          {ind.nota}
+                        </details>
+                      )}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </details>
+    ))
+  }
+
+  {
+    ultimaActualizacion && (
+      <p class="nota-actualizacion atenuado">Último dato incorporado: publicado el {fecha(ultimaActualizacion)}.</p>
+    )
+  }
+</section>
+
+<style>
+  .filtros-indicadores {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .grupo {
+    border-top: 1px solid var(--rule);
+  }
+
+  .grupo:last-of-type {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .grupo__resumen {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding-block: 12px;
+  }
+
+  .grupo__titulo {
+    margin: 0;
+    font-size: 1.25rem;
+  }
+
+  .grupo__cuenta {
+    margin-left: auto;
+    font-size: 0.82rem;
+  }
+
+  .tabla-envoltorio {
+    overflow-x: auto;
+    margin-bottom: 16px;
+  }
+
+  .tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+
+  .tabla th,
+  .tabla td {
+    padding: 10px 12px 10px 0;
+    border-bottom: 1px solid var(--rule);
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .tabla thead th {
+    padding-block: 6px;
+    border-bottom: 1px solid var(--rule-strong);
+    color: var(--text-muted);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .tabla tbody th {
+    font-weight: 400;
+  }
+
+  .tabla .num {
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .tabla__nombre {
+    display: block;
+    font-weight: 600;
+  }
+
+  .tabla__descripcion,
+  .tabla__nota {
+    display: block;
+    max-width: 46ch;
+    font-size: 0.78rem;
+  }
+
+  .tabla__nota {
+    margin-top: 2px;
+  }
+
+  .tabla__nota summary {
+    display: inline;
+    text-decoration: underline dotted;
+    text-underline-offset: 2px;
+  }
+
+  .tabla__nota[open] summary {
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .tabla__valor {
+    display: block;
+    font-weight: 600;
+  }
+
+  .tabla__periodo {
+    display: block;
+    font-size: 0.75rem;
+  }
+
+  .nota-actualizacion {
+    margin-top: 12px;
+    font-size: 0.8rem;
+  }
+
+  /* En el móvil, cada fila es una ficha con sus campos rotulados. */
+  @media (max-width: 720px) {
+    .tabla thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+    }
+
+    .tabla tr {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 6px 10px;
+      padding-block: 12px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .tabla th,
+    .tabla td {
+      padding: 0;
+      border: 0;
+    }
+
+    .tabla tbody th,
+    .tabla td:last-child {
+      grid-column: 1 / -1;
+    }
+
+    .tabla .num {
+      text-align: left;
+      white-space: normal;
+    }
+
+    .tabla td[data-titulo]::before {
+      content: attr(data-titulo);
+      display: block;
+      color: var(--text-muted);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .tabla td:last-child::before {
+      display: inline;
+      margin-right: 6px;
+    }
+  }
+</style>

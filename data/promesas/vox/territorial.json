@@ -1,0 +1,41 @@
+[
+  {
+    "id": "vox-ter-001",
+    "texto": "Respuesta contundente frente a los ataques contra la Unidad Nacional. Recuperar el delito de sedición.",
+    "literal": true,
+    "pagina": 55,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "sedición",
+      "Código Penal",
+      "Ley Orgánica",
+      "orden público"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-ter-002",
+    "texto": "Ilegalización de los partidos políticos, asociaciones u organizaciones de cualquier tipo que atenten contra la soberanía e independencia de España, su unidad e integridad territorial.",
+    "literal": true,
+    "pagina": 56,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "partidos políticos",
+      "ilegalización",
+      "Ley Orgánica 6/2002",
+      "integridad territorial"
+    ],
+    "departamentos": [
+      "Interior",
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

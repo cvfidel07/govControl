@@ -1,0 +1,63 @@
+[
+  {
+    "id": "vox-ext-001",
+    "texto": "Militarización de la frontera para repeler cualquier intento futuro de invasión o ataque híbrido. Refuerzo de la protección de las fronteras terrestres de Ceuta y Melilla, sus aguas bajo soberanía española y su espacio aéreo.",
+    "literal": true,
+    "pagina": 7,
+    "tipo": "resultado",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Ceuta",
+      "Melilla",
+      "Fuerzas Armadas",
+      "frontera",
+      "despliegue"
+    ],
+    "departamentos": [
+      "Defensa",
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-ext-002",
+    "texto": "Impulsar sanciones, suspender acuerdos internacionales y revisar las relaciones diplomáticas hasta que Marruecos respete las fronteras y la soberanía de España.",
+    "literal": true,
+    "pagina": 7,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Reino de Marruecos",
+      "acuerdo",
+      "suspensión",
+      "aplicación provisional"
+    ],
+    "departamentos": [
+      "Exteriores"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-ext-003",
+    "texto": "Aumento de la inversión en Defensa, sueldos dignos y ayudas a la movilidad geográfica y a la vivienda y alojamiento.",
+    "literal": true,
+    "pagina": 47,
+    "tipo": "presupuestaria",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "Defensa",
+      "Fuerzas Armadas",
+      "retribuciones",
+      "créditos",
+      "Presupuestos Generales del Estado"
+    ],
+    "departamentos": [
+      "Defensa",
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

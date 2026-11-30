@@ -1,0 +1,32 @@
+{
+  "nombre": "Inflación (IPC, interanual)",
+  "tematica": "economia",
+  "descripcion": "Variación del índice de precios de consumo respecto al mismo mes del año anterior.",
+  "unidad": "%",
+  "decimales": 1,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "INE",
+    "url": "https://www.ine.es/consul/serie.do?s=IPC290750",
+    "api": "ine:IPC290750"
+  },
+  "periodicidad": "mensual",
+  "base": {
+    "valor": 4.1,
+    "periodo": "2026-11",
+    "publicado": "2026-11-27"
+  },
+  "actual": {
+    "valor": 4.1,
+    "periodo": "2026-11",
+    "publicado": "2026-11-27"
+  },
+  "historico": [
+    {
+      "valor": 4.1,
+      "periodo": "2026-11",
+      "publicado": "2026-11-27"
+    }
+  ],
+  "nota": "El dato de noviembre de 2026 es el indicador adelantado del IPC (tipo de dato «Avance»). El INE publica el dato definitivo a mediados del mes siguiente y puede ser distinto."
+}

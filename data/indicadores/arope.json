@@ -1,0 +1,32 @@
+{
+  "nombre": "Tasa de riesgo de pobreza o exclusión social (AROPE)",
+  "tematica": "social",
+  "descripcion": "Porcentaje de la población en riesgo de pobreza, con carencia material y social severa o en hogares con baja intensidad en el empleo (definición Europa 2030).",
+  "unidad": "%",
+  "decimales": 1,
+  "sentido": "baja-mejor",
+  "fuente": {
+    "nombre": "INE, Encuesta de Condiciones de Vida",
+    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=60254",
+    "api": "ine:ECV6190"
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 25.7,
+    "periodo": "2025",
+    "publicado": "2026-02-05"
+  },
+  "actual": {
+    "valor": 25.7,
+    "periodo": "2025",
+    "publicado": "2026-02-05"
+  },
+  "historico": [
+    {
+      "valor": 25.7,
+      "periodo": "2025",
+      "publicado": "2026-02-05"
+    }
+  ],
+  "nota": "Año de la encuesta (los ingresos se refieren al año anterior). Serie ECV6190: ambos sexos, todas las edades, total nacional, definición Europa 2030."
+}

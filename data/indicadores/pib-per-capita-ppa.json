@@ -1,0 +1,32 @@
+{
+  "nombre": "PIB per cápita en PPA (UE = 100)",
+  "tematica": "economia",
+  "descripcion": "PIB por habitante en paridad de poder adquisitivo, con la media de la UE-27 igual a 100.",
+  "unidad": "índice",
+  "decimales": 0,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "Eurostat",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/tec00114/default/table",
+    "api": "eurostat:tec00114?geo=ES&indic_ppp=VI_PPS_EU27_2020_HAB&ppp_cat18=GDP"
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 92,
+    "periodo": "2025",
+    "publicado": "2026-07-09"
+  },
+  "actual": {
+    "valor": 92,
+    "periodo": "2025",
+    "publicado": "2026-07-09"
+  },
+  "historico": [
+    {
+      "valor": 92,
+      "periodo": "2025",
+      "publicado": "2026-07-09"
+    }
+  ],
+  "nota": "Eurostat marca el dato de 2025 como provisional. La fecha de publicación es la marca de difusión del conjunto de datos en Eurostat (DISSEMINATION_TIMESTAMP_DATA)."
+}

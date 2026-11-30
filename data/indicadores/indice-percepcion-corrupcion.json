@@ -1,0 +1,33 @@
+{
+  "nombre": "Índice de Percepción de la Corrupción",
+  "tematica": "instituciones",
+  "descripcion": "Percepción de la corrupción en el sector público según Transparency International, de 0 (muy corrupto) a 100 (muy limpio).",
+  "unidad": "puntos",
+  "decimales": 0,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "Transparency International",
+    "url": "https://www.transparency.org/en/countries/spain",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 55,
+    "periodo": "2025",
+    "publicado": "2026-02-10"
+  },
+  "actual": {
+    "valor": 55,
+    "periodo": "2025",
+    "publicado": "2026-02-10"
+  },
+  "historico": [
+    {
+      "valor": 55,
+      "periodo": "2025",
+      "publicado": "2026-02-10"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Edición «Corruption Perceptions Index 2025»: España obtiene 55/100 y ocupa el puesto 49 de 182. Sin API: se actualiza a mano con cada edición, que suele publicarse en febrero."
+}

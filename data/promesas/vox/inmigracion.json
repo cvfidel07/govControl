@@ -1,0 +1,206 @@
+[
+  {
+    "id": "vox-inm-001",
+    "texto": "Prohibición de las regularizaciones masivas. Quien entra de forma ilegal jamás podrá regularizar su situación.",
+    "literal": true,
+    "pagina": 15,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "regularización",
+      "extranjeros",
+      "Ley Orgánica 4/2000",
+      "Reglamento de Extranjería",
+      "autorización de residencia"
+    ],
+    "departamentos": [
+      "Inclusión",
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-inm-002",
+    "texto": "Endurecimiento de los requisitos de adquisición de la nacionalidad española. Revisión de las concesiones fraudulentas de la nacionalidad. Aumento de los supuestos de pérdida de nacionalidad española para los españoles no de origen en casos de delitos graves o reiterados.",
+    "literal": true,
+    "pagina": 15,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "nacionalidad española",
+      "Código Civil",
+      "adquisición de la nacionalidad",
+      "pérdida de la nacionalidad"
+    ],
+    "departamentos": [
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-inm-003",
+    "texto": "Supresión de la institución del arraigo como forma de atajar la inmigración ilegal y revocación de las pasarelas rápidas para adquirir la nacionalidad española.",
+    "literal": true,
+    "pagina": 15,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "arraigo",
+      "Reglamento de Extranjería",
+      "autorización de residencia",
+      "circunstancias excepcionales"
+    ],
+    "departamentos": [
+      "Inclusión",
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-inm-004",
+    "texto": "Remigración. Plan para facilitar el retorno a sus países de los extranjeros que no contribuyan o vivan de subsidios públicos que no alcanzan a los españoles.",
+    "literal": true,
+    "pagina": 15,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "retorno voluntario",
+      "extranjeros",
+      "programa de retorno",
+      "plan"
+    ],
+    "departamentos": [
+      "Inclusión",
+      "Interior"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-inm-005",
+    "texto": "Deportación de quienes cometan delitos graves o hagan del delito leve su forma de vida, así como de quienes traten de imponer costumbres, hábitos o culturas ajenas a nuestro modo de vida o incompatibles con el respeto a la dignidad de las mujeres.",
+    "literal": true,
+    "pagina": 15,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "expulsión",
+      "extranjeros",
+      "Ley Orgánica 4/2000",
+      "Código Penal",
+      "delitos"
+    ],
+    "departamentos": [
+      "Interior",
+      "Justicia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-inm-006",
+    "texto": "Los MENAS, con sus familias. Devolución de menores extranjeros no acompañados a sus padres o a las instituciones de tutela de sus países de origen, atendiendo al interés superior del menor.",
+    "literal": true,
+    "pagina": 15,
+    "tipo": "resultado",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "menores extranjeros no acompañados",
+      "repatriación",
+      "reagrupación familiar",
+      "tutela"
+    ],
+    "departamentos": [
+      "Interior",
+      "Exteriores"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-inm-007",
+    "texto": "Ni un euro a ONGs que colaboren con el efecto llamada. Eliminación de todas las subvenciones, ayudas, convenios y conciertos con ONG u otras entidades que participen directa o indirectamente en la promoción, facilitación o sostenimiento de la inmigración ilegal, o que actúen como cooperadores necesarios de las mafias de tráfico de personas.",
+    "literal": true,
+    "pagina": 16,
+    "tipo": "presupuestaria",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "subvenciones",
+      "organizaciones no gubernamentales",
+      "entidades",
+      "atención humanitaria",
+      "protección internacional"
+    ],
+    "departamentos": [
+      "Inclusión",
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-inm-008",
+    "texto": "En España, los españoles primero. Acceso preferente de los españoles a vivienda pública, plazas de guardería, bonos de comedor o transporte, ayudas, prestaciones y servicios sociales. Modificación o derogación de cuantas normativas pudieran dificultar la consecución plena y efectiva del principio de prioridad nacional.",
+    "literal": true,
+    "pagina": 19,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "prioridad nacional",
+      "nacionalidad española",
+      "requisitos",
+      "ayudas",
+      "prestaciones"
+    ],
+    "departamentos": [
+      "Vivienda",
+      "Inclusión",
+      "Presidencia"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-inm-009",
+    "texto": "Gravamen sobre las remesas al extranjero. El dinero generado aquí ha de mejorar la economía y los servicios de quienes viven en España.",
+    "literal": true,
+    "pagina": 19,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "remesas",
+      "transferencias",
+      "envíos de dinero",
+      "gravamen",
+      "impuesto"
+    ],
+    "departamentos": [
+      "Hacienda"
+    ],
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "vox-inm-010",
+    "texto": "El Ingreso Mínimo Vital atenderá únicamente las necesidades de los españoles con menos recursos. Se promoverá el retorno de aquellos inmigrantes que estén cobrando el IMV o sus complementos autonómicos.",
+    "literal": true,
+    "pagina": 19,
+    "tipo": "normativa",
+    "estado": "pendiente",
+    "evidencias": [],
+    "palabrasClave": [
+      "ingreso mínimo vital",
+      "Ley 19/2021",
+      "beneficiarios",
+      "requisitos"
+    ],
+    "departamentos": [
+      "Inclusión",
+      "Seguridad Social"
+    ],
+    "actualizado": "2026-11-30"
+  }
+]

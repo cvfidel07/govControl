@@ -1,0 +1,79 @@
+---
+import '@fontsource-variable/source-serif-4';
+import '@fontsource-variable/inter';
+import '../styles/global.css';
+import Cabecera from '../components/Cabecera.astro';
+import Pie from '../components/Pie.astro';
+import { NOMBRE_WEB } from '../config/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const DESCRIPCION =
+  'Seguimiento independiente del Gobierno de España salido de las elecciones generales del 29 de noviembre de 2026: promesas de PP y Vox, su cumplimiento en el BOE e indicadores del país.';
+
+const { title, description = DESCRIPCION } = Astro.props;
+const titulo = title ? `${title} · ${NOMBRE_WEB}` : `${NOMBRE_WEB} · Seguimiento del Gobierno de España`;
+const url = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content={NOMBRE_WEB} />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- Tema antes de pintar, para que no parpadee: el guardado o, si no hay, el del sistema. -->
+    <script is:inline>
+      (() => {
+        let tema = null;
+        try {
+          tema = localStorage.getItem('tema');
+        } catch {}
+        if (tema !== 'light' && tema !== 'dark') {
+          tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = tema;
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <Cabecera />
+    <main id="contenido">
+      <slot />
+    </main>
+    <Pie />
+    <script>
+      import '../scripts/ui';
+    </script>
+  </body>
+</html>
+
+<style>
+  .saltar {
+    position: absolute;
+    top: -40px;
+    left: 8px;
+    z-index: 10;
+    padding: 6px 10px;
+    background: var(--text);
+    color: var(--bg);
+  }
+
+  .saltar:focus {
+    top: 8px;
+  }
+</style>

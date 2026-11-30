@@ -1,0 +1,33 @@
+{
+  "nombre": "Índice de Igualdad de Género",
+  "tematica": "convivencia",
+  "descripcion": "Grado de igualdad entre mujeres y hombres en la UE según el Instituto Europeo de la Igualdad de Género (EIGE), de 0 a 100.",
+  "unidad": "puntos",
+  "decimales": 1,
+  "sentido": "sube-mejor",
+  "fuente": {
+    "nombre": "Instituto Europeo de la Igualdad de Género (EIGE)",
+    "url": "https://eige.europa.eu/modules/custom/eige_gei/app/content/downloads/factsheets/ES_2026_factsheet.pdf",
+    "api": null
+  },
+  "periodicidad": "anual",
+  "base": {
+    "valor": 72.6,
+    "periodo": "2026",
+    "publicado": "2026-11-17"
+  },
+  "actual": {
+    "valor": 72.6,
+    "periodo": "2026",
+    "publicado": "2026-11-17"
+  },
+  "historico": [
+    {
+      "valor": 72.6,
+      "periodo": "2026",
+      "publicado": "2026-11-17"
+    }
+  ],
+  "comprobado": "2026-11-30",
+  "nota": "Edición «Gender Equality Index 2026»: España obtiene 72,6 y ocupa el 4.º puesto de la UE. La metodología cambió en 2025, por lo que no es comparable con ediciones anteriores a esa. La fecha de publicación es aproximada: la ficha oficial está fechada el 16 de noviembre de 2026 y la primera cobertura de prensa es del 17. Sin API: se actualiza a mano con cada edición, que suele salir en noviembre o diciembre."
+}
