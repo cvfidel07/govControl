@@ -70,7 +70,9 @@ export async function textoDisposicion(urlXml: string): Promise<string> {
   const res = await pedir(urlXml);
   if (!res.ok) throw new Error(`${urlXml}: HTTP ${res.status}`);
   const xml = await res.text();
-  const cuerpo = xml.match(/<texto>([\s\S]*?)<\/texto>/)?.[1] ?? xml;
+  // Hay varios <texto>: los de las referencias (análisis) son notas breves; el cuerpo es el más largo.
+  const bloques = [...xml.matchAll(/<texto[^>]*>([\s\S]*?)<\/texto>/g)].map((m) => m[1] ?? '');
+  const cuerpo = bloques.sort((a, b) => b.length - a.length)[0] ?? xml;
   return cuerpo
     .replace(/<\/(p|h\d|li|tr|div)>/gi, '\n')
     .replace(/<br\s*\/?>/gi, '\n')

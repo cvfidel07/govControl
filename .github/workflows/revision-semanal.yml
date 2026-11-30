@@ -2,6 +2,10 @@
 # (CLAUDE_CODE_OAUTH_TOKEN) o con la API (ANTHROPIC_API_KEY); sin ninguno, solo el algoritmo.
 # Abre siempre una pull request con la GitHub App de govControl y activa el auto-merge: se fusiona
 # sola si pasa «Validar datos».
+#
+# La pull request va a la rama desde la que se ejecuta: la programada corre en la rama por defecto
+# del repositorio (release/0.1 durante las pruebas, main cuando se publique) y la manual, en la que
+# se elija en Actions.
 name: Revisión semanal
 
 on:
@@ -149,7 +153,8 @@ jobs:
           APP_SLUG: ${{ steps.app.outputs.app-slug }}
         run: |
           fecha=$(TZ=Europe/Madrid date +%F)
-          rama="revision/$fecha"
+          base="$GITHUB_REF_NAME"
+          rama="revision/${base//\//-}/$fecha"
           usuario_id=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
           git config user.name "${APP_SLUG}[bot]"
           git config user.email "${usuario_id}+${APP_SLUG}[bot]@users.noreply.github.com"
@@ -161,6 +166,10 @@ jobs:
           if gh pr view "$rama" --json number > /dev/null 2>&1; then
             gh pr edit "$rama" --body-file .revision/resumen.md
           else
-            gh pr create --base main --head "$rama" --title "Revisión semanal $fecha" --body-file .revision/resumen.md
+            gh pr create --base "$base" --head "$rama" --title "Revisión semanal $fecha ($base)" --body-file .revision/resumen.md
           fi
-          gh pr merge "$rama" --auto --squash
+          # El auto-merge necesita que la rama tenga un ruleset con «Validar datos» como check obligatorio
+          # (ver docs/configuracion-github.md). Sin él, la pull request se queda abierta para fusionarla a mano.
+          if ! gh pr merge "$rama" --auto --squash; then
+            echo "::warning::No se pudo activar el auto-merge en $base. ¿Tiene la rama un ruleset con el check «Validar datos» y está activado «Allow auto-merge»? La pull request queda abierta."
+          fi

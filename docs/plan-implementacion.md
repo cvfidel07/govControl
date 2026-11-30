@@ -233,32 +233,7 @@ Si los secretos de la App no existen, el workflow termina con un aviso claro en 
 
 ## Fase 9 — Pasos manuales de @cvfidel07
 
-Una vez subido el primer commit a `main`:
+Están en dos guías, para tenerlas a mano fuera de este plan:
 
-1. **Cloudflare Pages:**
-   - Workers & Pages → Create → Pages → Connect to Git → `govControl`;
-   - build `npm run build`, salida `dist`, variable `NODE_VERSION` según `.node-version`;
-   - proyecto `govcontrol`.
-2. **GitHub App** (D2a):
-   - Settings → Developer settings → GitHub Apps → New;
-   - nombre `govcontrol-bot`, sin webhook;
-   - permisos de repositorio: Contents en Read & write y Pull requests en Read & write;
-   - instalarla **solo** en `govControl`;
-   - guardar el App ID y una clave privada como secretos del repositorio: `GOVCONTROL_APP_ID` y `GOVCONTROL_APP_PRIVATE_KEY`.
-3. **Token de la suscripción de Claude:**
-   - en tu PC, `claude setup-token` con tu cuenta Pro;
-   - guardar el token como secreto del repositorio `CLAUDE_CODE_OAUTH_TOKEN`;
-   - **no** crear también `ANTHROPIC_API_KEY`: si existe, tiene preferencia y se cobra por la API.
-4. **Protección de rama** (Settings → Rules → Rulesets → New branch ruleset, objetivo `main`, activo):
-   - Restrict deletions;
-   - Block force pushes;
-   - Require a pull request before merging, **sin aprobaciones obligatorias** (si no, el auto-merge no funciona);
-   - Require status checks to pass, con el check del job de «Validar datos»;
-   - en la lista de bypass, Repository admin solo para pull requests, para poder fusionar las tuyas.
-5. **Repositorio y Actions:**
-   - Settings → General → Pull Requests → Allow auto-merge;
-   - Settings → Actions → General → Workflow permissions en Read repository contents;
-   - Fork pull request workflows → Require approval for all outside collaborators.
-6. Lanzar `Revisión semanal` a mano (`workflow_dispatch`) para comprobar que abre la pull request y que se fusiona sola.
-7. Tras las primeras semanas, mirar en claude.ai qué parte del límite semanal gasta el análisis y, si hace falta, bajar el máximo de candidatas o cambiar `MODELO_ANALISIS` a Sonnet o Haiku.
-8. Cuando haya toma de posesión, poner la fecha en `data/gobierno.json`. Es solo informativa: no cambia los valores base.
+- [configuracion-github.md](configuracion-github.md): ajustes del repositorio, GitHub App, token de Claude, primera revisión, rulesets campo por campo y Cloudflare Pages. Durante las pruebas, la rama por defecto y la de producción es `release/0.1`.
+- [guia-toma-de-posesion.md](guia-toma-de-posesion.md): el paso de `release/0.1` a `main` el día de la toma de posesión, cuando se bloquean los valores base.

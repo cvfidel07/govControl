@@ -30,8 +30,16 @@ import {
 import { sumario, textoDisposicion, type Disposicion } from './lib/boe.ts';
 import { prefiltrar, type Candidata } from './lib/prefiltro.ts';
 
-/** Fecha de referencia de la base: la primera revisión empieza el día siguiente. */
-const FECHA_BASE = leerJson<{ fechaBase: string }>(ruta('data', 'gobierno.json')).fechaBase;
+const GOBIERNO = leerJson<{ fechaBase: string; tomaPosesion: string | null }>(ruta('data', 'gobierno.json'));
+
+/** Fecha de referencia de la base: si no hay revisiones, se empieza el día siguiente. */
+const FECHA_BASE = GOBIERNO.fechaBase;
+
+/**
+ * Toma de posesión del Gobierno. Lo que publique antes el Gobierno saliente no cuenta: la revisión no
+ * mira el BOE anterior y no se aplica ninguna evidencia de antes. Mientras sea null (pruebas), cuenta todo.
+ */
+const TOMA_POSESION = GOBIERNO.tomaPosesion;
 
 /** Máximo de caracteres de texto por disposición (~6.000 tokens). Lo que sobra se recorta y se avisa. */
 const MAX_CARACTERES = 24_000;
@@ -60,14 +68,18 @@ async function preparar(args: string[]) {
   const op = opciones(args);
   const fecha = hoy();
   const revisiones = cargarRevisiones();
-  const desde = op.valor('desde') ?? sumarDias(revisiones.at(-1)?.hasta ?? FECHA_BASE, 1);
+  let desde = op.valor('desde') ?? sumarDias(revisiones.at(-1)?.hasta ?? FECHA_BASE, 1);
+  const avisos: string[] = [];
+  if (TOMA_POSESION && desde < TOMA_POSESION) {
+    avisos.push(`El BOE anterior a la toma de posesión (${TOMA_POSESION}) no se revisa: se empieza ese día en lugar del ${desde}.`);
+    desde = TOMA_POSESION;
+  }
   const hasta = op.valor('hasta') ?? fecha;
   const maximo = Number(op.valor('maximo') ?? 100);
   const umbral = Number(op.valor('umbral') ?? UMBRAL);
   if (desde > hasta) throw new Error(`Rango vacío: desde ${desde} hasta ${hasta}. ¿Ya se revisó esta semana?`);
 
   rmSync(TRABAJO, { recursive: true, force: true });
-  const avisos: string[] = [];
 
   console.log(`Revisando el BOE del ${desde} al ${hasta}…`);
   const disposiciones: Disposicion[] = [];
@@ -260,6 +272,10 @@ async function aplicar(args: string[]) {
       const actual = ref.promesa.estado;
       if (actual === 'incumplida' || actual === 'cumplida') continue; // Nunca se tocan automáticamente.
       if (!seAplica(c.estadoPropuesto, c.confianza)) continue;
+      if (TOMA_POSESION && candidata.fecha < TOMA_POSESION) {
+        avisos.push(`${d.boe}: es anterior a la toma de posesión (${TOMA_POSESION}); no se aplica a ${c.promesa}.`);
+        continue;
+      }
       if (ref.promesa.evidencias.some((e) => e.clase === 'boe' && e.boe === d.boe)) continue;
 
       const nuevo = ORDEN[c.estadoPropuesto] > ORDEN[actual] ? c.estadoPropuesto : actual;
@@ -352,7 +368,7 @@ function resumenMarkdown(r: Revision, promesas: Map<string, { promesa: { texto: 
   l.push(
     `- ${r.diasConBoe} días con BOE, ${r.disposicionesRevisadas} disposiciones en las secciones revisadas y ${r.candidatas.length} candidatas tras el prefiltro.`,
     `- Análisis: ${modo}${r.modelo ? ` (\`${r.modelo}\`)` : ''}${r.duracionSegundos ? `, ${Math.round(r.duracionSegundos / 60)} min` : ''}.`,
-    `- Informe completo: [\`data/revisiones/${r.fecha}.json\`](${REPO_URL}/blob/main/data/revisiones/${r.fecha}.json).`,
+    `- Informe completo: [\`data/revisiones/${r.fecha}.json\`](${REPO_URL}/blob/${process.env.GITHUB_REF_NAME ?? 'main'}/data/revisiones/${r.fecha}.json).`,
     '',
   );
 

@@ -1,10 +1,11 @@
-# Valida cada pull request a main: si un dato no pasa los esquemas, si el código no compila o si
-# se cambia el valor base de un indicador ya publicado, la pull request sale en rojo y no se fusiona.
+# Valida cada pull request a main y a las ramas release/ de prueba: si un dato no pasa los esquemas
+# o el código no compila, la pull request sale en rojo y no se fusiona. En main, además, falla si
+# se cambia el valor base de un indicador ya publicado (en release/ las bases aún se pueden corregir).
 name: Validar datos
 
 on:
   pull_request:
-    branches: [main]
+    branches: [main, 'release/**']
 
 permissions:
   contents: read
@@ -26,4 +27,5 @@ jobs:
       - run: npm run build
       - run: npm run check
       - name: Comprobar que no cambia ningún valor base
+        if: github.base_ref == 'main'
         run: npx tsx scripts/comprobar-base.ts --contra origin/main

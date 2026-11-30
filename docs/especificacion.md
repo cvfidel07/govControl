@@ -298,6 +298,7 @@ El esquema completo está en `src/datos/schema.ts`.
 ## Repositorio, seguridad y despliegue
 
 - **Repositorio público** `cvfidel07/govControl`, con licencia MIT.
+- **Fase de pruebas.** Hasta la toma de posesión, la web se publica desde `release/0.1`, que es la rama por defecto. Allí los valores base aún se pueden corregir, y la revisión semanal abre sus pull requests contra la rama desde la que se ejecuta. Lo que publique el BOE antes de `tomaPosesion` no cuenta. El paso a `main` se describe en [guia-toma-de-posesion.md](guia-toma-de-posesion.md) y la configuración, en [configuracion-github.md](configuracion-github.md).
 - **Protección de `main`** (ruleset de GitHub):
   - se exige pull request y que la acción «Validar datos» pase;
   - no se exigen aprobaciones, para que funcione el auto-merge de las revisiones semanales;

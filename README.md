@@ -114,6 +114,13 @@ claude -p "Sigue al pie de la letra las instrucciones de .revision/instrucciones
 npm run revision:aplicar -- --simular
 ```
 
+## Configuración y publicación
+
+- [docs/configuracion-github.md](docs/configuracion-github.md): GitHub App, secretos, rulesets y Cloudflare Pages, paso a paso.
+- [docs/guia-toma-de-posesion.md](docs/guia-toma-de-posesion.md): qué hacer el día de la toma de posesión, cuando se pasa de `release/0.1` a `main` y se bloquean los valores base.
+
+Hasta la toma de posesión, la web se prueba en `release/0.1`, que es la rama por defecto y la que publica Cloudflare. La revisión semanal abre sus pull requests contra la rama desde la que se ejecuta. Lo que publique el BOE antes de la fecha de `tomaPosesion` de `data/gobierno.json` no cuenta.
+
 ## Licencia
 
 [MIT](LICENSE). Los nombres y logotipos de los partidos son marcas de sus titulares y se usan solo con fines informativos.
