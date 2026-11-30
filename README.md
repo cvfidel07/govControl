@@ -105,6 +105,7 @@ npm run indicadores -- --simular                 # qué indicadores tienen datos
 npm run revision:preparar -- --desde 2026-11-22 --hasta 2026-11-28
 npm run revision:aplicar -- --sin-claude --simular
 npm run comprobar-base -- --contra origin/main
+npm run limpiar-pruebas -- --simular             # el día de la toma de posesión: ver docs/guia-toma-de-posesion.md
 ```
 
 Para probar el análisis en local con Claude Code, después de `preparar`:

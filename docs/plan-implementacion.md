@@ -206,9 +206,15 @@ Pasos:
 3. `npm ci`;
 4. `actions/create-github-app-token` con los secretos `GOVCONTROL_APP_ID` y `GOVCONTROL_APP_PRIVATE_KEY` (D2);
 5. `npm run revision:preparar`;
-6. si hay candidatas y existe `CLAUDE_CODE_OAUTH_TOKEN` o `ANTHROPIC_API_KEY`: `anthropics/claude-code-action` con el prompt «sigue `.revision/instrucciones.md`», el token de la suscripción (o la clave), el modelo de la entrada `modelo` o de la variable de repositorio `MODELO_ANALISIS` (por defecto `claude-opus-5-5`) y las herramientas limitadas a `.revision/`. Si fallan las dos, el workflow avisa y sigue sin Claude;
+6. si hay candidatas y existe `CLAUDE_CODE_OAUTH_TOKEN` o `ANTHROPIC_API_KEY`, ejecuta `anthropics/claude-code-action` con:
+   - el prompt «sigue `.revision/instrucciones.md`»;
+   - el token de la suscripción (o la clave de la API);
+   - el modelo de la entrada `modelo` o de la variable de repositorio `MODELO_ANALISIS` (por defecto `claude-opus-5-5`);
+   - las herramientas limitadas a leer y escribir.
+
+   Si no existe ninguno de los dos secretos, o si el paso de Claude falla, el workflow lo avisa y sigue sin análisis: no se cambia ninguna promesa esa semana;
 7. `npm run revision:aplicar` (con `--sin-claude` si no hubo análisis);
-8. crea la rama `revision/<fecha>`, hace commit con la identidad de la App, abre la pull request con `gh pr create --body-file .revision/resumen.md` y activa el auto-merge con `gh pr merge --auto --squash`, todo con el token de la App. Siempre hay pull request, porque siempre hay informe.
+8. con el token de la App, crea la rama `revision/<rama de destino>/<fecha>` y hace commit con la identidad de la App. Después abre la pull request contra la rama desde la que se ejecuta el workflow (`release/0.1` durante las pruebas, `main` después) con `gh pr create --body-file .revision/resumen.md`, y activa el auto-merge con `gh pr merge --auto --squash`. Siempre hay pull request, porque siempre hay informe.
 
 Si los secretos de la App no existen, el workflow termina con un aviso claro en lugar de fallar en silencio.
 

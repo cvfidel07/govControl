@@ -11,7 +11,8 @@
     "revision:preparar": "tsx scripts/revision-semanal.ts preparar",
     "revision:aplicar": "tsx scripts/revision-semanal.ts aplicar",
     "indicadores": "tsx scripts/actualizar-indicadores.ts",
-    "comprobar-base": "tsx scripts/comprobar-base.ts"
+    "comprobar-base": "tsx scripts/comprobar-base.ts",
+    "limpiar-pruebas": "tsx scripts/limpiar-pruebas.ts"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",

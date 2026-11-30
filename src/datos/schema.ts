@@ -109,6 +109,9 @@ export const promesaSchema = z
         });
       }
     }
+    if (p.estado === 'en-tramite' && p.evidencias.length === 0) {
+      ctx.addIssue({ code: 'custom', path: ['evidencias'], message: 'Una promesa en trámite necesita al menos una evidencia' });
+    }
     if (p.estado === 'incumplida' && !p.justificacion) {
       ctx.addIssue({ code: 'custom', path: ['justificacion'], message: 'Una promesa incumplida necesita justificación' });
     }

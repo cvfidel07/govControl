@@ -32,10 +32,24 @@ Settings → **Actions → General**:
 
 ## 3. Token de la suscripción de Claude
 
-1. En tu PC: `claude setup-token`, con tu cuenta Pro. Copia el token.
-2. En el repositorio, añade el secreto `CLAUDE_CODE_OAUTH_TOKEN` con ese token.
-3. **No** crees también `ANTHROPIC_API_KEY`: si existe, se usaría la API de pago.
-4. Opcional: en la pestaña **Variables** de la misma página, `MODELO_ANALISIS` (por defecto `claude-opus-5-5`).
+El token se genera desde una terminal de tu PC con Claude Code, no desde la web de claude.ai.
+
+1. Abre una terminal (PowerShell o la de VS Code) en cualquier carpeta y ejecuta:
+
+   ```sh
+   claude setup-token
+   ```
+
+2. Se abre el navegador en claude.ai: inicia sesión con tu cuenta Pro y autoriza el acceso.
+3. Vuelve a la terminal: allí aparece el token, que empieza por `sk-ant-oat…`. Cópialo entero.
+4. En el repositorio → Settings → **Secrets and variables → Actions** → **New repository secret**: en **Name**, `CLAUDE_CODE_OAUTH_TOKEN`; en **Secret**, el token. No lo guardes en ningún otro sitio. Si caduca o lo pierdes, repite estos pasos y sustituye el secreto.
+5. **No** crees también un secreto `ANTHROPIC_API_KEY`: si existe, se usaría la API de pago en lugar de tu suscripción.
+6. **Opcional: elegir el modelo.** Si no haces nada, el análisis usa Claude Opus 5.5 (`claude-opus-5-5`). Para usar otro modelo, por ejemplo uno más ligero si el análisis gasta demasiado de tu límite semanal, crea una variable (no un secreto) en la misma página:
+   - pestaña **Variables** (al lado de **Secrets**) → **New repository variable**;
+   - **Name:** `MODELO_ANALISIS`;
+   - **Value:** el id del modelo, por ejemplo `claude-sonnet-5-5` o `claude-haiku-5-5`.
+
+   Ahora no hace falta: déjalo para cuando hayas medido el gasto de las primeras semanas.
 
 ## 4. Primera revisión a mano
 

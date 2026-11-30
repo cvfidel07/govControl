@@ -138,6 +138,18 @@ for (const [ruta, raw] of Object.entries(archivosPromesas)) {
     if (p.indicador && !indicadorIds.has(p.indicador)) {
       errores.push(`${archivo}: [${i}].indicador: no existe "data/indicadores/${p.indicador}.json"`);
     }
+    // Lo que publicó el Gobierno saliente no cuenta: ninguna evidencia anterior a la toma de posesión.
+    const toma = gobierno.tomaPosesion;
+    if (toma) {
+      p.evidencias.forEach((e, j) => {
+        if (e.fecha < toma) {
+          errores.push(
+            `${archivo}: [${i}].evidencias[${j}]: "${p.id}" tiene una evidencia del ${e.fecha}, anterior a la toma de posesión (${toma}). ` +
+              'Ejecuta "npm run limpiar-pruebas" o quítala a mano.',
+          );
+        }
+      });
+    }
   });
   promesasPorClave.set(`${partido}/${tematicaId}`, lista);
 }
