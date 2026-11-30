@@ -1,0 +1,251 @@
+# govControl — Plan de implementación
+
+30 nov 2026 · @cvfidel07 · Estado: listo para ejecutar en cuanto se aprueben las decisiones de la [especificación](especificacion.md)
+
+Este documento es el prompt de trabajo: lo ejecuta Claude Code entero, de principio a fin, abierto en `F:\DEV\govControl`. Cada fase termina con una comprobación. Si alguna falla, se corrige antes de pasar a la siguiente.
+
+## Instrucciones para quien ejecuta
+
+- Lee primero [especificacion.md](especificacion.md) entera. Es la fuente de verdad. Si algo de este plan la contradice, manda la especificación.
+- Copia los patrones de `F:\DEV\fgcEventWeb`, que es la misma pila y el mismo proceso. Ábrelo en modo lectura para consultar:
+  - `src/config/index.ts` y `src/config/schema.ts`: carga de JSON con `import.meta.glob` y validación Zod con errores legibles por archivo;
+  - `src/layouts/Base.astro` y `src/styles/global.css`: estructura de tokens CSS;
+  - `.github/workflows/validar-config.yml`: CI en pull requests;
+  - `server/github.ts`: apertura de pull requests por API;
+  - `README.md`: tono y estructura de la documentación.
+- **No inventes datos.** Ninguna promesa sin página del programa oficial y ningún valor de indicador sin fuente y periodo. Si un dato no se puede verificar, se deja fuera y se anota en `docs/pendientes.md`.
+- Las decisiones abiertas se implementan con la opción recomendada de la especificación, pero detrás de configuración, para poder cambiarlas sin reescribir código:
+  - D1: el modo de análisis lo decide si existe `ANTHROPIC_API_KEY`;
+  - D3: un parámetro `pesoEnTramite` en `src/config/site.ts`.
+- Antes de escribir el código que llama a la API de Claude, carga la skill `claude-api` y sigue su documentación de TypeScript para el SDK (`@anthropic-ai/sdk`), las structured outputs y el prompt caching. Modelo: `claude-opus-5-5`.
+- Todo el texto de la web, el código (nombres de dominio), los comentarios y la documentación van en español, igual que en `fgcEventWeb`.
+- No hagas commit, push ni cambios en GitHub o Cloudflare sin preguntar. Al terminar, resume lo hecho y lo que queda para @cvfidel07 ([Fase 9](#fase-9--pasos-manuales-de-cvfidel07)).
+- Las fases 2 y 3 (investigación) son las más largas y se pueden paralelizar con subagentes: uno por partido para las promesas y uno por bloque de temáticas para los indicadores. Cada subagente devuelve JSON con fuentes, y el agente principal valida y revisa una muestra a mano.
+
+## Fase 0 — Estructura del proyecto
+
+Archivos que se crean (la licencia MIT ya existe):
+
+```
+.gitattributes        * text=auto eol=lf
+.gitignore            node_modules/ dist/ .astro/ .env .env.* .dev.vars .wrangler/
+.node-version         24
+package.json          name "govcontrol", type module, scripts dev/build/preview/check/revision
+astro.config.mjs      site: "https://govcontrol.pages.dev"
+tsconfig.json         extends astro/tsconfigs/strict
+wrangler.toml         name "govcontrol", pages_build_output_dir "dist", compatibility_date actual
+README.md             qué es, cómo editar los datos, desarrollo, flujo semanal, licencia
+```
+
+- Dependencias: `astro`, `@fontsource-variable/source-serif-4` y `@fontsource-variable/inter` (o Public Sans).
+- Dependencias de desarrollo: `@astrojs/check`, `typescript`, `wrangler`, `tsx` (para los scripts) y `@anthropic-ai/sdk`. Usa las últimas versiones estables y ejecuta `npm install`.
+- Scripts:
+  - `"revision": "tsx scripts/revision-semanal.ts"`;
+  - `"check": "astro check && tsc -p scripts"` (con su propio `scripts/tsconfig.json`).
+
+**Comprobación:** `npm run build` genera `dist/` con una página vacía.
+
+## Fase 1 — Modelo de datos y validación
+
+1. `src/datos/schema.ts`: esquemas Zod de partido, temática, promesa, evidencia, indicador, gobierno y revisión, exactamente como en la especificación. Reglas:
+   - `id` de promesa con el formato `<partido>-<tematica-corta>-NNN`, único en todo el repo;
+   - `estado: "cumplida"` exige al menos una evidencia con `boe` y `url` de `boe.es`;
+   - `estado: "incumplida"` exige `justificacion`;
+   - `tipo: "resultado"` puede llevar `indicador` (id de un indicador existente) en lugar de evidencias del BOE;
+   - fechas ISO;
+   - los periodos de los indicadores siguen el formato `AAAA`, `AAAA-MM`, `AAAA-T[1-4]`, `AAAA-S[12]` o `AAAA-MM-DD`;
+   - `sentido` es `sube-mejor`, `baja-mejor` o `neutro`.
+2. `src/datos/index.ts`: carga con `import.meta.glob` y acumula los errores de todos los archivos. Si hay alguno, lanza uno solo que liste archivo y campo, como en `fgcEventWeb`. También comprueba las referencias cruzadas: temática existente, partido existente e indicador existente. Exporta:
+   - `partidos`, `tematicas`, `promesasPorPartido` y `indicadoresPorTematica`;
+   - `resumenPartido(id)` → `{ total, cumplidas, enTramite, pendientes, incumplidas, porcentaje }`, con `pesoEnTramite` de `src/config/site.ts`.
+3. `scripts/comprobar-base.ts`: compara los `data/indicadores/*.json` con la versión de `origin/main` y falla si cambia el bloque `base` de un indicador que ya existía. Se usa en CI.
+4. Datos de ejemplo mínimos para desarrollar la UI: 2 partidos, 3 temáticas, 4 promesas por partido (marcadas `"ejemplo": true`) y 3 indicadores. **Se borran en la fase 2.**
+
+**Comprobación:** `npm run build` pasa. Rompe un archivo a propósito y comprueba que el error dice qué archivo y qué campo.
+
+## Fase 2 — Investigación: promesas de PP y Vox
+
+1. Localiza el **programa electoral oficial** de cada partido para las generales del 29-N-2026 en su web oficial, en PDF. Guarda en `data/partidos/<id>.json` el título, la URL y la fecha. Si existen, también el resumen oficial de medidas o los «compromisos». Si no encuentras el programa de 2026, para y avisa: no uses el de 2023.
+2. Define `data/tematicas.json` a partir de los dos programas. Usa una lista común a ambos partidos, de unas 12 a 15 temáticas, por ejemplo:
+   - Economía y fiscalidad;
+   - Empleo y pensiones;
+   - Vivienda;
+   - Sanidad;
+   - Educación;
+   - Familia y política social;
+   - Inmigración;
+   - Seguridad y justicia;
+   - Instituciones y regeneración;
+   - Modelo territorial;
+   - Energía y medio ambiente;
+   - Campo y mundo rural;
+   - Defensa y exterior;
+   - Cultura e identidad.
+3. Extrae las promesas con los criterios de «Qué cuenta como promesa» de la especificación: solo medidas concretas y verificables, con texto literal y página. Clasifica el `tipo` y añade 3–6 `palabrasClave` y los ministerios probables (`departamentos`) para el prefiltro.
+4. Revisión de calidad:
+   - aplica el mismo criterio de extracción a los dos partidos;
+   - no dupliques promesas dentro de un mismo partido;
+   - revisa a mano una muestra del 10 % comparándola con el PDF;
+   - anota en `docs/pendientes.md` las dudas de clasificación.
+5. Todas las promesas empiezan en `pendiente`. Si ya hay toma de posesión, la fase 6 se ejecuta en modo relleno desde esa fecha.
+
+**Comprobación:** build correcto y un recuento por partido y temática en el resumen final.
+
+## Fase 3 — Investigación: indicadores y valor base
+
+1. Para cada indicador de la tabla de la especificación, confirma la serie exacta, la URL pública, si tiene API (INE `servicios.ine.es/wstempus`, Eurostat, Banco de España, Banco Mundial, REE…) y el código de la serie.
+2. Rellena `base` con el último dato publicado de un periodo anterior a la toma de posesión, o el último disponible si aún no la hay, y márcalo como provisional en `data/gobierno.json`. Cada valor necesita periodo y fecha de publicación, y `historico` empieza con ese mismo dato.
+3. Los que no tengan API llevan `"api": null` y una `nota` sobre cómo actualizarlos (D4).
+4. Añade los indicadores relevantes que falten, con la misma ficha completa, y quita los que no tengan una fuente fiable.
+
+**Comprobación:** build correcto y ningún indicador sin `fuente.url`.
+
+## Fase 4 — Interfaz
+
+Componentes Astro, sin framework de cliente:
+
+| Componente | Qué hace |
+| --- | --- |
+| `layouts/Base.astro` | `<head>` con meta y Open Graph, script en línea del tema (lee `localStorage` y `prefers-color-scheme` antes de pintar), cabecera, pie |
+| `Cabecera.astro` | Nombre de la web, `MedidorPartido` de cada partido, fecha de la última revisión, botón de tema. Fija y compacta al hacer scroll en el móvil |
+| `MedidorPartido.astro` | Logo, anillo o barra SVG con el % en el color del partido y `title`/tooltip con el desglose. Enlaza a `#promesas-<partido>` |
+| `SeccionPromesas.astro` | Barra de filtros (todas, cumplidas, en trámite, pendientes, incumplidas; expandir/contraer todo) y un `<details id="promesas-<partido>">` por partido |
+| `BloqueTematica.astro` | `<details>` con «X de N cumplidas» en el `<summary>` |
+| `Promesa.astro` | Icono y texto de estado, texto de la promesa, «Programa, p. N ↗», evidencias con enlace al BOE y fecha |
+| `SeccionIndicadores.astro` | `<details>` por temática con tabla de indicadores |
+| `FilaIndicador.astro` | Base, actual, variación (en pp si la unidad es %, si no en % relativo) coloreada según `sentido`, fuente |
+| `pages/index.astro` | Ancla y pestaña «Promesas» e «Indicadores» |
+| `pages/metodologia.astro` | Principios editoriales, criterios de extracción y de estado, fórmula del %, definición del valor base, flujo semanal, fuentes y aviso de independencia |
+
+- `src/scripts/ui.ts`: cambio de tema; filtros (muestran u ocultan con un atributo `data-estado`); al llegar con un `#promesas-<partido>` (o al hacer clic en el medidor), abre ese `<details>` y baja hasta él.
+- `src/styles/global.css`:
+  - tokens `--bg`, `--surface`, `--text`, `--text-muted`, `--rule`, `--accent`, `--ok`, `--warn`, `--bad` para `:root[data-theme="light"]` y `[data-theme="dark"]`;
+  - colores de los partidos en `--pp` y `--vox`, desde `data/partidos`;
+  - cifras con `font-variant-numeric: tabular-nums`;
+  - sobria: filetes de 1 px, sin sombras ni degradados.
+- Logos: en `public/logos/`, en SVG si es posible, con la fuente anotada en `docs/pendientes.md` (D7). Si no hay logo, se muestran las siglas en el color del partido.
+- Pie: «Código fuente» (enlace al repo), «Licencia MIT», «Metodología», «Última revisión: fecha (enlace a la pull request)» y el aviso de independencia y de marcas.
+
+**Comprobación:**
+
+- `npm run check` sin errores;
+- `npm run dev` y revisión visual en los dos temas, en escritorio y en el móvil (usa la skill `run` para lanzar la web y hacer capturas);
+- contraste AA comprobado en los colores de estado;
+- navegación con teclado por todos los `<details>`.
+
+## Fase 5 — Adaptadores de fuentes de indicadores
+
+`scripts/fuentes/<fuente>.ts`: uno por API (INE, Eurostat, Banco de España, Banco Mundial, REE). Cada uno exporta:
+
+```ts
+obtener(serie: string): Promise<{ valor: number; periodo: string; publicado: string } | null>
+```
+
+`scripts/actualizar-indicadores.ts` recorre los indicadores con `api` y, si el periodo es nuevo, actualiza `actual` y añade la entrada a `historico`. Nunca toca `base`. Devuelve la lista de cambios para el informe.
+
+**Comprobación:** ejecutarlo en local en modo `--simular`, que muestra los cambios sin escribirlos.
+
+## Fase 6 — Revisión semanal del BOE
+
+`scripts/revision-semanal.ts`, con las opciones `--desde AAAA-MM-DD --hasta AAAA-MM-DD --simular`. Por defecto revisa los últimos 7 días.
+
+1. **Sumarios:** `GET https://www.boe.es/datosabiertos/api/boe/sumario/AAAAMMDD` con `Accept: application/json`, para cada día. Un 404 significa que ese día no hubo BOE. Quédate con las secciones I (Disposiciones generales) y III (Otras disposiciones), y en la V solo los anuncios de departamentos relevantes. Descarta lo que ya esté en `data/boe-revisados.json`.
+2. **Prefiltro:** puntuación por coincidencia de departamento y de palabras clave con cada promesa no cumplida. Pasan las disposiciones que superan el umbral, con un máximo configurable (100 por defecto).
+3. **Análisis** (D1):
+   - **Sin `ANTHROPIC_API_KEY`:** propone `en-tramite` para las coincidencias más fuertes, con confianza «baja».
+   - **Con `ANTHROPIC_API_KEY`:**
+     - descarga el texto de cada candidata (`https://www.boe.es/diario_boe/xml.php?id=<id>`), recortando los anexos largos y avisando del recorte en el informe, nunca en silencio;
+     - el system prompt lleva el catálogo de promesas pendientes y en trámite (id, texto, tipo), con `cache_control`;
+     - el mensaje lleva la disposición;
+     - la respuesta usa structured outputs con este esquema: `{ coincidencias: [{ promesa, estadoPropuesto: "en-tramite" | "cumplida", justificacion, cita, confianza: "alta" | "media" | "baja" }] }`;
+     - el prompt explica las reglas de la especificación: cumplir frente a dar un primer paso, y no inferir intenciones;
+     - modelo `claude-opus-5-5`, con `effort` configurable (por defecto `medium`);
+     - gestiona `stop_reason: "refusal"` y los errores con las clases tipadas del SDK.
+4. **Aplicar:**
+   - añade evidencias y cambia estados solo si mejoran: nunca pasa de `cumplida` a otro estado ni marca `incumplida` de forma automática;
+   - guarda los ids revisados en `boe-revisados.json`;
+   - ejecuta `actualizar-indicadores`;
+   - escribe `data/revisiones/<fecha>.json` con las disposiciones revisadas, los cambios, los tokens consumidos y el coste estimado.
+5. **Resumen** en Markdown para el cuerpo de la pull request: tabla de promesas cambiadas (partido, promesa, antes → después, BOE con enlace, confianza, justificación), indicadores actualizados, indicadores anuales que toca revisar a mano y coste.
+
+**Comprobación:** ejecutar con `--simular` sobre una semana pasada real del BOE (sin clave, y con clave si ya existe) y revisar que las propuestas tienen sentido.
+
+## Fase 7 — GitHub Actions
+
+`.github/workflows/validar-datos.yml`: en cada `pull_request` a `main`, `npm ci`, `npm run build`, `npm run check` y `tsx scripts/comprobar-base.ts`. Usa `actions/checkout` con `fetch-depth: 0` para comparar con `main`.
+
+`.github/workflows/revision-semanal.yml`:
+
+```yaml
+on:
+  schedule:
+    - cron: '0 7 * * 5'        # viernes 07:00 UTC
+  workflow_dispatch:
+    inputs:
+      desde: { required: false }
+      hasta: { required: false }
+permissions:
+  contents: read               # la escritura va con el token de la GitHub App
+concurrency: revision-semanal
+```
+
+Pasos:
+
+1. checkout;
+2. setup-node con `.node-version`;
+3. `npm ci`;
+4. `actions/create-github-app-token` con los secretos `GOVCONTROL_APP_ID` y `GOVCONTROL_APP_PRIVATE_KEY` (D2a);
+5. `npm run revision` con `ANTHROPIC_API_KEY` (opcional);
+6. si hay cambios en `data/`, crea la rama `revision/<fecha>`, hace commit con la identidad de la App y abre la pull request con `gh pr create --body-file` usando el token de la App.
+
+Si los secretos de la App no existen, el workflow termina con un aviso claro en lugar de fallar en silencio.
+
+**Comprobación:** `actionlint` si está disponible, o al menos una revisión cuidadosa del YAML.
+
+## Fase 8 — Documentación y cierre
+
+- `README.md`:
+  - qué es;
+  - cómo editar datos a mano (tablas de campos como en `fgcEventWeb`);
+  - cómo funciona la revisión semanal;
+  - secretos y su función;
+  - desarrollo local;
+  - licencia.
+- `docs/pendientes.md`: dudas de la investigación, logos y decisiones aún abiertas.
+- Revisión final:
+  - `npm run build` y `npm run check` en verde;
+  - capturas en los dos temas;
+  - ninguna promesa ni indicador de ejemplo en `data/`;
+  - `git status` revisado.
+- Resume para @cvfidel07 lo hecho, las cifras (promesas por partido, indicadores) y los pasos de la fase 9, y pregunta antes de hacer commit o push.
+
+## Fase 9 — Pasos manuales de @cvfidel07
+
+Una vez subido el primer commit a `main`:
+
+1. **Cloudflare Pages:**
+   - Workers & Pages → Create → Pages → Connect to Git → `govControl`;
+   - build `npm run build`, salida `dist`, variable `NODE_VERSION` según `.node-version`;
+   - proyecto `govcontrol`.
+2. **GitHub App** (D2a):
+   - Settings → Developer settings → GitHub Apps → New;
+   - nombre `govcontrol-bot`, sin webhook;
+   - permisos de repositorio: Contents en Read & write y Pull requests en Read & write;
+   - instalarla **solo** en `govControl`;
+   - guardar el App ID y una clave privada como secretos del repositorio: `GOVCONTROL_APP_ID` y `GOVCONTROL_APP_PRIVATE_KEY`.
+3. **Clave de Claude** (si D1 = B):
+   - en console.anthropic.com, crear el workspace `govcontrol` con un límite de gasto mensual;
+   - crear una API key en ese workspace y guardarla como secreto `ANTHROPIC_API_KEY`.
+4. **Protección de rama** (Settings → Rules → Rulesets → New branch ruleset, objetivo `main`, activo):
+   - Restrict deletions;
+   - Block force pushes;
+   - Require a pull request before merging;
+   - Require status checks to pass, con el check del job de «Validar datos»;
+   - en la lista de bypass, Repository admin solo para pull requests, para poder fusionar las tuyas.
+
+   Opcional: exigir 1 aprobación. En ese caso tú apruebas las pull requests de la App.
+5. **Actions:**
+   - Settings → Actions → General → Workflow permissions en Read repository contents;
+   - Fork pull request workflows → Require approval for all outside collaborators.
+6. Lanzar `Revisión semanal` a mano (`workflow_dispatch`) para comprobar que abre la pull request. Si ya hay toma de posesión, hacerlo con `desde` = esa fecha para rellenar el periodo.
+7. Cuando haya toma de posesión: poner la fecha en `data/gobierno.json` y fijar los valores base definitivos en una pull request revisada a mano. A partir de ahí, la CI los protege.
