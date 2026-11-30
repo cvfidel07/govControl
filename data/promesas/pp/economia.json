@@ -5,8 +5,18 @@
     "literal": true,
     "pagina": 47,
     "tipo": "normativa",
-    "estado": "pendiente",
-    "evidencias": [],
+    "estado": "en-tramite",
+    "evidencias": [
+      {
+        "clase": "boe",
+        "boe": "BOE-A-2026-25021",
+        "fecha": "2026-11-28",
+        "titulo": "Resolución de 26 de noviembre de 2026, del Congreso de los Diputados, la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25021",
+        "nota": "El Congreso convalida un real decreto-ley con medidas para que el salario mínimo interprofesional de 2027 no tribute en el IRPF. Actúa sobre el mismo objeto que la promesa, pero solo para 2027 y sin establecer que el umbral se actualice de forma automática con cada subida del SMI.",
+        "origen": "revision-2026-11-30"
+      }
+    ],
     "palabrasClave": [
       "IRPF",
       "Impuesto sobre la Renta de las Personas Físicas",
