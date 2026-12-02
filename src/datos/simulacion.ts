@@ -1,0 +1,82 @@
+// Histórico INVENTADO de los indicadores para probar las gráficas en local. Solo se activa con
+// "npm run dev:simulado" (servidor de desarrollo en modo "simulado"): nunca en el build que publica
+// Cloudflare, nunca escribe en data/ y la web lo avisa en la sección de indicadores.
+import type { Dato, Indicador } from './schema';
+
+/** Generador pseudoaleatorio con semilla: el mismo indicador da siempre la misma serie. */
+function aleatorio(semilla: string) {
+  let h = 2166136261;
+  for (const c of semilla) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  return () => {
+    h = Math.imul(h ^ (h >>> 15), 2246822507);
+    h = Math.imul(h ^ (h >>> 13), 3266489909);
+    h ^= h >>> 16;
+    return (h >>> 0) / 4294967296;
+  };
+}
+
+const dos = (n: number) => String(n).padStart(2, '0');
+
+/** Periodo siguiente, con el mismo formato. */
+function siguiente(p: string, periodicidad: Indicador['periodicidad']): string {
+  const a = Number(p.slice(0, 4));
+  let m: RegExpMatchArray | null;
+  if ((m = p.match(/^\d{4}-T([1-4])$/))) return Number(m[1]) === 4 ? `${a + 1}-T1` : `${a}-T${Number(m[1]) + 1}`;
+  if ((m = p.match(/^\d{4}-S([12])$/))) return m[1] === '2' ? `${a + 1}-S1` : `${a}-S2`;
+  if ((m = p.match(/^\d{4}-(\d{2})$/))) return Number(m[1]) === 12 ? `${a + 1}-01` : `${a}-${dos(Number(m[1]) + 1)}`;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(p)) {
+    // Datos diarios y acciones de calificación: un punto cada mes, el mismo día.
+    const [, mes, dia] = p.split('-').map(Number);
+    return mes === 12 ? `${a + 1}-01-${dos(dia!)}` : `${a}-${dos(mes! + 1)}-${dos(Math.min(dia!, 28))}`;
+  }
+  return String(a + (periodicidad === 'trienal' ? 3 : 1));
+}
+
+const cuantos: Record<Indicador['periodicidad'], number> = {
+  diaria: 12,
+  mensual: 12,
+  trimestral: 5,
+  semestral: 3,
+  anual: 3,
+  trienal: 2,
+  irregular: 4,
+};
+
+// Escalas de calificación (22 = la mejor nota), para rotular las notas inventadas.
+const ESCALA = ['D', 'C', 'CC', 'CCC-', 'CCC', 'CCC+', 'B-', 'B', 'B+', 'BB-', 'BB', 'BB+', 'BBB-', 'BBB', 'BBB+', 'A-', 'A', 'A+', 'AA-', 'AA', 'AA+', 'AAA'];
+const ESCALA_MOODYS = ['–', 'C', 'Ca', 'Caa3', 'Caa2', 'Caa1', 'B3', 'B2', 'B1', 'Ba3', 'Ba2', 'Ba1', 'Baa3', 'Baa2', 'Baa1', 'A3', 'A2', 'A1', 'Aa3', 'Aa2', 'Aa1', 'Aaa'];
+
+/** Sustituye el histórico y el valor actual de cada indicador por una serie inventada desde su base. */
+export function simularHistorico(indicadores: (Indicador & { id: string })[]) {
+  for (const ind of indicadores) {
+    const azar = aleatorio(ind.id);
+    const redondear = (v: number) => Number(v.toFixed(ind.decimales));
+    const entero = ind.unidad === 'escala 1-22' || ind.unidad === 'posición';
+    // Paso típico de cada dato: un 1,5 % del valor, o una unidad en escalas y clasificaciones.
+    const paso = entero ? 1 : Math.max(Math.abs(ind.base.valor) * 0.015, 10 ** -ind.decimales);
+    const deriva = azar() - 0.5;
+
+    const serie: Dato[] = [ind.base];
+    let anterior = ind.base;
+    for (let i = 0; i < cuantos[ind.periodicidad]; i++) {
+      let v = anterior.valor;
+      if (entero) {
+        if (azar() < 0.35) v += azar() < 0.5 ? -1 : 1;
+      } else {
+        v += (azar() - 0.5 + deriva) * 2 * paso;
+      }
+      if (ind.base.valor >= 0) v = Math.max(0, v);
+      v = redondear(v);
+      const periodo = siguiente(anterior.periodo, ind.periodicidad);
+      const dato: Dato = { valor: v, periodo, publicado: anterior.publicado };
+      if (ind.base.etiqueta) {
+        const escala = ind.id.includes('moodys') ? ESCALA_MOODYS : ESCALA;
+        dato.etiqueta = escala[Math.min(Math.max(v, 1), escala.length) - 1];
+      }
+      serie.push(dato);
+      anterior = dato;
+    }
+    ind.historico = serie;
+    ind.actual = serie[serie.length - 1]!;
+  }
+}

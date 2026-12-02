@@ -1,7 +1,10 @@
 ---
-// Indicadores: un desplegable por temática con la tabla base / actual / variación / fuente.
-import { gobierno, indicadoresPorTematica } from '../datos';
+// Indicadores: un desplegable por temática con la tabla inicio de legislatura / actual / variación /
+// fuente. Al pulsar el valor actual se abre la gráfica de su evolución, si hay más de un dato.
+import { gobierno, historicoSimulado, indicadoresPorTematica } from '../datos';
 import { fecha, periodo, valor, variacion } from '../lib/formato';
+import { puntosHistorico } from '../lib/grafico';
+import GraficoIndicador from './GraficoIndicador.astro';
 
 const todos = indicadoresPorTematica.flatMap((g) => g.indicadores);
 const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ? i.actual.publicado : max), '');
@@ -11,14 +14,23 @@ const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ?
   <h2 class="seccion__titulo" id="titulo-indicadores">Indicadores</h2>
   <p class="seccion__entradilla">
     Cómo estaba España antes del nuevo Gobierno y cómo evoluciona, según fuentes oficiales e índices internacionales.
-    El valor base es el último dato publicado a {fecha(gobierno.fechaBase)} y no cambia nunca. Los indicadores muestran
-    la evolución del país durante el mandato, no que el Gobierno sea su único responsable.{' '}
+    El valor al inicio de la legislatura es el último dato publicado a {fecha(gobierno.fechaBase)} y no cambia nunca.
+    Pulsa el valor actual para ver cómo ha evolucionado. Los indicadores muestran la evolución del país durante el
+    mandato, no que el Gobierno sea su único responsable.{' '}
     <a href="/metodologia/#indicadores">Más sobre los indicadores</a>.
   </p>
 
+  {
+    historicoSimulado && (
+      <p class="aviso-simulado" role="note">
+        <strong>Datos simulados.</strong> El histórico de los indicadores es inventado para probar las gráficas en local
+        (<code>npm run dev:simulado</code>). Nunca se publica.
+      </p>
+    )
+  }
+
   <div class="filtros-indicadores">
-    <button type="button" class="boton" data-desplegar-indicadores="abrir">Expandir todo</button>
-    <button type="button" class="boton" data-desplegar-indicadores="cerrar">Contraer todo</button>
+    <button type="button" class="boton" data-desplegar-todo="[data-grupo-indicadores]" aria-expanded="false">Expandir todo</button>
   </div>
 
   {todos.length === 0 && <p class="atenuado">Todavía no hay indicadores registrados.</p>}
@@ -38,7 +50,7 @@ const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ?
             <thead>
               <tr>
                 <th scope="col">Indicador</th>
-                <th scope="col" class="num">Valor base</th>
+                <th scope="col" class="num">Inicio de legislatura</th>
                 <th scope="col" class="num">Valor actual</th>
                 <th scope="col" class="num">Variación</th>
                 <th scope="col">Fuente</th>
@@ -47,18 +59,38 @@ const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ?
             <tbody>
               {indicadores.map((ind) => {
                 const v = variacion(ind);
+                const conGrafico = puntosHistorico(ind).length > 1;
                 return (
+                  <>
                   <tr id={`indicador-${ind.id}`}>
                     <th scope="row">
                       <span class="tabla__nombre">{ind.nombre}</span>
                       {ind.descripcion && <span class="tabla__descripcion atenuado">{ind.descripcion}</span>}
                     </th>
-                    <td class="num" data-titulo="Valor base">
+                    <td class="num" data-titulo="Inicio de legislatura">
                       <span class="cifra tabla__valor">{valor(ind.base, ind)}</span>
                       <span class="tabla__periodo atenuado">{periodo(ind.base.periodo)}</span>
                     </td>
                     <td class="num" data-titulo="Valor actual">
-                      <span class="cifra tabla__valor">{valor(ind.actual, ind)}</span>
+                      {conGrafico ? (
+                        <button
+                          type="button"
+                          class="tabla__ver-grafico"
+                          data-ver-grafico
+                          aria-expanded="false"
+                          aria-controls={`grafico-${ind.id}`}
+                          title="Ver la evolución">
+                          <span class="cifra tabla__valor">
+                            <svg class="tabla__icono" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true">
+                              <polyline points="1,12 5,7 9,9 15,3" fill="none" stroke="currentColor" stroke-width="2" />
+                            </svg>
+                            {valor(ind.actual, ind)}
+                          </span>
+                          <span class="solo-lectores">: ver la evolución</span>
+                        </button>
+                      ) : (
+                        <span class="cifra tabla__valor">{valor(ind.actual, ind)}</span>
+                      )}
                       <span class="tabla__periodo atenuado">{periodo(ind.actual.periodo)}</span>
                     </td>
                     <td class={`num tendencia--${v.tendencia}`} data-titulo="Variación" title={v.descripcion}>
@@ -82,6 +114,14 @@ const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ?
                       )}
                     </td>
                   </tr>
+                  {conGrafico && (
+                    <tr class="tabla__fila-grafico" id={`grafico-${ind.id}`} hidden>
+                      <td colspan="5">
+                        <GraficoIndicador indicador={ind} />
+                      </td>
+                    </tr>
+                  )}
+                  </>
                 );
               })}
             </tbody>
@@ -205,6 +245,43 @@ const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ?
     font-size: 0.75rem;
   }
 
+  .tabla__ver-grafico {
+    display: block;
+    margin-left: auto;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--accent);
+    font: inherit;
+    text-align: inherit;
+    cursor: pointer;
+  }
+
+  .tabla__ver-grafico .tabla__valor {
+    text-decoration: underline dotted;
+    text-underline-offset: 3px;
+  }
+
+  .tabla__ver-grafico[aria-expanded='true'] .tabla__valor {
+    text-decoration-style: solid;
+  }
+
+  .tabla__icono {
+    margin-right: 4px;
+  }
+
+  .tabla .tabla__fila-grafico td {
+    padding-right: 0;
+  }
+
+  .aviso-simulado {
+    margin: 0 0 12px;
+    padding: 8px 12px;
+    border-left: 3px solid var(--bad);
+    background: var(--surface);
+    font-size: 0.85rem;
+  }
+
   .nota-actualizacion {
     margin-top: 12px;
     font-size: 0.8rem;
@@ -242,6 +319,18 @@ const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ?
     .tabla .num {
       text-align: left;
       white-space: normal;
+    }
+
+    .tabla__ver-grafico {
+      margin-left: 0;
+    }
+
+    .tabla .tabla__fila-grafico td {
+      grid-column: 1 / -1;
+    }
+
+    .tabla .tabla__fila-grafico td::before {
+      display: none;
     }
 
     .tabla td[data-titulo]::before {

@@ -1,0 +1,196 @@
+---
+// Gráfica de evolución de un indicador: los datos registrados desde el inicio de la legislatura,
+// con su propio eje Y. Las líneas se dibujan en SVG; los rótulos y los puntos son HTML colocados en %,
+// para que el texto no se encoja en el móvil.
+import type { IndicadorConId } from '../datos';
+import { grafico } from '../lib/grafico';
+import { valor, periodo } from '../lib/formato';
+
+interface Props {
+  indicador: IndicadorConId;
+}
+
+const { indicador: ind } = Astro.props;
+const g = grafico(ind)!;
+---
+
+<figure class="grafico">
+  <div class="grafico__lienzo">
+    {g.unidad && <span class="grafico__unidad atenuado">{g.unidad}</span>}
+    <div class="grafico__area" aria-hidden="true">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+        {g.ejeY.map((m) => <line class="grafico__reja" x1="0" x2="100" y1={m.y} y2={m.y} />)}
+        <line class="grafico__base" x1="0" x2="100" y1={g.yBase} y2={g.yBase} />
+        <polyline class="grafico__linea" points={g.linea} />
+      </svg>
+      {
+        g.ejeY.map((m) => (
+          <span class="grafico__marca-y cifra" style={`top: ${m.y}%`}>
+            {m.texto}
+          </span>
+        ))
+      }
+      {
+        g.ejeX.map((m, i) => (
+          <span
+            class:list={['grafico__marca-x', { 'grafico__marca-x--inicio': i === 0, 'grafico__marca-x--fin': m.x === 100 }]}
+            style={`left: ${m.x}%`}>
+            {m.texto}
+          </span>
+        ))
+      }
+      {
+        g.puntos.map((p) => (
+          <span
+            class:list={['grafico__punto', { 'grafico__punto--ultimo': p.ultimo }]}
+            style={`left: ${p.x}%; top: ${p.y}%`}
+            title={`${p.periodo}: ${p.texto}`}
+            data-lectura={`${p.periodo}: ${p.texto}`}
+          />
+        ))
+      }
+    </div>
+  </div>
+  <figcaption class="grafico__pie atenuado">
+    <span class="grafico__lectura cifra" aria-hidden="true" data-lectura-grafico>
+      {g.puntos.at(-1)!.periodo}: {g.puntos.at(-1)!.texto}
+    </span>
+    <span><span class="grafico__leyenda" aria-hidden="true"></span> Valor al inicio de la legislatura. Toca o pasa el ratón por un punto para ver su dato.</span>
+  </figcaption>
+  <table class="solo-lectores">
+    <caption>Evolución de {ind.nombre}</caption>
+    <thead><tr><th scope="col">Periodo</th><th scope="col">Valor</th></tr></thead>
+    <tbody>
+      {
+        ind.historico.map((d) => (
+          <tr>
+            <td>{periodo(d.periodo)}</td>
+            <td>{valor(d, ind)}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</figure>
+
+<style>
+  .grafico {
+    margin: 4px 0 8px;
+  }
+
+  .grafico__lienzo {
+    position: relative;
+    padding: 26px 12px 26px 68px;
+  }
+
+  .grafico__unidad {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 0.7rem;
+  }
+
+  .grafico__area {
+    position: relative;
+    height: 170px;
+  }
+
+  .grafico__area svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+
+  .grafico__reja {
+    stroke: var(--rule);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .grafico__base {
+    stroke: var(--text-muted);
+    stroke-width: 1.5;
+    stroke-dasharray: 5 4;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .grafico__linea {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .grafico__marca-y,
+  .grafico__marca-x {
+    position: absolute;
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .grafico__marca-y {
+    right: calc(100% + 8px);
+    transform: translateY(-50%);
+  }
+
+  .grafico__marca-x {
+    top: calc(100% + 8px);
+    transform: translateX(-50%);
+  }
+
+  .grafico__marca-x--inicio {
+    transform: none;
+  }
+
+  .grafico__marca-x--fin {
+    transform: translateX(-100%);
+  }
+
+  .grafico__punto {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    margin: -4px 0 0 -4px;
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+    background: var(--bg);
+  }
+
+  /* Área de toque más grande que el punto. */
+  .grafico__punto::after {
+    content: '';
+    position: absolute;
+    inset: -8px;
+  }
+
+  .grafico__punto--ultimo {
+    background: var(--accent);
+  }
+
+  .grafico__pie {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    font-size: 0.75rem;
+  }
+
+  .grafico__lectura {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .grafico__punto {
+    cursor: pointer;
+  }
+
+  .grafico__leyenda {
+    display: inline-block;
+    width: 18px;
+    border-top: 2px dashed var(--text-muted);
+    vertical-align: middle;
+  }
+</style>

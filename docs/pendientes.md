@@ -39,6 +39,17 @@ Dudas de la investigación y decisiones que quedan por revisar. 30-11-2026.
   - `workflow_dispatch` no aparece documentado de forma expresa, aunque la acción admite «cualquier evento» con `prompt`;
   - las ejecuciones programadas se atribuyen a quien cambió por última vez la línea del `cron`.
 
+## Copias de los programas
+
+@cvfidel07 descargó los dos PDF el 1-12-2026 por si los partidos los retiran de sus webs. Están fuera del repositorio, en la raíz de `F:DEV`:
+
+| Partido | Archivo | Tamaño | SHA-256 |
+| --- | --- | --- | --- |
+| PP | `programa-electoral.pdf` | 12,3 MB | `ae0c35d7ef3faf540acaa79d47abbe3ae2bf56a3a755c4e78a8f5bf3ea49789c` |
+| Vox | `Programa-completo-A5-1.pdf` | 14,5 MB | `065abf6720be2f7b19b8e911920c2ee2ce5c2059d0ae8bf09770bc790ed11b65` |
+
+Si alguna dirección de `data/partidos/*.json` deja de funcionar, se suben al repositorio (por ejemplo, a `public/programas/`) y se cambia `programa.url` para que apunte a la copia, con una nota en la metodología de que es una copia del original. Las páginas citadas en las promesas no cambian.
+
 ## Logos
 
 - PP: <https://commons.wikimedia.org/wiki/File:Logo_del_PP_(2022).svg>

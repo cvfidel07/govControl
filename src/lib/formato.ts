@@ -49,14 +49,14 @@ export interface Variacion {
 }
 
 /**
- * Variación del valor actual frente al base. En unidades que ya son tasas o puntuaciones es la
+ * Variación del valor actual frente al del inicio de la legislatura (el bloque "base"). En unidades que ya son tasas o puntuaciones es la
  * diferencia absoluta (en % es en puntos porcentuales); en cantidades ("variacion": "relativa"),
  * el % de cambio.
  */
 export function variacion(ind: Indicador): Variacion {
   const diff = ind.actual.valor - ind.base.valor;
   const igual = Math.abs(diff) < 10 ** -(ind.decimales + 1);
-  if (igual) return { tendencia: 'igual', flecha: '=', texto: 'sin cambios', descripcion: 'Sin cambios desde el valor base' };
+  if (igual) return { tendencia: 'igual', flecha: '=', texto: 'sin cambios', descripcion: 'Sin cambios desde el inicio de la legislatura' };
 
   const sube = diff > 0;
   const flecha = sube ? '▲' : '▼';

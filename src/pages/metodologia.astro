@@ -121,10 +121,14 @@ const conApi = indicadores.filter((i) => i.fuente.api).length;
       </p>
       <ul>
         <li>
-          <strong>Valor base:</strong> el último dato publicado a {fecha(gobierno.fechaBase)}, el día siguiente a las
-          elecciones. Es una referencia fija: no se cambia nunca, y la validación automática rechaza cualquier cambio.
+          <strong>Inicio de legislatura:</strong> el último dato publicado a {fecha(gobierno.fechaBase)}, el día siguiente a
+          las elecciones. Es una referencia fija: no se cambia nunca, y la validación automática rechaza cualquier cambio.
         </li>
-        <li><strong>Valor actual:</strong> el último dato publicado. Ambos muestran el periodo al que se refieren.</li>
+        <li>
+          <strong>Valor actual:</strong> el último dato publicado. Ambos muestran el periodo al que se refieren. Si hay más
+          de un dato, al pulsar el valor actual se abre una gráfica con todos los datos registrados desde el inicio de la
+          legislatura, con un eje vertical propio de cada indicador.
+        </li>
         <li>
           <strong>Variación:</strong> en puntos porcentuales si el indicador es un porcentaje, en puestos si es una
           clasificación y en % de cambio si es una cantidad (personas, euros). Se marca como mejora o empeora según el
@@ -146,7 +150,7 @@ const conApi = indicadores.filter((i) => i.fuente.api).length;
               <th scope="col">Indicador</th>
               <th scope="col">Fuente</th>
               <th scope="col">Periodicidad</th>
-              <th scope="col">Base</th>
+              <th scope="col">Inicio de legislatura</th>
               <th scope="col">Actualización</th>
             </tr>
           </thead>

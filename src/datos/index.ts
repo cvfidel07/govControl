@@ -15,6 +15,7 @@ import {
   type Promesa,
   type Revision,
 } from './schema';
+import { simularHistorico } from './simulacion';
 
 export type { Dato, EstadoPromesa, Evidencia, Indicador, Promesa } from './schema';
 
@@ -92,6 +93,13 @@ for (const ind of indicadores) {
   }
 }
 const indicadorIds = new Set(indicadores.map((i) => i.id));
+
+/**
+ * true con "npm run dev:simulado": histórico inventado para probar las gráficas en local
+ * (src/datos/simulacion.ts). Nunca en un build: import.meta.env.DEV solo es true en el servidor de desarrollo.
+ */
+export const historicoSimulado = import.meta.env.DEV && import.meta.env.MODE === 'simulado';
+if (historicoSimulado) simularHistorico(indicadores);
 
 export type IndicadorConId = Indicador & { id: string };
 

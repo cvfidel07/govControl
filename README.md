@@ -98,6 +98,7 @@ Requiere Node 24 (`.node-version`).
 ```sh
 npm install
 npm run dev             # web en local
+npm run dev:simulado    # web en local con un histórico INVENTADO de los indicadores, para probar las gráficas
 npm run build           # valida los datos y genera dist/
 npm run check           # tipos de la web y de los scripts
 

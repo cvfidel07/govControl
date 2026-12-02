@@ -38,7 +38,7 @@ Al ser una web sobre política, la credibilidad depende de la neutralidad. Estos
 | --- | --- |
 | Promesas de PP y Vox de sus programas para el 29-N | Acuerdo de coalición o de investidura (se puede añadir como tercera fuente más adelante) |
 | Estado de cada promesa con evidencias del BOE | Seguimiento de leyes en trámite en el Congreso |
-| Indicadores con valor base fijo y valor actual | Gráficas históricas por indicador (los datos se guardan desde el principio para hacerlo después) |
+| Indicadores con valor base fijo y valor actual, y gráfica de su evolución al pulsar el valor actual | |
 | Revisión semanal automática por pull request con auto-merge | Publicación sin pasar por pull request ni validación |
 | Modo claro y oscuro | Traducciones; la web está en español |
 | Páginas de metodología y de información | Comentarios, cuentas de usuario, newsletter |
@@ -94,7 +94,7 @@ El estado nunca se transmite solo con el color: siempre va con icono y texto, ta
 
 Tablas por temática, también desplegables. Cada fila tiene esta forma:
 
-| Indicador | Valor base (antes del Gobierno) | Valor actual | Variación | Fuente |
+| Indicador | Inicio de legislatura (valor base) | Valor actual | Variación | Fuente |
 | --- | --- | --- | --- | --- |
 | Tasa de paro (EPA) | 10,5 % · T3 2026 | 10,1 % · T1 2027 | ▼ 0,4 pp (mejora) | INE ↗ |
 

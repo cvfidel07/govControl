@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
+    "dev:simulado": "astro dev --mode simulado",
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check && tsc -p scripts",

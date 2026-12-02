@@ -10,7 +10,10 @@ import MedidorPartido from './MedidorPartido.astro';
   <div class="contenedor cabecera__fila">
     <div class="cabecera__marca">
       <a href="/" class="cabecera__nombre">{NOMBRE_WEB}</a>
-      <p class="cabecera__lema">Seguimiento del Gobierno de España tras las elecciones del {fecha(gobierno.elecciones)}</p>
+      <p class="cabecera__lema">
+        Seguimiento del Gobierno de España tras la toma de posesión
+        {gobierno.tomaPosesion ? <> del {fecha(gobierno.tomaPosesion)}</> : ' (fecha por confirmar)'}
+      </p>
     </div>
     <div class="cabecera__medidores" aria-label="Promesas cumplidas por partido">
       {partidos.map((p) => <MedidorPartido partido={p} />)}

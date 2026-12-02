@@ -1,5 +1,5 @@
-// El poco JS de la web: tema, filtros de promesas, expandir y contraer, y abrir la sección de un
-// partido al llegar desde su medidor de la cabecera.
+// El poco JS de la web: tema, filtros de promesas, expandir y contraer, gráficas de los indicadores
+// y abrir la sección de un partido al llegar desde su medidor de la cabecera.
 
 // --- Tema ---
 
@@ -46,18 +46,37 @@ for (const b of botonesFiltro) b.addEventListener('click', () => filtrar(b.datas
 
 // --- Expandir y contraer ---
 
-for (const b of document.querySelectorAll<HTMLButtonElement>('[data-desplegar]')) {
+// Un solo botón por sección con dos estados: 'Expandir todo' abre todos sus desplegables y pasa a
+// 'Contraer todo', que los cierra y vuelve al estado inicial.
+for (const b of document.querySelectorAll<HTMLButtonElement>('[data-desplegar-todo]')) {
   b.addEventListener('click', () => {
-    const abrir = b.dataset.desplegar === 'abrir';
-    for (const d of document.querySelectorAll<HTMLDetailsElement>('#promesas details')) d.open = abrir;
+    const abrir = b.getAttribute('aria-expanded') !== 'true';
+    for (const d of document.querySelectorAll<HTMLDetailsElement>(b.dataset.desplegarTodo ?? '')) d.open = abrir;
+    b.setAttribute('aria-expanded', String(abrir));
+    b.textContent = abrir ? 'Contraer todo' : 'Expandir todo';
   });
 }
 
-for (const b of document.querySelectorAll<HTMLButtonElement>('[data-desplegar-indicadores]')) {
+// --- Gráfica de evolución de un indicador ---
+
+for (const b of document.querySelectorAll<HTMLButtonElement>('[data-ver-grafico]')) {
+  const fila = document.getElementById(b.getAttribute('aria-controls') ?? '');
   b.addEventListener('click', () => {
-    const abrir = b.dataset.desplegarIndicadores === 'abrir';
-    for (const d of document.querySelectorAll<HTMLDetailsElement>('[data-grupo-indicadores]')) d.open = abrir;
+    if (!fila) return;
+    const abrir = fila.hidden;
+    fila.hidden = !abrir;
+    b.setAttribute('aria-expanded', String(abrir));
   });
+}
+
+// Tocar o pasar por un punto muestra su dato bajo la gráfica.
+for (const punto of document.querySelectorAll<HTMLElement>('[data-lectura]')) {
+  const mostrar = () => {
+    const lectura = punto.closest('figure')?.querySelector<HTMLElement>('[data-lectura-grafico]');
+    if (lectura) lectura.textContent = punto.dataset.lectura ?? '';
+  };
+  punto.addEventListener('pointerenter', mostrar);
+  punto.addEventListener('click', mostrar);
 }
 
 // --- Abrir la sección de un partido o un elemento enlazado (#promesas-pp, #pp-eco-003…) ---
