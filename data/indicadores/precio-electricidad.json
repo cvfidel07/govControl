@@ -17,15 +17,20 @@
     "publicado": "2026-10-30"
   },
   "actual": {
-    "valor": 166.66,
-    "periodo": "2026-10",
-    "publicado": "2026-10-30"
+    "valor": 167.89,
+    "periodo": "2026-11",
+    "publicado": "2026-11-29"
   },
   "historico": [
     {
       "valor": 166.66,
       "periodo": "2026-10",
       "publicado": "2026-10-30"
+    },
+    {
+      "valor": 167.89,
+      "periodo": "2026-11",
+      "publicado": "2026-11-29"
     }
   ],
   "nota": "Último mes completo. Media de los precios medios aritméticos diarios de España del fichero mensual de OMIE https://www.omie.es/sites/default/files/dados/AGNO_<AAAA>/MES_<MM>/TXT/INT_MERCADO_DIARIO_MIN_MAX_9_01_<MM>_<AAAA>_<DD>_<MM>_<AAAA>.TXT (DD = último día del mes; columna «Precio medio aritmético de España»). La fecha es la de emisión del fichero, que ya incluye el precio del último día del mes."
