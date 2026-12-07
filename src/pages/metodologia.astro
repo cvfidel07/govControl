@@ -125,9 +125,10 @@ const conApi = indicadores.filter((i) => i.fuente.api).length;
           las elecciones. Es una referencia fija: no se cambia nunca, y la validación automática rechaza cualquier cambio.
         </li>
         <li>
-          <strong>Valor actual:</strong> el último dato publicado. Ambos muestran el periodo al que se refieren. Si hay más
-          de un dato, al pulsar el valor actual se abre una gráfica con todos los datos registrados desde el inicio de la
-          legislatura, con un eje vertical propio de cada indicador.
+          <strong>Valor actual:</strong> el último dato publicado. Ambos muestran el periodo al que se refieren. Al pulsar el
+          valor actual se abre una gráfica con su evolución desde el inicio de la legislatura hasta la última revisión
+          semanal, con un eje vertical propio de cada indicador. Cada dato aparece el día en que se publicó y se mantiene
+          hasta el siguiente, así que un indicador sin datos nuevos se ve como una línea plana.
         </li>
         <li>
           <strong>Variación:</strong> en puntos porcentuales si el indicador es un porcentaje, en puestos si es una

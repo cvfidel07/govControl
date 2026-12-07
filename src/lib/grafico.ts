@@ -1,7 +1,15 @@
 // Geometría de la gráfica de evolución de un indicador. Cada indicador tiene su propio eje Y,
-// calculado con sus datos y su unidad; el eje X es el tiempo, según el periodo de cada dato.
+// calculado con sus datos y su unidad. El eje X es el calendario, desde el inicio de la legislatura
+// hasta el último día en que se comprobaron los datos. Cada dato se coloca el día en que se publicó y
+// la línea lo mantiene hasta el siguiente: un indicador sin datos nuevos se ve como una línea plana.
 import type { Dato, Indicador } from '../datos';
-import { numero, periodo, valor } from './formato';
+import { fecha, numero, periodo, valor } from './formato';
+
+const MESES = ['ene.', 'feb.', 'mar.', 'abr.', 'may.', 'jun.', 'jul.', 'ago.', 'sept.', 'oct.', 'nov.', 'dic.'];
+
+/** "2026-12-05" → días desde 1970, para medir distancias en el calendario. */
+const dia = (iso: string) => Date.parse(`${iso}T00:00:00Z`) / 86_400_000;
+const isoDeDia = (d: number) => new Date(d * 86_400_000).toISOString().slice(0, 10);
 
 /** Periodo → año con decimales ("2026-T3" → 2026,5), para colocar los datos en el tiempo. */
 export function periodoEnAnios(p: string): number {
@@ -48,9 +56,16 @@ function textoMarca(v: number, ind: Indicador, paso: number, etiquetas: Map<numb
   return n;
 }
 
+export interface OpcionesGrafico {
+  /** Inicio del eje X: la fecha de los valores al inicio de la legislatura (gobierno.fechaBase). */
+  inicio: string;
+  /** Último día en que se comprobaron los datos (la última revisión semanal). */
+  fin: string;
+}
+
 export interface Grafico {
-  /** Puntos en % del área (0-100), con su texto para el título y el lector de pantalla. */
-  puntos: { x: number; y: number; texto: string; periodo: string; ultimo: boolean }[];
+  /** Datos en % del área (0-100), con su texto para el título y la lectura bajo la gráfica. */
+  puntos: { x: number; y: number; texto: string; periodo: string; publicado: string; ultimo: boolean }[];
   /** "x,y x,y…" en el sistema 0-100 del SVG. */
   linea: string;
   /** Altura (%) de la línea del valor al inicio de la legislatura. */
@@ -59,11 +74,21 @@ export interface Grafico {
   ejeX: { x: number; texto: string }[];
   /** Unidad que se rotula sobre el eje Y. */
   unidad: string;
+  /** Hasta cuándo llega la gráfica ("5 dic. 2026"). */
+  hasta: string;
 }
 
-export function grafico(ind: Indicador): Grafico | undefined {
+/**
+ * Gráfica de un indicador, o undefined si todavía no hay nada que enseñar: un solo dato y ninguna
+ * comprobación posterior al inicio de la legislatura.
+ */
+export function grafico(ind: Indicador, { inicio, fin }: OpcionesGrafico): Grafico | undefined {
   const datos = puntosHistorico(ind);
-  if (datos.length < 2) return undefined;
+  // Cada dato, el día en que se publicó; el del inicio de la legislatura (y cualquiera anterior), ese día.
+  const dias = datos.map((d) => Math.max(dia(d.publicado), dia(inicio)));
+  const d0 = dia(inicio);
+  const d1 = Math.max(dia(fin), ...dias);
+  if (d1 <= d0) return undefined;
 
   // Eje Y propio de cada indicador: de la marca redonda bajo su mínimo a la que hay sobre su máximo
   // (contando el valor al inicio de la legislatura).
@@ -87,33 +112,45 @@ export function grafico(ind: Indicador): Grafico | undefined {
     return Number(((invertir ? t : 1 - t) * 100).toFixed(2));
   };
 
-  const xs = datos.map((d) => periodoEnAnios(d.periodo));
-  const x0 = xs[0]!;
-  const x1 = xs[xs.length - 1]!;
-  const x = (a: number) => Number((((a - x0) / (x1 - x0 || 1)) * 100).toFixed(2));
+  const x = (d: number) => Number((((d - d0) / (d1 - d0)) * 100).toFixed(2));
 
   // Las calificaciones se rotulan con su nota ("A+"), no con el número de la escala.
   const etiquetas = new Map(ind.historico.filter((d) => d.etiqueta).map((d) => [d.valor, d.etiqueta!]));
 
   const puntos = datos.map((d, i) => ({
-    x: x(xs[i]!),
+    x: x(dias[i]!),
     y: y(d.valor),
     texto: valor(d, ind),
     periodo: periodo(d.periodo),
+    publicado: fecha(d.publicado),
     ultimo: i === datos.length - 1,
   }));
 
-  // Como mucho 4 rótulos en el eje X, repartidos entre los datos, siempre con el primero y el último.
-  const cuantos = Math.min(4, datos.length);
-  const indices = [...new Set(Array.from({ length: cuantos }, (_, i) => Math.round((i * (datos.length - 1)) / (cuantos - 1))))];
+  // Línea en escalones: cada dato se mantiene hasta que se publica el siguiente, y el último, hasta el fin.
+  const linea: string[] = [];
+  puntos.forEach((p, i) => {
+    if (i > 0) linea.push(`${p.x},${puntos[i - 1]!.y}`);
+    linea.push(`${p.x},${p.y}`);
+  });
+  linea.push(`100,${puntos.at(-1)!.y}`);
+
+  // Rótulos del eje X: el inicio, el fin y, si caben, dos fechas intermedias. En tramos cortos, con el
+  // día; en largos, solo el mes.
+  const largo = d1 - d0 > 90;
+  const rotulo = (d: number) => {
+    const iso = isoDeDia(d);
+    return largo ? `${MESES[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}` : fecha(iso);
+  };
+  const marcasX = largo ? [d0, d0 + (d1 - d0) / 3, d0 + (2 * (d1 - d0)) / 3, d1] : [d0, d1];
 
   return {
     puntos,
-    linea: puntos.map((p) => `${p.x},${p.y}`).join(' '),
+    linea: linea.join(' '),
     yBase: y(ind.base.valor),
     ejeY: lista.map((v) => ({ y: y(v), texto: textoMarca(v, ind, paso, etiquetas) })),
-    ejeX: indices.map((i) => ({ x: puntos[i]!.x, texto: puntos[i]!.periodo })),
+    ejeX: marcasX.map((d) => ({ x: x(d), texto: rotulo(d) })),
     // Sin rótulo de unidad si las marcas ya la llevan (%, puestos) o son notas de calificación.
     unidad: ['%', 'posición'].includes(ind.unidad) || etiquetas.size > 0 ? '' : ind.unidad,
+    hasta: fecha(isoDeDia(d1)),
   };
 }

@@ -1,17 +1,19 @@
 ---
-// Gráfica de evolución de un indicador: los datos registrados desde el inicio de la legislatura,
-// con su propio eje Y. Las líneas se dibujan en SVG; los rótulos y los puntos son HTML colocados en %,
+// Gráfica de evolución de un indicador: los datos registrados desde el inicio de la legislatura
+// hasta la última revisión, con su propio eje Y (src/lib/grafico.ts). Las líneas se dibujan en SVG; los rótulos y los puntos son HTML colocados en %,
 // para que el texto no se encoja en el móvil.
-import type { IndicadorConId } from '../datos';
+import { opcionesGrafico, type IndicadorConId } from '../datos';
 import { grafico } from '../lib/grafico';
-import { valor, periodo } from '../lib/formato';
+import { fecha, valor, periodo } from '../lib/formato';
 
 interface Props {
   indicador: IndicadorConId;
 }
 
 const { indicador: ind } = Astro.props;
-const g = grafico(ind)!;
+const g = grafico(ind, opcionesGrafico)!;
+const lectura = (p: (typeof g.puntos)[number]) => `${p.periodo}: ${p.texto} (publicado el ${p.publicado})`;
+const ultimo = g.puntos.at(-1)!;
 ---
 
 <figure class="grafico">
@@ -44,8 +46,8 @@ const g = grafico(ind)!;
           <span
             class:list={['grafico__punto', { 'grafico__punto--ultimo': p.ultimo }]}
             style={`left: ${p.x}%; top: ${p.y}%`}
-            title={`${p.periodo}: ${p.texto}`}
-            data-lectura={`${p.periodo}: ${p.texto}`}
+            title={lectura(p)}
+            data-lectura={lectura(p)}
           />
         ))
       }
@@ -53,19 +55,24 @@ const g = grafico(ind)!;
   </div>
   <figcaption class="grafico__pie atenuado">
     <span class="grafico__lectura cifra" aria-hidden="true" data-lectura-grafico>
-      {g.puntos.at(-1)!.periodo}: {g.puntos.at(-1)!.texto}
+      {lectura(ultimo)}
     </span>
-    <span><span class="grafico__leyenda" aria-hidden="true"></span> Valor al inicio de la legislatura. Toca o pasa el ratón por un punto para ver su dato.</span>
+    <span>
+      <span class="grafico__leyenda" aria-hidden="true"></span> Valor al inicio de la legislatura. Cada dato se mantiene
+      hasta que se publica el siguiente; datos comprobados hasta el {g.hasta}. Toca o pasa el ratón por un punto para ver
+      su dato.
+    </span>
   </figcaption>
   <table class="solo-lectores">
     <caption>Evolución de {ind.nombre}</caption>
-    <thead><tr><th scope="col">Periodo</th><th scope="col">Valor</th></tr></thead>
+    <thead><tr><th scope="col">Periodo</th><th scope="col">Valor</th><th scope="col">Publicado</th></tr></thead>
     <tbody>
       {
         ind.historico.map((d) => (
           <tr>
             <td>{periodo(d.periodo)}</td>
             <td>{valor(d, ind)}</td>
+            <td>{fecha(d.publicado)}</td>
           </tr>
         ))
       }

@@ -189,7 +189,9 @@ details[open] > summary .triangulo {
   border-color: var(--text-muted);
 }
 
-.boton[aria-pressed='true'] {
+/* Activo: filtros seleccionados y botón de "Expandir todo" pulsado (en modo "Contraer todo"). */
+.boton[aria-pressed='true'],
+.boton[data-desplegar-todo][aria-expanded='true'] {
   border-color: var(--text);
   background: var(--text);
   color: var(--bg);

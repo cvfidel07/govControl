@@ -46,10 +46,32 @@ const cuantos: Record<Indicador['periodicidad'], number> = {
 const ESCALA = ['D', 'C', 'CC', 'CCC-', 'CCC', 'CCC+', 'B-', 'B', 'B+', 'BB-', 'BB', 'BB+', 'BBB-', 'BBB', 'BBB+', 'A-', 'A', 'A+', 'AA-', 'AA', 'AA+', 'AAA'];
 const ESCALA_MOODYS = ['–', 'C', 'Ca', 'Caa3', 'Caa2', 'Caa1', 'B3', 'B2', 'B1', 'Ba3', 'Ba2', 'Ba1', 'Baa3', 'Baa2', 'Baa1', 'A3', 'A2', 'A1', 'Aa3', 'Aa2', 'Aa1', 'Aaa'];
 
-/** Sustituye el histórico y el valor actual de cada indicador por una serie inventada desde su base. */
-export function simularHistorico(indicadores: (Indicador & { id: string })[]) {
+// Días entre una publicación y la siguiente, según la periodicidad.
+const intervalo: Record<Indicador['periodicidad'], number> = {
+  diaria: 30,
+  mensual: 30,
+  trimestral: 91,
+  semestral: 182,
+  anual: 365,
+  trienal: 1095,
+  irregular: 120,
+};
+
+const sumarDias = (iso: string, dias: number) =>
+  new Date(Date.parse(`${iso}T00:00:00Z`) + dias * 86_400_000).toISOString().slice(0, 10);
+
+/**
+ * Sustituye el histórico y el valor actual de cada indicador por una serie inventada desde su base.
+ * Uno de cada cinco, más o menos, se queda sin datos nuevos, para ver la gráfica de un dato constante.
+ */
+export function simularHistorico(indicadores: (Indicador & { id: string })[], inicio: string) {
   for (const ind of indicadores) {
     const azar = aleatorio(ind.id);
+    if (azar() < 0.2) {
+      ind.historico = [ind.base];
+      ind.actual = ind.base;
+      continue;
+    }
     const redondear = (v: number) => Number(v.toFixed(ind.decimales));
     const entero = ind.unidad === 'escala 1-22' || ind.unidad === 'posición';
     // Paso típico de cada dato: un 1,5 % del valor, o una unidad en escalas y clasificaciones.
@@ -58,6 +80,7 @@ export function simularHistorico(indicadores: (Indicador & { id: string })[]) {
 
     const serie: Dato[] = [ind.base];
     let anterior = ind.base;
+    let publicado = inicio > ind.base.publicado ? inicio : ind.base.publicado;
     for (let i = 0; i < cuantos[ind.periodicidad]; i++) {
       let v = anterior.valor;
       if (entero) {
@@ -68,7 +91,8 @@ export function simularHistorico(indicadores: (Indicador & { id: string })[]) {
       if (ind.base.valor >= 0) v = Math.max(0, v);
       v = redondear(v);
       const periodo = siguiente(anterior.periodo, ind.periodicidad);
-      const dato: Dato = { valor: v, periodo, publicado: anterior.publicado };
+      publicado = sumarDias(publicado, intervalo[ind.periodicidad] - 10 + Math.floor(azar() * 20));
+      const dato: Dato = { valor: v, periodo, publicado };
       if (ind.base.etiqueta) {
         const escala = ind.id.includes('moodys') ? ESCALA_MOODYS : ESCALA;
         dato.etiqueta = escala[Math.min(Math.max(v, 1), escala.length) - 1];

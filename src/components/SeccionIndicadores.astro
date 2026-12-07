@@ -1,9 +1,9 @@
 ---
 // Indicadores: un desplegable por temática con la tabla inicio de legislatura / actual / variación /
-// fuente. Al pulsar el valor actual se abre la gráfica de su evolución, si hay más de un dato.
-import { gobierno, historicoSimulado, indicadoresPorTematica } from '../datos';
+// fuente. Al pulsar el valor actual se abre la gráfica de su evolución desde el inicio de la legislatura.
+import { gobierno, historicoSimulado, indicadoresPorTematica, opcionesGrafico } from '../datos';
 import { fecha, periodo, valor, variacion } from '../lib/formato';
-import { puntosHistorico } from '../lib/grafico';
+import { grafico } from '../lib/grafico';
 import GraficoIndicador from './GraficoIndicador.astro';
 
 const todos = indicadoresPorTematica.flatMap((g) => g.indicadores);
@@ -59,7 +59,7 @@ const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ?
             <tbody>
               {indicadores.map((ind) => {
                 const v = variacion(ind);
-                const conGrafico = puntosHistorico(ind).length > 1;
+                const conGrafico = grafico(ind, opcionesGrafico) !== undefined;
                 return (
                   <>
                   <tr id={`indicador-${ind.id}`}>

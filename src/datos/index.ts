@@ -99,7 +99,7 @@ const indicadorIds = new Set(indicadores.map((i) => i.id));
  * (src/datos/simulacion.ts). Nunca en un build: import.meta.env.DEV solo es true en el servidor de desarrollo.
  */
 export const historicoSimulado = import.meta.env.DEV && import.meta.env.MODE === 'simulado';
-if (historicoSimulado) simularHistorico(indicadores);
+if (historicoSimulado) simularHistorico(indicadores, gobierno.fechaBase);
 
 export type IndicadorConId = Indicador & { id: string };
 
@@ -181,6 +181,9 @@ for (const r of revisiones) {
 
 /** Última revisión semanal publicada, si la hay. */
 export const ultimaRevision: (Revision & { id: string }) | undefined = revisiones[0];
+
+/** Eje X de las gráficas de los indicadores: del inicio de la legislatura a la última revisión. */
+export const opcionesGrafico = { inicio: gobierno.fechaBase, fin: ultimaRevision?.fecha ?? gobierno.fechaBase };
 
 if (errores.length > 0) {
   throw new Error(`Los datos no son válidos:\n\n${errores.join('\n\n')}`);
