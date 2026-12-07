@@ -1,7 +1,9 @@
 ---
 // Gráfica de evolución de un indicador: los datos registrados desde el inicio de la legislatura
-// hasta la última revisión, con su propio eje Y (src/lib/grafico.ts). Las líneas se dibujan en SVG; los rótulos y los puntos son HTML colocados en %,
-// para que el texto no se encoja en el móvil.
+// hasta la última revisión, con su propio eje Y (src/lib/grafico.ts). Las líneas se dibujan en SVG; los
+// rótulos y los puntos son HTML colocados en %, para que el texto no se encoja en el móvil.
+// En pantallas estrechas, cada año ocupa el ancho de la pantalla: si la gráfica pasa de un año, la zona
+// de la línea se desliza en horizontal (empezando por lo más reciente) y el eje Y se queda fijo.
 import { opcionesGrafico, type IndicadorConId } from '../datos';
 import { grafico } from '../lib/grafico';
 import { fecha, valor, periodo } from '../lib/formato';
@@ -14,54 +16,81 @@ const { indicador: ind } = Astro.props;
 const g = grafico(ind, opcionesGrafico)!;
 const lectura = (p: (typeof g.puntos)[number]) => `${p.periodo}: ${p.texto} (publicado el ${p.publicado})`;
 const ultimo = g.puntos.at(-1)!;
+const desplazable = g.anios > 1;
 ---
 
-<figure class="grafico">
-  <div class="grafico__lienzo">
-    {g.unidad && <span class="grafico__unidad atenuado">{g.unidad}</span>}
-    <div class="grafico__area" aria-hidden="true">
-      <svg viewBox="0 0 100 100" preserveAspectRatio="none">
-        {g.ejeY.map((m) => <line class="grafico__reja" x1="0" x2="100" y1={m.y} y2={m.y} />)}
-        <line class="grafico__base" x1="0" x2="100" y1={g.yBase} y2={g.yBase} />
-        <polyline class="grafico__linea" points={g.linea} />
-      </svg>
-      {
-        g.ejeY.map((m) => (
-          <span class="grafico__marca-y cifra" style={`top: ${m.y}%`}>
-            {m.texto}
-          </span>
-        ))
-      }
-      {
-        g.ejeX.map((m, i) => (
-          <span
-            class:list={['grafico__marca-x', { 'grafico__marca-x--inicio': i === 0, 'grafico__marca-x--fin': m.x === 100 }]}
-            style={`left: ${m.x}%`}>
-            {m.texto}
-          </span>
-        ))
-      }
-      {
-        g.puntos.map((p) => (
-          <span
-            class:list={['grafico__punto', { 'grafico__punto--ultimo': p.ultimo }]}
-            style={`left: ${p.x}%; top: ${p.y}%`}
-            title={lectura(p)}
-            data-lectura={lectura(p)}
-          />
-        ))
-      }
+<figure
+  class:list={['grafico', { 'grafico--desplazable': desplazable, 'grafico--largo': g.anios > 2, 'grafico--denso': g.denso }]}
+  style={`--anios: ${Math.max(1, g.anios).toFixed(3)}`}>
+  {g.unidad && <span class="grafico__unidad atenuado">{g.unidad}</span>}
+  <div class="grafico__lienzo" aria-hidden="true">
+    <div class="grafico__eje-y">
+      <div class="grafico__alto">
+        {
+          g.ejeY.map((m) => (
+            <span class="grafico__marca-y cifra" style={`top: ${m.y}%`}>
+              {m.texto}
+            </span>
+          ))
+        }
+      </div>
+    </div>
+    <div class="grafico__desplazable" data-desplazable>
+      <div class="grafico__area grafico__alto">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+          {g.ejeY.map((m) => <line class="grafico__reja" x1="0" x2="100" y1={m.y} y2={m.y} />)}
+          <line class="grafico__base" x1="0" x2="100" y1={g.yBase} y2={g.yBase} />
+          <polyline class="grafico__linea" points={g.linea} />
+        </svg>
+        {
+          g.ejeX.map((m) => (
+            <span
+              class:list={[
+                'grafico__marca-x',
+                {
+                  'grafico__marca-x--inicio': m.x < 3,
+                  'grafico__marca-x--fin': m.x > 97,
+                  'grafico__marca-x--secundaria': m.secundaria,
+                  'grafico__marca-x--menor': m.menor && desplazable,
+                },
+              ]}
+              style={`left: ${m.x}%`}>
+              {m.texto}
+            </span>
+          ))
+        }
+        {
+          g.puntos.map((p) => (
+            <span
+              class="grafico__punto"
+              style={`left: ${p.x}%; top: ${p.y}%`}
+              title={lectura(p)}
+              data-lectura={lectura(p)}
+            />
+          ))
+        }
+        {
+          g.sinDatoNuevo && (
+            <span
+              class="grafico__punto grafico__punto--abierto"
+              style={`left: 100%; top: ${g.sinDatoNuevo.y}%`}
+              title={`${g.sinDatoNuevo.fecha}: sin dato nuevo, sigue ${ultimo.texto}`}
+              data-lectura={`${g.sinDatoNuevo.fecha}: sin dato nuevo, sigue ${ultimo.texto}`}
+            />
+          )
+        }
+      </div>
     </div>
   </div>
+  {desplazable && <p class="grafico__deslizar atenuado">← Desliza la gráfica para ver los datos anteriores</p>}
   <figcaption class="grafico__pie atenuado">
     <span class="grafico__lectura cifra" aria-hidden="true" data-lectura-grafico>
       {lectura(ultimo)}
     </span>
-    <span>
-      <span class="grafico__leyenda" aria-hidden="true"></span> Valor al inicio de la legislatura. Cada dato se mantiene
-      hasta que se publica el siguiente; datos comprobados hasta el {g.hasta}. Toca o pasa el ratón por un punto para ver
-      su dato.
-    </span>
+    <span><span class="grafico__leyenda" aria-hidden="true"></span> Valor al inicio de la legislatura</span>
+    <span><span class="grafico__clave grafico__clave--cerrado" aria-hidden="true"></span> Dato publicado</span>
+    {g.sinDatoNuevo && <span><span class="grafico__clave" aria-hidden="true"></span> Sin dato nuevo a {g.hasta}</span>}
+    <span>Toca o pasa el ratón por un punto para ver su dato.</span>
   </figcaption>
   <table class="solo-lectores">
     <caption>Evolución de {ind.nombre}</caption>
@@ -85,21 +114,70 @@ const ultimo = g.puntos.at(-1)!;
     margin: 4px 0 8px;
   }
 
-  .grafico__lienzo {
-    position: relative;
-    padding: 26px 12px 26px 68px;
-  }
-
   .grafico__unidad {
-    position: absolute;
-    top: 0;
-    left: 0;
+    display: block;
+    margin-top: 8px;
     font-size: 0.7rem;
   }
 
-  .grafico__area {
+  /* Eje Y fijo a la izquierda y, a su lado, la zona de la línea, que se desliza si es más ancha. */
+  .grafico__lienzo {
+    display: flex;
+  }
+
+  .grafico__eje-y {
+    flex: 0 0 62px;
+    padding: 12px 0 28px;
+  }
+
+  .grafico__alto {
     position: relative;
     height: 170px;
+  }
+
+  .grafico__desplazable {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 12px 28px 6px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+  }
+
+  /* Difuminado a la izquierda cuando hay datos anteriores fuera de la vista. */
+  .grafico__desplazable[data-hay-antes] {
+    mask-image: linear-gradient(to right, transparent, #000 32px);
+  }
+
+  .grafico__area {
+    width: 100%;
+  }
+
+  .grafico__deslizar {
+    display: none;
+    margin: 0 0 4px;
+    font-size: 0.75rem;
+  }
+
+  @media (max-width: 720px) {
+    .grafico--desplazable .grafico__area {
+      width: calc(var(--anios) * 100%);
+    }
+
+    .grafico--desplazable .grafico__deslizar {
+      display: block;
+    }
+
+    .grafico__marca-x--menor {
+      display: none;
+    }
+  }
+
+  /* En escritorio se ve toda la legislatura: con más de 2 años, solo se rotulan los eneros. */
+  @media (min-width: 721px) {
+    .grafico--largo .grafico__marca-x--secundaria {
+      display: none;
+    }
   }
 
   .grafico__area svg {
@@ -140,7 +218,7 @@ const ultimo = g.puntos.at(-1)!;
   }
 
   .grafico__marca-y {
-    right: calc(100% + 8px);
+    right: 8px;
     transform: translateY(-50%);
   }
 
@@ -164,7 +242,7 @@ const ultimo = g.puntos.at(-1)!;
     margin: -4px 0 0 -4px;
     border: 2px solid var(--accent);
     border-radius: 50%;
-    background: var(--bg);
+    background: var(--accent);
   }
 
   /* Área de toque más grande que el punto. */
@@ -174,7 +252,29 @@ const ultimo = g.puntos.at(-1)!;
     inset: -8px;
   }
 
-  .grafico__punto--ultimo {
+  /* Los datos publicados, cerrados; el del último día comprobado sin dato nuevo, abierto. */
+  .grafico__punto--abierto {
+    background: var(--bg);
+  }
+
+  /* Series semanales: tantos puntos juntos forman un cordón. Se dibuja solo el último; el resto sigue
+     ahí, invisible, para poder tocarlo y leer su dato. */
+  .grafico--denso .grafico__punto:not(:last-child) {
+    border-color: transparent;
+    background: transparent;
+  }
+
+  .grafico__clave {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+    background: var(--bg);
+    vertical-align: middle;
+  }
+
+  .grafico__clave--cerrado {
     background: var(--accent);
   }
 
@@ -186,6 +286,7 @@ const ultimo = g.puntos.at(-1)!;
   }
 
   .grafico__lectura {
+    flex-basis: 100%;
     color: var(--text);
     font-weight: 600;
   }

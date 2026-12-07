@@ -24,22 +24,27 @@ function siguiente(p: string, periodicidad: Indicador['periodicidad']): string {
   if ((m = p.match(/^\d{4}-T([1-4])$/))) return Number(m[1]) === 4 ? `${a + 1}-T1` : `${a}-T${Number(m[1]) + 1}`;
   if ((m = p.match(/^\d{4}-S([12])$/))) return m[1] === '2' ? `${a + 1}-S1` : `${a}-S2`;
   if ((m = p.match(/^\d{4}-(\d{2})$/))) return Number(m[1]) === 12 ? `${a + 1}-01` : `${a}-${dos(Number(m[1]) + 1)}`;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(p) && periodicidad === 'diaria') {
+    // Datos diarios: uno por semana, como los recoge la revisión semanal.
+    return sumarDias(p, 7);
+  }
   if (/^\d{4}-\d{2}-\d{2}$/.test(p)) {
-    // Datos diarios y acciones de calificación: un punto cada mes, el mismo día.
+    // Acciones de calificación: un punto cada mes, el mismo día.
     const [, mes, dia] = p.split('-').map(Number);
     return mes === 12 ? `${a + 1}-01-${dos(dia!)}` : `${a}-${dos(mes! + 1)}-${dos(Math.min(dia!, 28))}`;
   }
   return String(a + (periodicidad === 'trienal' ? 3 : 1));
 }
 
+// Unos tres años de datos, para probar el desplazamiento horizontal de las gráficas en el móvil.
 const cuantos: Record<Indicador['periodicidad'], number> = {
-  diaria: 12,
-  mensual: 12,
-  trimestral: 5,
-  semestral: 3,
+  diaria: 156,
+  mensual: 36,
+  trimestral: 12,
+  semestral: 6,
   anual: 3,
-  trienal: 2,
-  irregular: 4,
+  trienal: 1,
+  irregular: 9,
 };
 
 // Escalas de calificación (22 = la mejor nota), para rotular las notas inventadas.
@@ -48,7 +53,7 @@ const ESCALA_MOODYS = ['–', 'C', 'Ca', 'Caa3', 'Caa2', 'Caa1', 'B3', 'B2', 'B1
 
 // Días entre una publicación y la siguiente, según la periodicidad.
 const intervalo: Record<Indicador['periodicidad'], number> = {
-  diaria: 30,
+  diaria: 7,
   mensual: 30,
   trimestral: 91,
   semestral: 182,
@@ -75,7 +80,9 @@ export function simularHistorico(indicadores: (Indicador & { id: string })[], in
     const redondear = (v: number) => Number(v.toFixed(ind.decimales));
     const entero = ind.unidad === 'escala 1-22' || ind.unidad === 'posición';
     // Paso típico de cada dato: un 1,5 % del valor, o una unidad en escalas y clasificaciones.
-    const paso = entero ? 1 : Math.max(Math.abs(ind.base.valor) * 0.015, 10 ** -ind.decimales);
+    // Los datos semanales se mueven menos de una vez a otra que los mensuales.
+    const escala = Math.sqrt(intervalo[ind.periodicidad] / 30);
+    const paso = entero ? 1 : Math.max(Math.abs(ind.base.valor) * 0.015 * escala, 10 ** -ind.decimales);
     const deriva = azar() - 0.5;
 
     const serie: Dato[] = [ind.base];
@@ -91,7 +98,7 @@ export function simularHistorico(indicadores: (Indicador & { id: string })[], in
       if (ind.base.valor >= 0) v = Math.max(0, v);
       v = redondear(v);
       const periodo = siguiente(anterior.periodo, ind.periodicidad);
-      publicado = sumarDias(publicado, intervalo[ind.periodicidad] - 10 + Math.floor(azar() * 20));
+      publicado = sumarDias(publicado, Math.round(intervalo[ind.periodicidad] * (0.8 + azar() * 0.4)));
       const dato: Dato = { valor: v, periodo, publicado };
       if (ind.base.etiqueta) {
         const escala = ind.id.includes('moodys') ? ESCALA_MOODYS : ESCALA;

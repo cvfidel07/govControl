@@ -127,8 +127,10 @@ const conApi = indicadores.filter((i) => i.fuente.api).length;
         <li>
           <strong>Valor actual:</strong> el último dato publicado. Ambos muestran el periodo al que se refieren. Al pulsar el
           valor actual se abre una gráfica con su evolución desde el inicio de la legislatura hasta la última revisión
-          semanal, con un eje vertical propio de cada indicador. Cada dato aparece el día en que se publicó y se mantiene
-          hasta el siguiente, así que un indicador sin datos nuevos se ve como una línea plana.
+          semanal, con un eje vertical propio de cada indicador. Cada dato publicado es un punto cerrado, colocado el día en
+          que se publicó. Si en la última revisión no había dato nuevo, la línea sigue plana hasta ese día y acaba en un
+          punto abierto. En el móvil, cada año ocupa el ancho de la pantalla y la gráfica se desliza para ver los
+          años anteriores.
         </li>
         <li>
           <strong>Variación:</strong> en puntos porcentuales si el indicador es un porcentaje, en puestos si es una

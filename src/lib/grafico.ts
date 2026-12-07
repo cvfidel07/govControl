@@ -1,7 +1,8 @@
 // Geometría de la gráfica de evolución de un indicador. Cada indicador tiene su propio eje Y,
 // calculado con sus datos y su unidad. El eje X es el calendario, desde el inicio de la legislatura
-// hasta el último día en que se comprobaron los datos. Cada dato se coloca el día en que se publicó y
-// la línea lo mantiene hasta el siguiente: un indicador sin datos nuevos se ve como una línea plana.
+// hasta el último día en que se comprobaron los datos. Cada dato publicado es un punto cerrado, el día
+// en que se publicó, unido al anterior con una recta. Si en la última comprobación no había dato nuevo,
+// la línea sigue plana hasta ese día y acaba en un punto abierto, que desaparece cuando llega un dato.
 import type { Dato, Indicador } from '../datos';
 import { fecha, numero, periodo, valor } from './formato';
 
@@ -65,15 +66,22 @@ export interface OpcionesGrafico {
 
 export interface Grafico {
   /** Datos en % del área (0-100), con su texto para el título y la lectura bajo la gráfica. */
-  puntos: { x: number; y: number; texto: string; periodo: string; publicado: string; ultimo: boolean }[];
+  puntos: { x: number; y: number; texto: string; periodo: string; publicado: string }[];
   /** "x,y x,y…" en el sistema 0-100 del SVG. */
   linea: string;
   /** Altura (%) de la línea del valor al inicio de la legislatura. */
   yBase: number;
   ejeY: { y: number; texto: string }[];
-  ejeX: { x: number; texto: string }[];
+  /** secundaria: no es de enero; menor: tampoco de julio (en el móvil solo se rotulan enero y julio). */
+  ejeX: { x: number; texto: string; secundaria: boolean; menor: boolean }[];
+  /** Más de 24 datos por año (series semanales): los puntos no se dibujan, salvo el último. */
+  denso: boolean;
+  /** Punto abierto del último día comprobado, si desde el último dato no se ha publicado otro. */
+  sinDatoNuevo?: { y: number; fecha: string };
   /** Unidad que se rotula sobre el eje Y. */
   unidad: string;
+  /** Años que cubre la gráfica: en el móvil, cada año ocupa el ancho de la pantalla. */
+  anios: number;
   /** Hasta cuándo llega la gráfica ("5 dic. 2026"). */
   hasta: string;
 }
@@ -123,32 +131,51 @@ export function grafico(ind: Indicador, { inicio, fin }: OpcionesGrafico): Grafi
     texto: valor(d, ind),
     periodo: periodo(d.periodo),
     publicado: fecha(d.publicado),
-    ultimo: i === datos.length - 1,
   }));
 
-  // Línea en escalones: cada dato se mantiene hasta que se publica el siguiente, y el último, hasta el fin.
-  const linea: string[] = [];
-  puntos.forEach((p, i) => {
-    if (i > 0) linea.push(`${p.x},${puntos[i - 1]!.y}`);
-    linea.push(`${p.x},${p.y}`);
-  });
-  linea.push(`100,${puntos.at(-1)!.y}`);
+  // Rectas entre los datos publicados y, si el último es anterior al fin, un tramo plano hasta el fin.
+  const linea = puntos.map((p) => `${p.x},${p.y}`);
+  const ultimo = puntos.at(-1)!;
+  const sinDatoNuevo = ultimo.x < 100 ? { y: ultimo.y, fecha: fecha(isoDeDia(d1)) } : undefined;
+  if (sinDatoNuevo) linea.push(`100,${ultimo.y}`);
 
-  // Rótulos del eje X: el inicio, el fin y, si caben, dos fechas intermedias. En tramos cortos, con el
-  // día; en largos, solo el mes.
-  const largo = d1 - d0 > 90;
-  const rotulo = (d: number) => {
-    const iso = isoDeDia(d);
-    return largo ? `${MESES[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}` : fecha(iso);
-  };
-  const marcasX = largo ? [d0, d0 + (d1 - d0) / 3, d0 + (2 * (d1 - d0)) / 3, d1] : [d0, d1];
+  // Rótulos del eje X. En tramos de hasta 3 meses, el primer y el último día. En los más largos, el día 1
+  // de algunos meses: cada 2 meses hasta un año y cada trimestre a partir de ahí. Los que no son de enero
+  // son "secundarios": en escritorio se ocultan si la gráfica pasa de 2 años, para que no se amontonen.
+  const anios = (d1 - d0) / 365;
+  let ejeX: Grafico['ejeX'];
+  if (d1 - d0 <= 90) {
+    ejeX = [d0, d1].map((d) => ({ x: x(d), texto: fecha(isoDeDia(d)), secundaria: false, menor: false }));
+  } else {
+    const cadaMeses = anios <= 1 ? 2 : 3;
+    ejeX = [];
+    const desde = isoDeDia(d0);
+    let a = Number(desde.slice(0, 4));
+    let m = Number(desde.slice(5, 7)) + 1; // el día 1 del mes siguiente al inicio
+    for (;;) {
+      if (m > 12) {
+        m -= 12;
+        a++;
+      }
+      const d = dia(`${a}-${String(m).padStart(2, '0')}-01`);
+      if (d > d1) break;
+      if ((m - 1) % cadaMeses === 0) ejeX.push({ x: x(d), texto: `${MESES[m - 1]} ${a}`, secundaria: m !== 1, menor: m !== 1 && m !== 7 });
+      m++;
+    }
+  }
 
   return {
     puntos,
     linea: linea.join(' '),
+    sinDatoNuevo,
     yBase: y(ind.base.valor),
-    ejeY: lista.map((v) => ({ y: y(v), texto: textoMarca(v, ind, paso, etiquetas) })),
-    ejeX: marcasX.map((d) => ({ x: x(d), texto: rotulo(d) })),
+    // En las calificaciones solo se rotulan las notas que aparecen en los datos.
+    ejeY: lista
+      .filter((v) => etiquetas.size === 0 || etiquetas.has(v))
+      .map((v) => ({ y: y(v), texto: textoMarca(v, ind, paso, etiquetas) })),
+    ejeX,
+    anios,
+    denso: datos.length / Math.max(anios, 1) > 24,
     // Sin rótulo de unidad si las marcas ya la llevan (%, puestos) o son notas de calificación.
     unidad: ['%', 'posición'].includes(ind.unidad) || etiquetas.size > 0 ? '' : ind.unidad,
     hasta: fecha(isoDeDia(d1)),

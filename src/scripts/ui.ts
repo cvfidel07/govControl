@@ -66,7 +66,22 @@ for (const b of document.querySelectorAll<HTMLButtonElement>('[data-ver-grafico]
     const abrir = fila.hidden;
     fila.hidden = !abrir;
     b.setAttribute('aria-expanded', String(abrir));
+    // En el móvil, una gráfica de más de un año se desliza: se empieza por lo más reciente.
+    const zona = fila.querySelector<HTMLElement>('[data-desplazable]');
+    if (abrir && zona) {
+      zona.scrollLeft = zona.scrollWidth;
+      marcarAnteriores(zona);
+    }
   });
+}
+
+/** Difumina el borde izquierdo de la gráfica si quedan datos anteriores fuera de la vista. */
+function marcarAnteriores(zona: HTMLElement) {
+  zona.toggleAttribute('data-hay-antes', zona.scrollLeft > 2);
+}
+
+for (const zona of document.querySelectorAll<HTMLElement>('[data-desplazable]')) {
+  zona.addEventListener('scroll', () => marcarAnteriores(zona), { passive: true });
 }
 
 // Tocar o pasar por un punto muestra su dato bajo la gráfica.
