@@ -12,13 +12,20 @@ const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ?
 
 <section class="seccion contenedor" id="indicadores" aria-labelledby="titulo-indicadores">
   <h2 class="seccion__titulo" id="titulo-indicadores">Indicadores</h2>
-  <p class="seccion__entradilla">
-    Cómo estaba España antes del nuevo Gobierno y cómo evoluciona, según fuentes oficiales e índices internacionales.
-    El valor al inicio de la legislatura es el último dato publicado a {fecha(gobierno.fechaBase)} y no cambia nunca.
-    Pulsa el valor actual para ver cómo ha evolucionado. Los indicadores muestran la evolución del país durante el
-    mandato, no que el Gobierno sea su único responsable.{' '}
-    <a href="/metodologia/#indicadores">Más sobre los indicadores</a>.
-  </p>
+  <div class="cabecera-indicadores">
+    <p class="seccion__entradilla">
+      Cómo estaba España antes del nuevo Gobierno y cómo evoluciona, según fuentes oficiales e índices internacionales.
+      El valor al inicio de la legislatura es el último dato publicado a {fecha(gobierno.fechaBase)} y no cambia nunca.
+      Pulsa el valor actual para ver cómo ha evolucionado. Los indicadores muestran la evolución del país durante el
+      mandato, no que el Gobierno sea su único responsable.{' '}
+      <a href="/metodologia/#indicadores">Más sobre los indicadores</a>.
+    </p>
+    <div class="filtros-indicadores">
+      <button type="button" class="boton" data-desplegar-todo="[data-grupo-indicadores]" aria-expanded="false">
+        Expandir todo
+      </button>
+    </div>
+  </div>
 
   {
     historicoSimulado && (
@@ -28,10 +35,6 @@ const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ?
       </p>
     )
   }
-
-  <div class="filtros-indicadores">
-    <button type="button" class="boton" data-desplegar-todo="[data-grupo-indicadores]" aria-expanded="false">Expandir todo</button>
-  </div>
 
   {todos.length === 0 && <p class="atenuado">Todavía no hay indicadores registrados.</p>}
 
@@ -139,10 +142,25 @@ const ultimaActualizacion = todos.reduce((max, i) => (i.actual.publicado > max ?
 </section>
 
 <style>
+  /* El texto de entrada y, a su derecha, el botón de desplegar (a la derecha, como en promesas), a la
+     altura de la última línea. Si no cabe al lado, baja debajo, también a la derecha. */
+  .cabecera-indicadores {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px 24px;
+    margin-bottom: 16px;
+  }
+
+  .cabecera-indicadores .seccion__entradilla {
+    flex: 1 1 32rem;
+    margin: 0;
+  }
+
   .filtros-indicadores {
     display: flex;
     gap: 6px;
-    margin-bottom: 12px;
+    margin-left: auto;
   }
 
   .grupo {

@@ -37,7 +37,7 @@ const filtros = [
         ))
       }
     </div>
-    <div class="filtros__grupo">
+    <div class="filtros__grupo filtros__grupo--desplegar">
       <button type="button" class="boton" data-desplegar-todo="#promesas details" aria-expanded="false">Expandir todo</button>
     </div>
   </div>
@@ -111,6 +111,11 @@ const filtros = [
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
+  }
+
+  /* Siempre a la derecha, también cuando en el móvil baja a su propia línea (igual que en indicadores). */
+  .filtros__grupo--desplegar {
+    margin-left: auto;
   }
 
   .boton[aria-pressed='true'] .estado__icono {
