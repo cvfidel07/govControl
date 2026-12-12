@@ -18,9 +18,9 @@
     "publicado": "2026-11-30"
   },
   "actual": {
-    "valor": 54.2,
-    "periodo": "2026-12-03",
-    "publicado": "2026-12-05"
+    "valor": 54.6,
+    "periodo": "2026-12-10",
+    "publicado": "2026-12-13"
   },
   "historico": [
     {
@@ -32,6 +32,11 @@
       "valor": 54.2,
       "periodo": "2026-12-03",
       "publicado": "2026-12-05"
+    },
+    {
+      "valor": 54.6,
+      "periodo": "2026-12-10",
+      "publicado": "2026-12-13"
     }
   ],
   "nota": "Serie diaria «Diferencial a 10 años con el bono alemán. España» (cuadro SI_1_2). El Banco de España la da en puntos porcentuales (0,577); aquí se multiplica por 100 para expresarla en puntos básicos. No publica la fecha de difusión: se usa la fecha en que se consultó (30-11-2026)."
