@@ -1,0 +1,863 @@
+{
+  "fecha": "2026-12-13",
+  "desde": "2026-12-06",
+  "hasta": "2026-12-13",
+  "modo": "suscripcion",
+  "modelo": "claude-opus-5-5",
+  "duracionSegundos": 72,
+  "diasConBoe": 6,
+  "disposicionesRevisadas": 419,
+  "candidatas": [
+    {
+      "boe": "BOE-A-2026-25915",
+      "titulo": "Resolución de 4 de diciembre de 2026, de la Secretaría de Estado de Vivienda y Agenda Urbana, por la que se publica la relación de zonas de mercado residencial tensionado cuya vigencia ha sido prorrogada conforme al procedimiento establecido en el artículo 18 de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda, correspondientes a las zonas declaradas en el primer trimestre de 2024.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 7,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25717",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Generalitat de Cataluña, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25724",
+      "titulo": "Resolución de 27 de noviembre de 2026, del Instituto de Mayores y Servicios Sociales, por la que se publica el Convenio con la Comunidad Autónoma de Andalucía, para el desarrollo del Marco de cooperación interadministrativa previsto en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia y para el establecimiento y financiación del nivel de protección acordado para el ejercicio 2026.",
+      "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25725",
+      "titulo": "Resolución de 26 de noviembre de 2026, del Instituto de Mayores y Servicios Sociales, por la que se publica el Convenio con la Comunidad Autónoma de las Illes Balears, para el desarrollo del Marco de cooperación interadministrativa previsto en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia y para el establecimiento y financiación del nivel de protección acordado para el ejercicio 2026.",
+      "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25991",
+      "titulo": "Resolución de 1 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con el Ayuntamiento de Alcorcón y CASA 47 Entidad Pública Empresarial, para destinar a vivienda de alquiler asequible cuatro parcelas sitas en el sector «Retamar de la Huerta» del Plan General de Ordenación Urbana de Alcorcón.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25924",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 4/1358/2026, interpuesto ante la Audiencia Nacional contra la Resolución de 18 de septiembre de 2026, por la que se establece la retribución de las empresas titulares de instalaciones de distribución de energía eléctrica para el año 2023.",
+      "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+      "puntuacion": 4,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26112",
+      "titulo": "Corrección de errores del Real Decreto 852/2026, de 21 de octubre, por el que se regula la concesión directa de subvenciones para gastos de funcionamiento de fundaciones y asociaciones vinculadas con partidos políticos con representación en las Cortes Generales que realicen actividades de estudio y desarrollo del pensamiento político y social.",
+      "departamento": "MINISTERIO DE CULTURA",
+      "puntuacion": 4,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40375",
+      "titulo": "Resolución TER/.. /2026, de 25 de noviembre de la Dirección General de Energía por la cual se otorga a la empresa Astendong SL., la modificación de la autorización administrativa previa y de construcción y la declaración de utilidad pública del proyecto de la planta solar fotovoltaica denominada PSFV Aubals de 9,87 MW sobre terreno en suelo no urbanizable y su infraestructura de evacuación, en los términos municipales de Garcia y Móra la Nova, en la comarca de la Ribera d¿Ebre. (Expediente de la planta autorizada: FUE-2022-02838211; Referencia 02600; Expediente de la modificación: FUE-2026-05021873).",
+      "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+      "puntuacion": 4,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40376",
+      "titulo": "Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Jaén, por la que se acuerda la remisión de expediente administrativo al Tribunal Superior de Justicia de Andalucía, Ceuta y Melilla - Sala de lo Contencioso- Administrativo de Granada y se emplaza a los terceros interesados en el recurso contencioso - administrativo. (Proced. Ordinario 1276/2026).",
+      "departamento": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+      "puntuacion": 4,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40594",
+      "titulo": "Anuncio de la Dirección General de Agenda 2030 por el que se da publicidad a la Resolución de 30 de noviembre de 2026 del Ministerio de Derechos Sociales, Consumo y Agenda 2030 por la que se conceden las subvenciones por concurrencia competitiva destinadas a acciones para el impulso de la Agenda 2030 en las Entidades Locales, correspondiente al año 2026.",
+      "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+      "puntuacion": 4,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25630",
+      "titulo": "Entrada en vigor del Acuerdo entre el Gobierno del Reino de España y el Gobierno de Granada sobre supresión recíproca de visados para titulares de pasaportes diplomáticos, hecho en Nueva York el 22 de septiembre de 2014.",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25711",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se publica el Convenio con la Universidad de Huelva, para la creación de la «Cátedra de María Luisa Muñoz de Vargas de Memoria Democrática».",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25720",
+      "titulo": "Orden CLT/1344/2026, de 23 de noviembre, por la que se conceden los Premios Nacionales convocados por la Dirección General de Artes Escénicas y Música, correspondientes al año 2026.",
+      "departamento": "MINISTERIO DE CULTURA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25810",
+      "titulo": "Resolución de 26 de noviembre de 2026, de la Confederación Hidrográfica del Guadiana, por la que se publica el Convenio con el Consorcio para la Gestión de Servicios Medioambientales Promedio, para la gestión de infraestructuras hidráulicas declaradas de interés general para el saneamiento y depuración de aguas en La Morera y La Parra (Badajoz).",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25819",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 1113/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
+      "departamento": "MINISTERIO DE IGUALDAD",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25820",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 826/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
+      "departamento": "MINISTERIO DE IGUALDAD",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25821",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 820/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
+      "departamento": "MINISTERIO DE IGUALDAD",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25892",
+      "titulo": "Resolución de 2 de diciembre de 2026, de la Gerencia del Consejo de Administración del Patrimonio Nacional, por la que se publica el Convenio con la Universidad de Jaén, para la edición de la obra titulada «La Real Basílica de Nuestra Señora de Atocha. Historia y Patrimonio».",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25896",
+      "titulo": "Resolución de 1 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Almaraz, para la incorporación de los Cuerpos de Policía Locales al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25902",
+      "titulo": "Resolución de 1 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se publica el Convenio con la Universidad de Cantabria, para la creación de la «Cátedra de Memoria Democrática».",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25912",
+      "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción para la línea aérea de transporte de energía eléctrica, de doble circuito a 400 kV, de entrada y salida en la subestación Zuzones 400 kV, de la línea Mudarra-Almazán, en Langa de Duero (Soria) y La Vid y Barrios (Burgos), y se declara, en concreto, su utilidad pública.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25913",
+      "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción para la línea aérea de transporte de energía eléctrica a 400 kV, de doble circuito, que conectará la subestación de transporte Zuzones 400 kV con la subestación de distribución ST Zuzones, en La Vid y Barrios (Burgos), y se declara, en concreto, su utilidad pública.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25919",
+      "titulo": "Resolución de 28 de noviembre de 2026, de la Organización Nacional de Trasplantes, O.A., por la que se publica el Convenio con la Fundació Institut Hospital del Mar D’investigacions Mediques, para el desarrollo del proyecto «Vías hacia el acceso equitativo al trasplante renal en España (PATH2KT): un protocolo de estudio mixto transformador».",
+      "departamento": "MINISTERIO DE SANIDAD",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25969",
+      "titulo": "Resolución de 2 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Bellreguard, para la incorporación del Cuerpo de Policía Local al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25973",
+      "titulo": "Resolución de 25 de noviembre de 2026, del Servicio Público de Empleo Estatal, por la que se establecen, en su ámbito de gestión, determinadas medidas en materia de formación profesional para el empleo en el ámbito laboral, para la iniciativa de formación programada por las empresas en el ejercicio 2027.",
+      "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25976",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se publica el Convenio con la Universidad de Las Palmas de Gran Canaria, para la creación de la «Cátedra de Memoria Democrática».",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25977",
+      "titulo": "Resolución de 2 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se publica el Convenio con la Universitat de Girona, para la creación de la «Cátedra de Memoria Democrática».",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25978",
+      "titulo": "Resolución de 2 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se publica el Convenio con la Universidad de Santiago de Compostela, para la creación de la «Cátedra de Memoria Democrática».",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25982",
+      "titulo": "Resolución de 20 de octubre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se autoriza la modificación de la aprobación de tipo de aparatos radiactivos de los equipos generadores de rayos X de la marca Dylog Italia SpA, para incluir el modelo Dymond DSV.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25983",
+      "titulo": "Resolución de 11 de noviembre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se autoriza la modificación de la aprobación de tipo de aparato radiactivo de los equipos generadores de rayos X de la marca Heuft, para modificar el rango de operación del modelo InLine II IX.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25984",
+      "titulo": "Resolución de 12 de noviembre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se autoriza la modificación de aprobación de tipo de aparato radiactivo de los equipos generadores de rayos X marca Mettler Toledo Safeline X-Ray Inspection System, para incluir los modelos X13 y X53.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25996",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Secretaría de Estado de Derechos Sociales, por la que se publica el Acuerdo del Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia de 28 de octubre de 2026, por el que se aprueba la distribución territorial de fondos para la concesión de subvenciones a los programas de interés general, con cargo a la asignación tributaria del 0,7%, del Impuesto sobre la Renta de las Personas Físicas y del Impuesto sobre Sociedades, para el año 2026.",
+      "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26089",
+      "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Instituto de las Mujeres, O.A., para la financiación y desarrollo del programa de formación de mujeres directivas «Talentia 360. Mujeres Directivas en las Fuerzas y Cuerpos de Seguridad del Estado».",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26096",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se publica el Convenio con la Universidad de La Laguna, para la creación de la «Cátedra de Memoria Democrática».",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26098",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Dirección General del Agua, por la que se publica el segundo Convenio con la Comunidad Foral de Navarra, para la ejecución y financiación del Canal de Navarra.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26100",
+      "titulo": "Resolución de 23 de noviembre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se autoriza la modificación de aprobación de tipo de aparato radiactivo de los equipos generadores de rayos X marca Tomra, para incluir la serie Tomra 5X, modelos 1000 y 570.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26114",
+      "titulo": "Resolución de 3 de diciembre de 2026, de la Tesorería General de la Seguridad Social, por la que se modifica el ámbito territorial de determinadas unidades de recaudación ejecutiva de la Seguridad Social.",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26142",
+      "titulo": "Resolución 420/38480/2026, de 1 de diciembre, de la Secretaría General Técnica, por la que se actualiza la categorización de los caballos a la que se refiere el Anexo único de la Orden DEF/344/2024, de 4 de abril, por la que se establecen los precios públicos del servicio de Cría Caballar de las Fuerzas Armadas.",
+      "departamento": "MINISTERIO DE DEFENSA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26144",
+      "titulo": "Resolución de 2 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica la Adenda modificativa al Acuerdo de encomienda de gestión del Consorcio de la Zona Franca de Cádiz a la Dirección General de la Guardia Civil, para la vigilancia y protección del recinto fiscal de la Zona Franca de Cádiz.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26149",
+      "titulo": "Resolución de 20 de noviembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se publica el Convenio con la Confederación Española de Cajas de Ahorros, para la realización de acciones conjuntas que faciliten la formación e inserción laboral de los deportistas de alto nivel y alto rendimiento en el marco del Programa de Atención al Deportista.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26164",
+      "titulo": "Resolución de 20 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción de la modificación de la línea aérea de transporte de energía eléctrica a 400 kV, Compostilla-Herrera, comprendida entre los apoyos T-452 y T-456, en Calahorra de Bohedo, Páramo de Boedo y Herrera de Pisuerga (Palencia), y se declara, en concreto, su utilidad pública.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40345",
+      "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Asturias sobre resolución del Secretario de Estado de Transportes y Movilidad Sostenible, por la que se aprueba el expediente de Información Pública del Estudio Informativo \"Acceso Norte a Oviedo\", clave: EI4-O-0023.",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40370",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para aprovechamiento de 0,85 l/s de agua procedente de cuatro (4) manantiales denominados San Miguel, situados en la parroquia de Crespos (San Xoán), término municipal de Padrenda (Ourense), con destino a abastecimiento del núcleo de San Roque de Crespos. Expediente: A/32/30475.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40371",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para aprovechamiento de 1,007 l/s de agua procedente de un pozo de barrena y un pozo artesano, situados en la parroquia de Verea (Santiago), término municipal de Verea (Ourense), con destino a usos ganadero y sanitario. Expediente: A/32/25974-1.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40458",
+      "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Madrid sobre Resolución del Ministerio de Transportes y Movilidad Sostenible por la que se aprueba el expediente de información pública y definitivamente el Proyecto de Trazado: \"Actuaciones para el desarrollo del plan de acción contra el ruido de la fase II en la autovía M -40 P.K. 23+350 a 46+150. Provincia de Madrid\". de clave 39-M-15090.",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40471",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para aprovechamiento de 0,158 l/s de agua de un manantial en Villar de Otero, T.M. de Vega de Espinareda (León), con destino a abastecimiento de Villar de Otero. Expediente: A/24/14104.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40477",
+      "titulo": "Anuncio de la Subdirección General de Energía Eléctrica por el que se da publicidad a la Resolución de la Dirección General de Política Energética y Minas por la que se acuerda la apertura del trámite de audiencia a los interesados en la elaboración de la propuesta de orden por la que se aprueba el reparto de las cantidades a financiar relativas al bono social y al coste del suministro de electricidad de los consumidores a que hacen referencia los artículos 52.4.j) y 52.4.k) de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico, correspondientes al año 2027.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40567",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del expediente de concesión para el aprovechamiento de 3,6 l/s de agua procedente de un pozo situado en la parcela 11 polígono 6, en Xemil, parroquia de Bretoña (Santa María) del término municipal de A Pastoriza (Lugo) para usos industriales.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40569",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del expediente de concesión para el aprovechamiento de 0,295 l/s de agua procedente de un pozo, en el lugar de Sestelo, parroquia Vilamaior de Negral (San Lourenzo), término municipal de Guntín (Lugo) para usos ganaderos y sanitarios.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40571",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para el aprovechamiento de 0,22 l/s de agua procedente de dos manantiales, en el lugar de A Meda, parroquia de Marcelle (San Miguel) en el término municipal de Monforte de Lemos (Lugo) para abastecimiento y usos ganaderos. A/27/27231.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40573",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para el aprovechamiento de 0,05 l/s de agua procedente de un manantial, sito en Espandariz, parroquia de Nocedo (San Lourenzo), en la margen derecha de la N-120 a la altura del P.K. 493,5, término municipal de Quiroga (Lugo), con destino a bastecimiento de una bodega. A/27/30326.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40575",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para el aprovechamiento de 126,68 l/s de agua procedente del río Ladra en el lugar de Cartel, parroquia de Martul (San Pedro), en el término municipal de Outeiro de Rei (Lugo) para abastecimiento, usos industriales y ganaderos. A/27/30844.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40576",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para el aprovechamiento de 0,1042 l/s de agua procedente de un manantial, en Os Carrelos, parroquia de Silvela (Santa María), en el término municipal de Friol (Lugo), con destino a usos domésticos y ganaderos. A/27/31583.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40582",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para el aprovechamiento de 0,106 l/s de agua procedente de un manantial, sito en la parroquia de Nocedo (San Lourenzo), en el término municipal de Quiroga (Lugo) para abastecimiento al lugar de Nocedo. A/27/33865.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40587",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del expediente de aprovechamiento de 0,7 l/s de agua del río Selmo en el paraje La Vega en Sobrado, con destino a riego, T.M. de Sobrado (León).",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-40588",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A. de competencia de proyectos de una solicitud de concesión de aguas públicas con destino a uso agropecuario regadíos con expediente 3766/1992-GR en los términos municipales de Vegas del Genil, Santa Fe y Granada (Granada).",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25631",
+      "titulo": "Corrección de errores de la Orden TRM/1034/2026, de 1 de octubre, por la que se establecen adaptaciones y concreciones relativas a las ayudas a los sectores del transporte terrestre por ferrocarril contempladas en el artículo 3 del Real Decreto-ley 9/2026, de 14 de abril, de medidas urgentes en materia de transporte, y en el artículo 28 del Real Decreto-ley 18/2026, de 29 de junio, por el que se adoptan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio, en materia de adecuación al régimen de ayudas de Estado.",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25633",
+      "titulo": "Orden CNU/1341/2026, de 27 de noviembre, por la que se establecen los requisitos para la verificación de los planes de estudios conducentes a la obtención de los títulos universitarios oficiales que habiliten para el ejercicio de la profesión de Dentista.",
+      "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25634",
+      "titulo": "Orden CNU/1342/2026, de 27 de noviembre, por la que se establecen los requisitos para la verificación de los planes de estudios conducentes a la obtención de los títulos universitarios oficiales que habiliten para el ejercicio de la profesión de Farmacéutico o Farmacéutica.",
+      "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25698",
+      "titulo": "Acuerdo de 24 de noviembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se dejan sin efecto los Acuerdos de especialización de los antiguos Juzgados de Familia que constituyen la actual Sección de Familia, Infancia y Capacidad del Tribunal de Instancia de Vitoria-Gasteiz.",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25699",
+      "titulo": "Acuerdo de 24 de noviembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de la Sala de Gobierno del Tribunal Superior de Justicia de la Región de Murcia de 27 de octubre de 2025, por el que se aprueban las normas de reparto de asuntos entre los Magistrados de la Sala de lo Civil y Penal para el año 2027.",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25700",
+      "titulo": "Resolución de 26 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica la Adenda del Convenio entre la Secretaría de Estado de Cooperación Internacional y la Universidad Politécnica de Madrid, para la colaboración en la realización de acciones sobre financiación del desarrollo sostenible.",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25702",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y La Liga Nacional de Fútbol Profesional, en materia de personas desaparecidas, para la sensibilización, prevención y protección de las personas mayores y menores en situación de especial vulnerabilidad.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25712",
+      "titulo": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Novasol Invest La Isla, SL, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías «Hibridación La Isla», de 16,5 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «La Isla», de 157,5 MW de potencia instalada, en Alcalá de Guadaíra (Sevilla).",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25713",
+      "titulo": "Resolución de 5 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Octante, SL, de autorización administrativa previa de las modificaciones, autorización administrativa de construcción y declaración, en concreto, de utilidad pública para el parque eólico Octante y sus infraestructuras de evacuación, en la provincia de Huesca.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25715",
+      "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Delta, de 14 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Delta, de 114,976 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba, Valluércanes y Cerezo de Río Tirón (Burgos).",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25716",
+      "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Gamma, de 63 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Gamma, de 140,127 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba y Briviesca (Burgos).",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25719",
+      "titulo": "Resolución de 27 de noviembre de 2026, del Instituto Nacional de las Artes Escénicas y de la Música, por la que se publica el Convenio con el Ayuntamiento de León, para la organización conjunta del «XXIV Ciclo de Músicas Históricas de León», el «XV Curso Internacional de Interpretación Vocal Barroca» y el «XVI curso de Extensión Universitaria al hilo del ciclo de Músicas Históricas de León», en el marco de la programación del Centro Nacional de Difusión Musical 2026-2027.",
+      "departamento": "MINISTERIO DE CULTURA",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25723",
+      "titulo": "Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Sanidad, por la que se publica la Adenda de prórroga y modificación del Convenio con el Consejo General de Colegios de Ópticos-Optometristas, por el que se regulan las condiciones de colaboración entre ambas partes en el marco del programa de ayudas directas para la obtención de equipos de ayuda visual dirigido a la población menor de dieciséis años inclusive con problemas de refracción.",
+      "departamento": "MINISTERIO DE SANIDAD",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25728",
+      "titulo": "Orden CNU/1345/2026, de 27 de noviembre, por la que se aprueban las bases reguladoras para la concesión de ayudas públicas correspondientes a varias de las actuaciones del Plan Estatal de Investigación Científica y Técnica y de Innovación 2024-2027, cuya gestión corresponde a la Agencia Espacial Española.",
+      "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25730",
+      "titulo": "Resolución de 26 de noviembre de 2026, del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la sede Española de la Fuente Europea de Neutrones por Espalación, por la que se publica el Convenio con la Fundación BCMaterials-Basque Center for Materials, Applications and Nanostructures, para la cooperación científica, técnica y tecnológica en ámbitos de interés común.",
+      "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25732",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Comunicación Empresarial y Medios Digitales/Bachelor in Business Communication and Digital Media.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25733",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Derecho.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25734",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Dirección y Gestión de la Ciberseguridad.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25735",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Diseño Digital y Multimedia/Bachelor in Digital and Multimedia Design.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25736",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Empresa y Tecnología/Bachelor in Business and Technology.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25737",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Filosofía, Política y Economía/Bachelor in Philosophy, Politics and Economics.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25738",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Ingeniería de la Energía/Bachelor in Energy Engineering.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25739",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Ingeniería Mecánica/Bachelor in Mechanical Engineering.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25740",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Formación del Profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanza de Idiomas.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25741",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Investigación para el Desarrollo de Competencias Steam (Ciencia, Tecnología, Ingeniería, Artes y Matemáticas).",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25742",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Ingeniería en Tecnologías Industriales/Bachelor in Industrial Technology Engineering.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25743",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Administración, Gestión y Contratación en el Ámbito Aeroespacial de la Defensa.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25744",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Conflictos y Crisis Internacionales/Master in International Conflicts and Crises.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25745",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Derecho Internacional Humanitario, Derechos Humanos y Derecho Operacional.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25746",
+      "titulo": "Resolución de 16 de noviembre de 2026, de la Universidad Europea de Canarias, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Administración y Dirección de Empresas.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25747",
+      "titulo": "Resolución de 16 de noviembre de 2026, de la Universidad Europea de Canarias, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Fundamentos de la Arquitectura.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25748",
+      "titulo": "Resolución de 16 de noviembre de 2026, de la Universidad Europea de Canarias, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Marketing.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25749",
+      "titulo": "Resolución de 16 de noviembre de 2026, de la Universidad Europea de Canarias, por la que se publica la modificación del plan de Máster Universitario en Energías Renovables.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25807",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado matriculado en el Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25808",
+      "titulo": "Orden EFD/1347/2026, de 27 de noviembre, por la que se homologa el plan de estudios del título de Máster en Enseñanzas Artísticas en Interpretación Musical Avanzada, de la Escuela Superior de Música Reina Sofía de Madrid.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25809",
+      "titulo": "Orden EFD/1348/2026, de 27 de noviembre, por la que se homologa el plan de estudios del título de Máster en Enseñanzas Artísticas en Práctica Coral: Interpretación e Investigación, de la Escuela Superior de Canto de Madrid.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25812",
+      "titulo": "Resolución de 26 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de generación fotovoltaica FV Lucero Fotovoltaicas I, FV Lucero Fotovoltaicas II y FV Lucero Fotovoltaicas III, en la provincia de Toledo y en la Comunidad de Madrid».",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25815",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Dirección General de Ordenación del Juego, por la que se publica la Adenda de prórroga al Convenio con la Comunidad Autónoma de Cantabria, para la interconexión automatizada de los correspondientes registros de interdicción de acceso al juego a través de una integración funcional y organizativa.",
+      "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25822",
+      "titulo": "Resolución de 30 de noviembre de 2026, del Consejo de Seguridad Nuclear, por la que se publica la Adenda de modificación y prórroga del Convenio con el Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P., Enusa Industrias Avanzadas, Universidad de Sevilla y Tecnatom, para el desarrollo del proyecto de I+D «Estudio de Técnicas Analíticas para la determinación de emisores alfa por espectrometría de masas y otros métodos de ensayo. Aplicación a la dosimetría de la exposición interna mediante bioensayos y a la vigilancia de área en el lugar de trabajo» (ALMAS).",
+      "departamento": "CONSEJO DE SEGURIDAD NUCLEAR",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25823",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Análisis de Negocios/Master in Business Analytics.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25824",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Desarrollo del Lenguaje y Dificultades de la Comunicación.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25825",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Estudios Avanzados en Altas Capacidades y Desarrollo del Talento.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25826",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Gestión, Planificación y Liderazgo Educativo.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-25827",
+      "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Lingüística Computacional.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    }
+  ],
+  "cambiosPromesas": [],
+  "cambiosIndicadores": [
+    {
+      "indicador": "prima-riesgo",
+      "antes": {
+        "valor": 54.2,
+        "periodo": "2026-12-03",
+        "publicado": "2026-12-05"
+      },
+      "despues": {
+        "valor": 54.6,
+        "periodo": "2026-12-10",
+        "publicado": "2026-12-13"
+      }
+    }
+  ],
+  "revisarAMano": [],
+  "avisos": [
+    "El prefiltro encontró 210 candidatas; solo se analizan las 100 con más puntuación.",
+    "BOE-A-2026-25717: texto recortado a 24.000 de 57.399 caracteres.",
+    "BOE-A-2026-25724: texto recortado a 24.000 de 62.523 caracteres.",
+    "BOE-A-2026-25725: texto recortado a 24.000 de 62.441 caracteres.",
+    "BOE-A-2026-25991: texto recortado a 24.000 de 34.080 caracteres.",
+    "BOE-B-2026-40375: texto recortado a 24.000 de 25.636 caracteres.",
+    "BOE-A-2026-25711: texto recortado a 24.000 de 26.995 caracteres.",
+    "BOE-A-2026-25810: texto recortado a 24.000 de 27.370 caracteres.",
+    "BOE-A-2026-25892: texto recortado a 24.000 de 24.146 caracteres.",
+    "BOE-A-2026-25902: texto recortado a 24.000 de 27.089 caracteres.",
+    "BOE-A-2026-25912: texto recortado a 24.000 de 29.574 caracteres.",
+    "BOE-A-2026-25913: texto recortado a 24.000 de 24.687 caracteres.",
+    "BOE-A-2026-25976: texto recortado a 24.000 de 27.572 caracteres.",
+    "BOE-A-2026-25977: texto recortado a 24.000 de 26.748 caracteres.",
+    "BOE-A-2026-25978: texto recortado a 24.000 de 27.501 caracteres.",
+    "BOE-A-2026-25996: texto recortado a 24.000 de 36.180 caracteres.",
+    "BOE-A-2026-26089: texto recortado a 24.000 de 27.191 caracteres.",
+    "BOE-A-2026-26096: texto recortado a 24.000 de 27.100 caracteres.",
+    "BOE-A-2026-26098: texto recortado a 24.000 de 27.765 caracteres.",
+    "BOE-A-2026-25633: texto recortado a 24.000 de 50.053 caracteres.",
+    "BOE-A-2026-25634: texto recortado a 24.000 de 58.513 caracteres.",
+    "BOE-A-2026-25702: texto recortado a 24.000 de 50.437 caracteres.",
+    "BOE-A-2026-25713: texto recortado a 24.000 de 25.795 caracteres.",
+    "BOE-A-2026-25715: texto recortado a 24.000 de 48.174 caracteres.",
+    "BOE-A-2026-25716: texto recortado a 24.000 de 47.978 caracteres.",
+    "BOE-A-2026-25719: texto recortado a 24.000 de 28.009 caracteres.",
+    "BOE-A-2026-25723: texto recortado a 24.000 de 106.027 caracteres.",
+    "BOE-A-2026-25728: texto recortado a 24.000 de 230.507 caracteres.",
+    "BOE-A-2026-25807: texto recortado a 24.000 de 263.725 caracteres.",
+    "BOE-A-2026-25812: texto recortado a 24.000 de 33.920 caracteres.",
+    "emisiones-gei: la fuente devuelve el periodo 2024, que no es posterior al actual (2025). No se cambia.",
+    "prima-riesgo: la fuente no da la fecha de publicación; se usa la de hoy (2026-12-13)."
+  ]
+}
