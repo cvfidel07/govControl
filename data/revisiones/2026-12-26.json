@@ -1,0 +1,871 @@
+{
+  "fecha": "2026-12-26",
+  "desde": "2026-12-20",
+  "hasta": "2026-12-26",
+  "modo": "suscripcion",
+  "modelo": "claude-opus-5-5",
+  "duracionSegundos": 91,
+  "diasConBoe": 6,
+  "disposicionesRevisadas": 590,
+  "candidatas": [
+    {
+      "boe": "BOE-A-2026-27038",
+      "titulo": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+      "departamento": "CORTES GENERALES",
+      "puntuacion": 6,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26906",
+      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Junta de Extremadura, para el desarrollo del Sistema de Información Urbana.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 5,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27015",
+      "titulo": "Resolución 420/38492/2026, de 15 de diciembre, de la Secretaría General Técnica, por la que se publica la Adenda de modificación y prórroga del Convenio con Ingeniería de Sistemas para la Defensa de España, para la realización de acciones conjuntas que impulsen la incorporación al mundo laboral de personal militar de tropa y marinería que mantienen una relación de servicios de carácter temporal con las Fuerzas Armadas y de los reservistas de especial disponibilidad.",
+      "departamento": "MINISTERIO DE DEFENSA",
+      "puntuacion": 5,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27232",
+      "titulo": "Resolución de 15 de diciembre de 2026, del Instituto de Mayores y Servicios Sociales, por la que se publica el Convenio con la Generalitat Valenciana, para el desarrollo del Marco de cooperación interadministrativa previsto en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia y para el establecimiento y financiación del nivel de protección acordado para el ejercicio 2026.",
+      "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27307",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad Autónoma de Aragón, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27308",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad Autónoma de Castilla-La Mancha, para el desarrollo del Sistema de Información Urbana.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 5,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27309",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad Autónoma de La Rioja, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27310",
+      "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad de Castilla y León, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27311",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Generalitat Valenciana, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27312",
+      "titulo": "Resolución de 15 de diciembre de 2026, del Instituto de Mayores y Servicios Sociales, por la que se publica el Convenio con la Comunidad Autónoma de Galicia, para el desarrollo del Marco de Cooperación Interadministrativa previsto en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia y para el establecimiento y financiación del nivel de protección acordado para el ejercicio 2026.",
+      "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42042",
+      "titulo": "Anuncio de la Dirección General del Agua con el que se inicia el periodo de consulta pública de los documentos denominados \"Propuesta de proyecto de Plan Hidrológico\", \"Propuesta de proyecto de Plan de Gestión del Riesgo de Inundación\" y \"Estudio Ambiental Estratégico conjunto\" referidos a los procesos de revisión de los citados instrumentos de planificación para el periodo 2028-2033, correspondientes a las demarcaciones hidrográficas del Cantábrico Occidental, Guadalquivir, Ceuta, Melilla y Júcar y a la parte española de las demarcaciones hidrográficas del Miño-Sil, Duero, Tajo, Guadiana, Ebro y Cantábrico Oriental (en el ámbito de competencia de la Administración General del Estado), y del documento \"Propuesta de proyecto de Plan de Gestión del Riesgo de Inundación\" correspondiente a la demarcación hidrográfica del Segura, junto con su \"Estudio Ambiental Estratégico\".",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 5,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27304",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Agencia de Información y Control Alimentarios, O.A., por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 661/2026, interpuesto ante el Tribunal Superior de Justicia de Andalucía, Ceuta y Melilla, Sala de lo Contencioso-Administrativo, sede en Granada.",
+      "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+      "puntuacion": 4,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42362",
+      "titulo": "Corrección de erratas de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica en Lleida, del Anuncio por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto del parque eólico denominado PE Conca de Barberà III, de 45 MW, sobre terreno en suelo no urbanizable, en los términos municipales de Montoliu de Segarra y Talavera, en la comarca de la Segarra, y Llorac, en la comarca de la Conca de Barberà (exp. FUE-2020-01814439) (DOGC núm. 9814, de 14.12.2026).",
+      "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+      "puntuacion": 4,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42363",
+      "titulo": "Resolución de la Dirección General de Energía, del Departament de Territori, Habitatge i Transició Ecològica de la Generalitat de Catalunya por la cual se otorga a Abio Espluga Senior SL, la autorización administrativa previa, autorización administrativa de construcción y declaración de utilidad pública del proyecto de la planta solar fotovoltaica denominada Agrovoltaica Espluga I de 2,220 MW de potencia instalada sobre terreno en suelo no urbanizable, y su infraestructura de evacuación con línea soterrada en 25 kV, en el término municipal de l'Espluga de Francolí, en la comarca de la Conca de Barberà (expte. FUE-2025-04315518; ref. 03252).",
+      "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+      "puntuacion": 4,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26656",
+      "titulo": "Acuerdo de Participación para la Encuesta Paris (Patient Reported Indicators Surveys), Encuesta de Resultados y Experiencias de Pacientes con Condiciones Crónicas, hecho en Madrid y París el 7, 28 de septiembre y 5 de octubre de 2026.",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26657",
+      "titulo": "Acuerdo suscrito entre el Ministerio del Interior del Reino de España y la Organización Internacional para las Migraciones (OIM) relativo a la realización de proyectos en las áreas temáticas de Retorno Voluntario Asistido y Reintegración y Gestión fronteriza integrada, hecho en Madrid el 3 y 4 de diciembre de 2026.",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26737",
+      "titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica la Adenda de prórroga del Convenio entre la Tesorería General de la Seguridad Social y el Organismo Autónomo Organismo Estatal Inspección de Trabajo y Seguridad Social, por el que se fija el marco de relaciones para intensificar y hacer más eficaz la colaboración recíproca.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26740",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre el Real Patronato sobre Discapacidad, O.A., el Consejo de Administración del Patrimonio Nacional y la Fundación ACS, para la ejecución de obras de mejora de la accesibilidad universal en el Palacio de la Zarzuela.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26901",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se declara Lugar de Memoria Democrática el «Municipio de Portbou».",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26902",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se declara Lugar de Memoria Democrática el «Campo Aragón».",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26903",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se declara Lugar de Memoria Democrática la «Cárcel de Yeserías».",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26907",
+      "titulo": "Resolución de 14 de diciembre de 2026, de la Secretaría General de Salud Digital, Información e Innovación del Sistema Nacional de Salud, por la que se publica el Convenio con la Comunidad Autónoma de Extremadura, para establecer las bases de la provisión de los Servicios Transfronterizos de Información de Sanidad Electrónica dentro de la eHealth Digital Service Infrastructure.",
+      "departamento": "MINISTERIO DE SANIDAD",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26915",
+      "titulo": "Orden DEF/1380/2026, de 17 de diciembre, por la que se modifica la Orden DEF/710/2020, de 27 de julio, por la que se desarrolla la organización básica del Estado Mayor de la Defensa.",
+      "departamento": "MINISTERIO DE DEFENSA",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26917",
+      "titulo": "Orden HAC/1382/2026, de 15 de diciembre, por la que se aprueba el modelo 576 «Impuesto Especial sobre Determinados Medios de Transporte. Autoliquidación», se determinan la forma y procedimiento para su presentación, y se modifican: la Orden EHA/1981/2005, de 21 de junio; Orden EHA/3851/2007, de 26 de diciembre; Orden EHA/3496/2009, de 17 de diciembre, y Orden HAC/171/2021, de 25 de febrero.",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26983",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Organismo Autónomo Mutualidad General Judicial, por la que se convocan Ayudas de los Programas del Plan de Atención Socio-Sanitaria para 2027.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27029",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se declara Lugar de Memoria Democrática la «Antigua Prisión Provincial de Cáceres».",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27099",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Gerencia del Consejo de Administración del Patrimonio Nacional, por la que se publica el Acuerdo del Consejo de Administración, por el que se regulan los precios públicos para el acceso y visita de los bienes que integran el Patrimonio Nacional.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27129",
+      "titulo": "Resolución de 14 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación extendida por el registrador mercantil y de bienes muebles I de Málaga, por la que se rechaza la solicitud de inscripción de escritura de elevación a público de acuerdos de disolución, nombramiento de liquidador y liquidación de una sociedad de responsabilidad limitada.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27131",
+      "titulo": "Resolución 420/38494/2026, de 15 de diciembre, de la Secretaría General Técnica, por la que se publica el Convenio con la Junta de Andalucía, por el que se especifican actuaciones para la financiación de inversiones destinadas a la implantación en la Ciudad de Córdoba de la Base Logística del Ejército de Tierra «General de Ejército Javier Varela».",
+      "departamento": "MINISTERIO DE DEFENSA",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27134",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Carballo, para la incorporación del Cuerpo de Policía Local al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27135",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Noia, para la incorporación del Cuerpo de Policía Local al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27136",
+      "titulo": "Resolución de 23 de noviembre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se autoriza la aprobación de tipo de aparato radiactivo del equipo generador de rayos X de Shenzhen Shenfei Electronic Technology, Co., Ltd., serie SF, modelos SF6040, SF6040D, SF6550, SF100100 y SF100100D.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27220",
+      "titulo": "Resolución 500/38497/2026, de 17 de diciembre, del Estado Mayor de la Defensa, por la que se publica el Acuerdo de encomienda de gestión al Instituto Nacional de Técnica Aeroespacial «Esteban Terradas», para la realización de actividades de carácter material y técnico.",
+      "departamento": "MINISTERIO DE DEFENSA",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27221",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y la Comunidad Autónoma de Canarias, para la incorporación de sus unidades competentes al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27222",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de As Pontes de García Rodríguez, para la incorporación de los Cuerpos de Policía Locales al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27235",
+      "titulo": "Acuerdo internacional administrativo entre el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación del Reino de España y la Escuela Superior del Personal del Sistema de las Naciones Unidas, hecho en Madrid el 17 de diciembre de 2026.",
+      "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27314",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio con la Universidad del País Vasco/Euskal Herriko Unibertsitatea, para la realización de prácticas académicas externas curriculares en la Intervención General de la Seguridad Social.",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-41859",
+      "titulo": "Resolución de la Tesorería General de la Seguridad Social por la que se anuncia primera subasta pública para la enajenación de inmuebles de su propiedad en la provincia de Barcelona, localidad Barcelona.",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-41860",
+      "titulo": "Resolución de la Dirección Provincial de la Tesorería General de la Seguridad Social de Bizkaia por la que se anuncia la segunda Subasta Pública para la enajenación de un inmueble de su propiedad en Bilbao (Bizkaia).",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-41998",
+      "titulo": "Resolución de la Dirección General de Trabajo por la que se anuncia la constitución de la asociación empresarial denominada AI Alianza Asociación Empresarial Para la Inteligencia Artificial en Pymes, en siglas AI-ALIANZA, con número de depósito 99106464.",
+      "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42005",
+      "titulo": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Cantábrico, O.A, de las resoluciones de los expedientes de concesiones otorgadas para aprovechamiento de agua en Asturias, Lugo y León.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42006",
+      "titulo": "Anuncio de la Subdirección General de Dominio Público Hidráulico e Infraestructuras de la Dirección General del Agua del Ministerio para la Transición Ecológica y el Reto Demográfico, relativo a la información pública del \"Proyecto de ampliación y mejora de la red de saneamiento a la EDAR de Albacete\" y de la relación de bienes y derechos afectados. Clave: 08.302-0224/2111.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42009",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para aprovechamiento de 0,2 l/s de agua procedente de un pozo de barrena situado en la parroquia de Sela (Santa María), término municipal de Arbo (Pontevedra), con destino a riego. Expediente: A/36/04041. Novación del expediente y modificación de características. Cambio de titularidad.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42014",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del expediente de concesión para el aprovechamiento de 0,147 l/s de agua procedente del manantial Augalevada, situado en la parroquia de Solbeira (Santo Adrao), término municipal de Viana do Bolo (Ourense), con destino a abastecimiento de población del núcleo de Seoane de Arriba.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42041",
+      "titulo": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Guadalquivir de información pública del procedimiento de autorización de producción y suministro de aguas regeneradas procedentes de la Estación Regeneradora de Agua situada en el término municipal de Torredelcampo (Jaén). Expediente de ref.: ERA0007/JA-373 /2024.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42164",
+      "titulo": "Extracto de la resolución por la que se hace público el acuerdo de 18 de diciembre de 2026 del Consejo de Administración del Consorcio de la Ciudad de Santiago de Compostela, por el que se modifica el acuerdo de 28 de septiembre de 2026, por el que se aprueban las bases reguladoras y la convocatoria de la subvención directa en especie para la reconstrucción del muro oeste del cementerio de San Domingos de Bonaval en 2026",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42190",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para aprovechamiento de 0,15 l/s de agua de un manantial (reguera do Xeixón), para abastecimiento de la localidad de Parajís en el T.M. de Balboa (León). Expediente: A/24/15931.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42191",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para aprovechamiento de 0,67 l/s de agua de un sondeo en Pumarín, T.M. de Balboa (León), con destino a abastecimiento de Pumarín. Expediente: A/24/15912.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42192",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para aprovechamiento de 0,485 l/s de agua de dos pozos situados en el paraje \"Las Matas\" en Vega de Espinareda, con destino a abastecimiento de Espinareda de Vega y El Espino, T.M. de Vega de Espinareda (León). Expediente: A/24/08468.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42193",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para aprovechamiento de 0,2 l/s de agua del río Sil en el paraje \"La Venta de las Perras\" en Villablino, con destino a riego, T.M. de Villablino (León). Expediente: A/24/16206.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42200",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., por el que se notifica la aprobación de los Cánones de Regulación y las Tarifas de Utilización del Agua correspondientes al año 2027 que el Organismo de Cuenca tiene la obligación de calcular.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42201",
+      "titulo": "Resolución de la Dirección Provincial de la Tesorería General de la Seguridad Social de Palencia por la que se anuncia segunda subasta pública mediante procedimiento abierto de bien inmueble de su propiedad.",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42202",
+      "titulo": "Resolución de la Dirección Provincial de la Tesorería General de la Seguridad Social de Palencia por la que se anuncia segunda subasta pública mediante procedimiento abierto de bien inmueble de su propiedad.",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42312",
+      "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Cataluña sobre resolución del Ministerio de Transportes y Movilidad Sostenible de aprobación del Expediente de información pública y definitiva del anteproyecto: Adecuación, reforma y conservación de la Autovía A-2. Tramo: Igualada a Martorell (del p.k. 550 al p.k. 562,5), de clave A0-B-0025.",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42355",
+      "titulo": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Cantábrico, O.A., de información pública de expediente de aprovechamiento de 765 m³/año de agua del arroyo Iturrega, afluente del río Cadagua, para riego de huerta y frutales, en Sodupe, T.M. de Güeñes (Bizkaia). (Expediente A/48/12791).",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42358",
+      "titulo": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Guadalquivir de información pública del procedimiento de autorización de producción y suministro de aguas regeneradas procedentes de la Estación Regeneradora de Agua situada en el término municipal de Villamanrique de la Condesa (Sevilla). Expediente de ref.: ERA0001/SE-385/2024.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42361",
+      "titulo": "Resolución de la Dirección Provincial de la Tesorería General de la Seguridad Social de Madrid por la que se anuncia subasta pública mediante procedimiento abierto de inmuebles, propiedad de la Tesorería General de la Seguridad Social, ubicados en la carretera M-119 (Camarma-Valdeavero), nº 21, de Alcalá de Henares (Madrid).",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26739",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio con el Instituto Nacional de Estadística, O.A., para la utilización de los registros administrativos de apoyo a la actividad judicial en la elaboración de estadísticas judiciales del Plan Estadístico Nacional.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26741",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y el Organismo Autónomo Instituto de la Juventud, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26742",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y la Agencia Española de Seguridad Alimentaria y Nutrición, O.A., para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26743",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y la Autoridad Portuaria de Barcelona, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26744",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y la Autoridad Portuaria de Málaga, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26745",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y la Autoridad Portuaria de Tarragona, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26746",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y Puertos del Estado, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26755",
+      "titulo": "Resolución de 3 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre el Servicio Público de Empleo Estatal, O.A., y la Generalitat de Cataluña, para el acceso e intercambio de información necesarios para el ejercicio de la función inspectora.",
+      "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26758",
+      "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulo de almacenamiento BAT Tagus, y su infraestructura de evacuación, para su hibridación con la planta fotovoltaica existente FV Tagus, en la provincia de Cáceres».",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26759",
+      "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Almacenamiento energético \"ALM Vadux Solar\", de 55 MW de potencia instalada de almacenamiento energético, y almacenamiento \"ALM Julben Solar\", de 61,5 MW de potencia instalada, y su infraestructura de evacuación, en la provincia de Castellón».",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26760",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Parque eólico Xescabarex, de 75 MW de potencia instalada, y su infraestructura de evacuación, ubicado en la provincia de Lugo».",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26761",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del «Proyecto de construcción para la mejora del abastecimiento a localidades con altas demandas estacionales y potencial turístico: Pasarón de la Vera (TM Pasarón, Cáceres)».",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26768",
+      "titulo": "Resolución de 11 de diciembre de 2026, de la Secretaría de Estado de Función Pública, por la que se publica el Convenio con la Agencia Estatal de Administración Digital, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» (GEISER) como aplicación integral de registro.",
+      "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26769",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Analítica de Negocios/Master in Business Analytics.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26770",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Ciberseguridad.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26771",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Cooperación Internacional para el Desarrollo.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26772",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Economía Global y Geopolítica/Master in Global Economy and Geopolitics.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26773",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Modelado de Información de Construcción (BIM).",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26774",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Sostenibilidad, Economía Circular y ESG/Master in Sustainability, Circular Economy and ESG.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26775",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Derecho del Urbanismo y Gestión Inmobiliaria.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26776",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Dirección y Gestión de Empresas de Moda/Master in Fashion Business Management.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26777",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Diseño de Espacios Comerciales.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26778",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Diseño de Espacios Hoteleros y Gastronómicos.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26779",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Diseño de Experiencia de Usuario (UX) y Diseño de Interfaz de Usuario (UI).",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26780",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Marketing Digital/Master in Digital Marketing.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26781",
+      "titulo": "Resolución de 4 de diciembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se publica la modificación del plan de estudios de Máster Universitario en Administración Sanitaria.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26785",
+      "titulo": "Real Decreto-ley 47/2026, de 21 de diciembre, de medidas urgentes en materia económica y empresarial.",
+      "departamento": "JEFATURA DEL ESTADO",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26786",
+      "titulo": "Real Decreto-ley 48/2026, de 21 de diciembre, para garantizar la prestación del servicio público encomendado a la Corporación Radio Televisión Española, S.A., S.M.E.",
+      "departamento": "JEFATURA DEL ESTADO",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26787",
+      "titulo": "Real Decreto-ley 49/2026, de 21 de diciembre, por el que se adoptan y se prorrogan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+      "departamento": "JEFATURA DEL ESTADO",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26893",
+      "titulo": "Resolución de 11 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26894",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26895",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26896",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26897",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26898",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Instituto de Educación Secundaria Leopoldo Queipo de Melilla.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26899",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Instituto de Educación Secundaria Rusadir de Melilla.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26908",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Desarrollo y Operaciones en la Nube.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26909",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Diseño de Espacios Exteriores y Paisajismo.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26910",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Propiedad Intelectual e Industrial.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26911",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Psicología del Trabajo y Recursos Humanos.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26912",
+      "titulo": "Recurso de inconstitucionalidad n.º 7784-2026, en relación con determinados preceptos de la Ley 5/2026, de 31 de julio, de medidas fiscales, de gestión administrativa y financiera y de organización de la Generalitat.",
+      "departamento": "TRIBUNAL CONSTITUCIONAL",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26913",
+      "titulo": "Recurso de inconstitucionalidad n.º 8285-2026, contra la Ley 5/2026, de 7 de julio, de reconocimiento del concebido en la aplicación de las medidas de apoyo a la familia en la Comunidad de Madrid.",
+      "departamento": "TRIBUNAL CONSTITUCIONAL",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-26914",
+      "titulo": "Cuestión de inconstitucionalidad n.º 7500-2026, en relación con el artículo 7.3 del Decreto-ley 9/2022, de 5 de julio, de medidas urgentes en materia de alquiler de vehículos con conductor, aprobado por el Gobierno de la Generalitat de Cataluña.",
+      "departamento": "TRIBUNAL CONSTITUCIONAL",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    }
+  ],
+  "cambiosPromesas": [],
+  "cambiosIndicadores": [
+    {
+      "indicador": "prima-riesgo",
+      "antes": {
+        "valor": 54.8,
+        "periodo": "2026-12-17",
+        "publicado": "2026-12-19"
+      },
+      "despues": {
+        "valor": 55.9,
+        "periodo": "2026-12-22",
+        "publicado": "2026-12-26"
+      }
+    }
+  ],
+  "revisarAMano": [],
+  "avisos": [
+    "El prefiltro encontró 160 candidatas; solo se analizan las 100 con más puntuación.",
+    "BOE-A-2026-27232: texto recortado a 24.000 de 47.871 caracteres.",
+    "BOE-A-2026-27307: texto recortado a 24.000 de 56.220 caracteres.",
+    "BOE-A-2026-27309: texto recortado a 24.000 de 56.259 caracteres.",
+    "BOE-A-2026-27310: texto recortado a 24.000 de 56.335 caracteres.",
+    "BOE-A-2026-27311: texto recortado a 24.000 de 56.059 caracteres.",
+    "BOE-A-2026-27312: texto recortado a 24.000 de 50.730 caracteres.",
+    "BOE-B-2026-42362: texto recortado a 24.000 de 30.639 caracteres.",
+    "BOE-A-2026-26656: texto recortado a 24.000 de 37.499 caracteres.",
+    "BOE-A-2026-26657: texto recortado a 24.000 de 111.595 caracteres.",
+    "BOE-A-2026-26907: texto recortado a 24.000 de 43.068 caracteres.",
+    "BOE-A-2026-26915: texto recortado a 24.000 de 25.323 caracteres.",
+    "BOE-A-2026-26917: texto recortado a 24.000 de 32.105 caracteres.",
+    "BOE-A-2026-26983: texto recortado a 24.000 de 31.620 caracteres.",
+    "BOE-A-2026-27099: texto recortado a 24.000 de 40.858 caracteres.",
+    "BOE-A-2026-27129: texto recortado a 24.000 de 45.024 caracteres.",
+    "BOE-A-2026-27131: texto recortado a 24.000 de 40.903 caracteres.",
+    "BOE-A-2026-27220: texto recortado a 24.000 de 41.098 caracteres.",
+    "BOE-A-2026-27221: texto recortado a 24.000 de 25.099 caracteres.",
+    "BOE-A-2026-26741: texto recortado a 24.000 de 36.511 caracteres.",
+    "BOE-A-2026-26742: texto recortado a 24.000 de 36.343 caracteres.",
+    "BOE-A-2026-26743: texto recortado a 24.000 de 36.719 caracteres.",
+    "BOE-A-2026-26744: texto recortado a 24.000 de 36.162 caracteres.",
+    "BOE-A-2026-26745: texto recortado a 24.000 de 36.603 caracteres.",
+    "BOE-A-2026-26746: texto recortado a 24.000 de 36.178 caracteres.",
+    "BOE-A-2026-26758: texto recortado a 24.000 de 61.921 caracteres.",
+    "BOE-A-2026-26759: texto recortado a 24.000 de 56.432 caracteres.",
+    "BOE-A-2026-26760: texto recortado a 24.000 de 86.875 caracteres.",
+    "BOE-A-2026-26761: texto recortado a 24.000 de 60.552 caracteres.",
+    "BOE-A-2026-26768: texto recortado a 24.000 de 36.752 caracteres.",
+    "BOE-A-2026-26787: texto recortado a 24.000 de 87.777 caracteres.",
+    "BOE-A-2026-26893: texto recortado a 24.000 de 264.057 caracteres.",
+    "BOE-A-2026-26894: texto recortado a 24.000 de 237.990 caracteres.",
+    "BOE-A-2026-26895: texto recortado a 24.000 de 263.672 caracteres.",
+    "BOE-A-2026-26896: texto recortado a 24.000 de 237.695 caracteres.",
+    "BOE-A-2026-26897: texto recortado a 24.000 de 264.212 caracteres.",
+    "BOE-A-2026-26898: texto recortado a 24.000 de 263.356 caracteres.",
+    "BOE-A-2026-26899: texto recortado a 24.000 de 262.879 caracteres.",
+    "emisiones-gei: la fuente devuelve el periodo 2024, que no es posterior al actual (2025). No se cambia.",
+    "prima-riesgo: la fuente no da la fecha de publicación; se usa la de hoy (2026-12-26)."
+  ]
+}
