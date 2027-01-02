@@ -1,0 +1,901 @@
+{
+  "fecha": "2027-01-02",
+  "desde": "2026-12-27",
+  "hasta": "2027-01-02",
+  "modo": "suscripcion",
+  "modelo": "claude-opus-5-5",
+  "duracionSegundos": 89,
+  "diasConBoe": 6,
+  "disposicionesRevisadas": 323,
+  "candidatas": [
+    {
+      "boe": "BOE-A-2026-27474",
+      "titulo": "Orden HAC/1396/2026, de 23 de diciembre, por la que se modifican la Orden HFP/816/2017, de 28 de agosto, por la que se aprueba el modelo 232 de declaración informativa de operaciones vinculadas y de operaciones y situaciones relacionadas con países o territorios calificados como paraísos fiscales; y la Orden HFP/1430/2021, de 20 de diciembre, por la que se aprueba el modelo 237 «Gravamen especial sobre beneficios no distribuidos por sociedades anónimas cotizadas de inversión en el mercado inmobiliario. Impuesto sobre Sociedades. Autoliquidación» y se determina forma y procedimiento para su presentación.",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "puntuacion": 5,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27588",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Ciudad de Ceuta, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27659",
+      "titulo": "Orden APA/1415/2026, de 22 de diciembre, por la que se definen el objeto, las producciones y los bienes asegurables, el ámbito de aplicación, las condiciones formales, los periodos de garantía, las fechas de suscripción y los precios unitarios del seguro de organizaciones de productores y cooperativas comprendido en el Cuadragésimo Octavo Plan de Seguros Agrarios Combinados.",
+      "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+      "puntuacion": 5,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27660",
+      "titulo": "Orden APA/1416/2026, de 22 de diciembre, por la que se definen las masas y producciones asegurables, las condiciones técnicas mínimas de forestación y cuidado de las masas, el ámbito de aplicación, los periodos de garantía, las fechas de suscripción y los precios unitarios del seguro de explotaciones forestales, comprendido en el Cuadragésimo Octavo Plan de Seguros Agrarios Combinados.",
+      "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+      "puntuacion": 5,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27661",
+      "titulo": "Orden APA/1417/2026, de 22 de diciembre, por la que se definen los bienes y los rendimientos asegurables, las condiciones técnicas mínimas de cultivo, el ámbito de aplicación, los periodos de garantía, las fechas de suscripción y los precios unitarios del seguro de explotaciones de cereza comprendidos en el Cuadragésimo Octavo Plan de Seguros Agrarios Combinados.",
+      "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27663",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad Autónoma de Extremadura, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27664",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad Autónoma del Principado de Asturias, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 5,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42932",
+      "titulo": "Anuncio de la Dirección General del Agua con el que se inicia el periodo de consulta pública de los documentos denominados \"Propuesta de proyecto de Plan Hidrológico\" y \"Estudio Ambiental Estratégico\" referidos al proceso de revisión del plan hidrológico de la demarcación hidrográfica del Segura para el periodo 2028-2033.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 5,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27456",
+      "titulo": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de 21 de diciembre de 2026, de la Sala de Gobierno del Tribunal Supremo, sobre composición y funcionamiento de la Sala del artículo 61 de la Ley Orgánica del Poder Judicial para el año 2027.",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "puntuacion": 4,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-107",
+      "titulo": "Acuerdo de 10 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se toma conocimiento del Acuerdo de la Sala de Gobierno del Tribunal Superior de Justicia de Andalucía, Ceuta y Melilla, de 3 de noviembre de 2026, en relación con lo acordado por el Plenillo de Magistrados de la Sala de lo Contencioso-Administrativo de fecha 24 de septiembre de 2026, sobre reparto de asuntos.",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "puntuacion": 4,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-155",
+      "titulo": "Resolución de 28 de diciembre de 2026, de la Presidencia de la Junta Electoral Central, por la que se publica el resumen de los resultados de las elecciones al Congreso de los Diputados y al Senado convocadas por Real Decreto 806/2026, de 5 de octubre, y celebradas el 29 de noviembre de 2026, conforme a las actas de escrutinio general y de proclamación de electos remitidas por las correspondientes Juntas Electorales Provinciales y por las Juntas Electorales de Ceuta y de Melilla.",
+      "departamento": "JUNTA ELECTORAL CENTRAL",
+      "puntuacion": 4,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-33",
+      "titulo": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se toma conocimiento del Acuerdo adoptado por la Sala de Gobierno del Tribunal Superior de Justicia de Andalucía, Ceuta y Melilla el 30 de noviembre de 2026, en relación con la actualización de la distribución de Consejerías.",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "puntuacion": 4,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-43021",
+      "titulo": "Extracto de la Orden de 29 de diciembre de 2026 por la que se convocan subvenciones para la financiación de proyectos innovadores para la transformación territorial y la lucha contra la despoblación, promovidos por entidades sin ánimo de lucro, durante el ejercicio de 2026",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 4,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27393",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección del Servicio de Planificación y Relaciones Institucionales de la Agencia Estatal de Administración Tributaria, por la que se publica la Adenda de modificación y prórroga del Convenio con el Consorcio de la Zona Especial Canaria, para el intercambio de información de carácter tributario.",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27396",
+      "titulo": "Resolución de 21 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, por la que se modifica la de 10 de febrero de 2023, por la que se aprueban las bases reguladoras de concesión de subvenciones en especie para la rehabilitación de locales comerciales en el casco histórico de Toledo.",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27398",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Torrejón de Ardoz, para la incorporación del Cuerpo de Policía Local al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27418",
+      "titulo": "Orden HAC/1394/2026, de 17 de diciembre, por la que se aprueban los precios medios de venta aplicables en la gestión del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, Impuesto sobre Sucesiones y Donaciones e Impuesto Especial sobre Determinados Medios de Transporte.",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27460",
+      "titulo": "Resolución de 21 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, por la que se modifica la de 22 de diciembre de 2021, por la que se aprueban las bases reguladoras en régimen de concurrencia competitiva para la concesión de subvenciones en especie, para la rehabilitación de edificios en el casco histórico de Toledo.",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27462",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Melide, para la incorporación de los Cuerpos de Policía Locales al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27464",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se publica el Convenio con el Instituto Social y Formativo de la Seguridad y de las Emergencias, para la realización de acciones conjuntas que faciliten la formación e inserción laboral de los deportistas de alto nivel y alto rendimiento en el marco del Programa de Atención al Deportista.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27467",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se publica el Convenio con la Comunidad Autónoma de Aragón, para la prestación del servicio telefónico de información, atención y asesoramiento jurídico en materia de violencia contra las mujeres.",
+      "departamento": "MINISTERIO DE IGUALDAD",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27583",
+      "titulo": "Resolución de 21 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, por la que se modifica la de 6 de julio de 2023, por la que se aprueban las bases reguladoras en régimen de concurrencia competitiva para la concesión de subvenciones en especie, para la rehabilitación de edificios catalogados como bien de interés cultural en la categoría de Monumentos en el casco histórico de Toledo.",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27584",
+      "titulo": "Orden INT/1412/2026, de 22 de diciembre, por la que se aprueba el Plan Estratégico de Subvenciones del Ministerio del Interior para el período 2027-2029.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27598",
+      "titulo": "Orden PJC/1413/2026, de 29 de diciembre, por la que se determina la aplicación del Real Decreto 1617/2007, de 7 de diciembre, por el que se establecen medidas para la mejora de la protección de los puertos y del transporte marítimo, al puerto de Ceuta respecto de las instalaciones que presten servicio a buques de pasaje de clase B dedicados al tráfico nacional.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27599",
+      "titulo": "Real Decreto 1108/2026, de 22 de diciembre, por el que se regula la concesión directa por el Servicio Público de Empleo Estatal, O.A., de subvenciones a determinadas corporaciones locales, no incluidas como destinatarias de las subvenciones directas previstas en el Real Decreto 608/2026, de 22 de julio, para financiar la contratación de personas desempleadas en labores de reconstrucción de las zonas dañadas por diversos fenómenos meteorológicos adversos, de especial afectación en municipios de las comunidades autónomas de Andalucía y Extremadura.",
+      "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27657",
+      "titulo": "Resolución de 17 de diciembre de 2026, conjunta de las Subsecretarías de Transportes y Movilidad Sostenible y de Hacienda, por la que se modifica la de 30 de octubre de 2026, sobre emisión y puesta en circulación de dos series de sellos de correo denominadas «Música.-2026. Robe» y «España Es.-2026. Vivienda, quinto pilar del estado del bienestar».",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27672",
+      "titulo": "Resolución de 29 de diciembre de 2026, de la Subsecretaría, por la que se publica el Acuerdo de encomienda de gestión a la Gerencia de Informática de la Seguridad Social, en relación con actuaciones de la Subdirección General de Tecnologías de la Información y las Comunicaciones.",
+      "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-135",
+      "titulo": "Orden DEF/1418/2026, de 16 de diciembre, por la que se califica de interés general, por afectar directamente a la Defensa Nacional, las obras relativas al proyecto «Campo de Pruebas Avanzadas del Centro Tecnológico de Desarrollo y Experimentación», localizado en el término municipal de Jaén.",
+      "departamento": "MINISTERIO DE DEFENSA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-136",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Calvià, para la incorporación del Cuerpo de Policía Local al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-137",
+      "titulo": "Resolución de 23 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Arona, para la incorporación del Cuerpo de Policía Local al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-144",
+      "titulo": "Resolución de 17 de diciembre de 2026, conjunta de las Subsecretarías de Transportes y Movilidad Sostenible y de Hacienda, sobre emisión y puesta en circulación de cuatro series de sellos de correo denominadas «Efemérides.-2027. 50 aniversario de España en el Consejo de Europa. 1977-2027», «Cuerpos de la Administración del Estado.-2027. Cuerpo de Ingenieros Aeronáuticos», «Turismo.-2027. Visit Spain y Spain» y «España es.-2027. Memoria democrática».",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-146",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se publica el Convenio con la Universidad Internacional de La Rioja, para la realización de acciones conjuntas que faciliten la formación e inserción laboral de los deportistas de alto nivel y alto rendimiento en el marco del Programa de Atención al Deportista.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-147",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se publica el Convenio con la Universidad Tecnológica Atlántico Mediterráneo, para la realización de acciones conjuntas que faciliten la formación e inserción laboral de los deportistas de alto nivel y alto rendimiento en el marco del Programa de Atención al Deportista.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-69",
+      "titulo": "Resolución de 17 de diciembre de 2026, conjunta de las Subsecretarías de Transportes y Movilidad Sostenible y de Hacienda, sobre emisión y puesta en circulación de dos series de sellos de correo denominadas «Serie bàsica. - 2027. Bandera y Escudo. Principat d'Andorra» y «Museus. - 2027. Creu espinosa de Sant Serni de Nagol. Principat d'Andorra».",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-71",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se publica el Convenio con el Centro de Formación Instituto Format, para la realización de acciones conjuntas que faciliten la formación e inserción laboral de los deportistas de alto nivel y alto rendimiento en el marco del Programa de Atención al Deportista.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-75",
+      "titulo": "Resolución de 23 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio con la Federación de Sindicatos Independientes de Enseñanza del Estado Español, en materia de formación permanente del profesorado.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-76",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Dirección General del Agua, por la que se publica el Convenio con la Generalitat de Cataluña, para la financiación y construcción de las ITAM de Tordera II Foix.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2027-77",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Confederación Hidrográfica del Miño-Sil, O.A., por la que se publica el Convenio con la Asociación de Traídas de Agua, para la realización de un estudio sobre el régimen económico del uso del agua.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42744",
+      "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Madrid sobre resolución del Ministerio de Transportes y Movilidad Sostenible por la que se aprueba el expediente de información pública y definitivamente el Estudio Puntual de Delimitación de Tramo Urbano y establecimiento de nueva línea límite de edificación en el tramo de la A-6 a la altura del p.k. 17+650 colindante con la parcela de referencia catastral 7122130VK2862S0001SI y dirección postal C/ Faro nº4, en el término municipal de Las Rozas (Madrid).",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42767",
+      "titulo": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Cantábrico, O.A., de información pública de expediente de modificación de características de la concesión de 0,0228 l/s de agua del manantial Riega El Pontón, en La Grandiella (Tanes), T.M. de Caso (Asturias), con destino a riego y uso doméstico sin consumo humano. (A/33/37557).",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42912",
+      "titulo": "Extracto del Acuerdo de 23 de noviembre de 2026 de la Comisión Ejecutiva del Patronato de la Fundación Víctimas del Terrorismo -FVT- por el que se convocan las ayudas en colaboración para la participación por parte de la Fundación Víctimas del Terrorismo en proyectos de apoyo a las víctimas del terrorismo -Ejercicio 2027- desarrollados por otras entidades, organismos e instituciones, cuyos fines sean compatibles con los de la FVT",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42924",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para aprovechamiento de 2,31 l/s de agua del río Cabrera, en Nogar, T.M. de Castrillo de Cabrera (León), con destino a riego. Expediente: A/24/07475.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42925",
+      "titulo": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Cantábrico, O.A, de las resoluciones de los expedientes de concesiones otorgadas para aprovechamiento de agua en Asturias y Lugo.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42928",
+      "titulo": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Guadalquivir de información pública del procedimiento de autorización de producción y suministro de aguas regeneradas procedentes de la Estación Regeneradora de Agua situada en el término municipal de Villacarrillo (Jaén). Expediente de ref.: ERA0008/JA-414 /2023.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42931",
+      "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de una solicitud de transferencia de titularidad y modificación de características de concesión de aguas superficiales, con destino a uso Agropecuarios – Regadíos, mediante una toma, en el término municipal de Villanueva del Arzobispo (Jaén). Expediente 2490/2007-JA.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42933",
+      "titulo": "Anuncio de la Subdirección General de Energía Eléctrica, por el que se da publicidad a la Resolución por la que se extingue la habilitación para el ejercicio de la actividad de comercialización de energía eléctrica a la empresa Lady Warsaw Investment, S.L. (R2-1075) y se traspasan sus clientes a un comercializador de referencia y se determinan las condiciones de suministro a dichos clientes.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42934",
+      "titulo": "Anuncio de la Subdirección General de Energía Eléctrica, por el que se da publicidad a la Resolución por la que se extingue la habilitación para el ejercicio de la actividad de comercialización de energía eléctrica a la empresa Energía Gas Al-Andalus, S.L. (R2-1129) y se traspasan sus clientes a un comercializador de referencia y se determinan las condiciones de suministro a dichos clientes.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-B-2026-42935",
+      "titulo": "Extracto de la Resolución de 22 de diciembre de 2026, de la Secretaría de Estado de Vivienda y Agenda Urbana, por la que se convocan los premios de la Casa de la Arquitectura correspondientes al año 2027.",
+      "departamento": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+      "puntuacion": 3,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27392",
+      "titulo": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de la Sala de Gobierno del Tribunal Superior de Justicia de Illes Balears de 4 de noviembre de 2026, modificando las normas de reparto de la Sala de lo Social.",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27394",
+      "titulo": "Resolución de 21 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, sobre delegación de competencias.",
+      "departamento": "MINISTERIO DE HACIENDA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27399",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría General de Instituciones Penitenciarias y la Federación de Centros Xuvenís Don Bosco de Galicia, para el cumplimiento de las penas de trabajos en beneficio de la comunidad.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27400",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General de Transporte Terrestre, por la que se autoriza la prórroga para la aplicación de bonificaciones temporales en determinados trayectos de la autopista de peaje R-2 Madrid-Guadalajara por la Sociedad Estatal de Infraestructuras del Transporte Terrestre, S.M.E., SA.",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27401",
+      "titulo": "Resolución de 6 de noviembre de 2026, del Centro Nacional de Información Geográfica, O.A., por la que se fijan los precios públicos que han de regir en la distribución de productos, publicaciones y prestación de servicios de carácter geográfico.",
+      "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27405",
+      "titulo": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Actuaciones de ampliación y mejora de plataforma y electrificación en la línea convencional Murcia mercancías-Águilas, tramo Pulpí-Águilas».",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27406",
+      "titulo": "Resolución de 17 de diciembre de 2026, de ICEX España Exportación e Inversiones, E.P.E., por la que se publica el Convenio con Landaluz Asociación Empresarial Clúster Agroalimentario de Andalucía, para la organización de la extensión de misión inversa de compradores y/o prescriptores de opinión del sector alimentos y bebidas a celebrar en la Comunidad Autónoma de Andalucía.",
+      "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27407",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Secretaría General del Tesoro y Financiación Internacional, por la que se publica el tipo de interés efectivo anual para el primer trimestre natural del año 2027, a efectos de calificar tributariamente a determinados activos financieros.",
+      "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27409",
+      "titulo": "Resolución de 17 de diciembre de 2026, del Organismo Autónomo Agencia Española de Seguridad Alimentaria y Nutrición, por la que se publica la Adenda de modificación y prórroga del Acuerdo de encomienda de gestión con la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., para la realización de las actividades de Laboratorio Nacional de Referencia de contaminantes orgánicos persistentes.",
+      "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27411",
+      "titulo": "Orden CNU/1393/2026, de 20 de diciembre, por la que se convoca la evaluación por los méritos investigadores o de transferencia del conocimiento del personal investigador funcionario de las escalas científicas de los Organismos Públicos de Investigación de la Administración General del Estado por la actividad realizada hasta el 31 de diciembre de 2026.",
+      "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27412",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establecen y publican, a los efectos de lo dispuesto en el artículo 34 del Real Decreto-ley 6/2000, de 23 de junio, las relaciones de operadores principales en los sectores energéticos.",
+      "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27413",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establecen y publican, a los efectos de lo dispuesto en la disposición adicional tercera del Real Decreto-ley 6/2000, de 23 de junio, las relaciones de operadores dominantes en los sectores energéticos.",
+      "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27414",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Consejería de Cultura, Política Llingüística y Deporte, por la que se incoa expediente para la declaración de la Danza en Asturias como bien de interés cultural de carácter inmaterial.",
+      "departamento": "COMUNIDAD AUTÓNOMA DEL PRINCIPADO DE ASTURIAS",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27417",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Universidad Rey Juan Carlos, por la que se publica la modificación del plan de estudios de Máster Universitario en Psicología General Sanitaria.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27420",
+      "titulo": "Ley 15/2026, de 6 de noviembre, de actualización de la legislación con relación a los términos empleados para referirse a las personas con discapacidad.",
+      "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27421",
+      "titulo": "Ley 16/2026, de 20 de noviembre, de protección de la agricultura profesional directa.",
+      "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27422",
+      "titulo": "Ley 8/2026, de 4 de noviembre, por la que se modifica la Ley 1/1999, de 12 de marzo, de Ordenación del Turismo de la Comunidad de Madrid.",
+      "departamento": "COMUNIDAD DE MADRID",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27423",
+      "titulo": "Ley 9/2026, de 11 de noviembre, de la Abogacía General de la Comunidad de Madrid.",
+      "departamento": "COMUNIDAD DE MADRID",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27455",
+      "titulo": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de 21 de diciembre de 2026, de la Sala de Gobierno del Tribunal Supremo, sobre composición de la Sección de Admisión de la Sala Tercera del Tribunal Supremo con efectos del día 22 de enero de 2027 y hasta el 22 de julio de 2027.",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27457",
+      "titulo": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de 21 de diciembre de 2026, de la Sala de Gobierno del Tribunal Supremo, sobre composición y funcionamiento de las Salas y Secciones del Tribunal Supremo y asignación de ponencias para el año judicial 2027.",
+      "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27461",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría General de Instituciones Penitenciarias y la Federación Impulsa Igualtat Illes Balears, para el cumplimiento de las penas de trabajos en beneficio de la comunidad.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27463",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica la Adenda de prórroga al Convenio entre el Ayuntamiento de Albacete y la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, para la colaboración en el ámbito de la inserción sociolaboral de las personas en situación de privación de libertad.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27465",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Instituto de Educación Secundaria Rusadir de Melilla.",
+      "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27469",
+      "titulo": "Resolución de 24 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 24 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+      "departamento": "BANCO DE ESPAÑA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27470",
+      "titulo": "Resolución de 28 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 28 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+      "departamento": "BANCO DE ESPAÑA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27471",
+      "titulo": "Resolución de 23 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establecen los valores de los peajes de acceso a las redes de transporte y distribución de electricidad de aplicación a partir del 1 de enero de 2027.",
+      "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27472",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la base de retribución definitiva del operador del sistema eléctrico correspondiente al periodo regulatorio 2026-2028, así como la cuantía de retribución para 2027 y los precios a repercutir a los agentes para su financiación.",
+      "departamento": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27475",
+      "titulo": "Orden INT/1397/2026, de 23 de diciembre, por la que se establecen las condiciones de colaboración para la prestación de servicios comunes por los Cuerpos de Policía Local dependientes de municipios limítrofes pertenecientes a la misma Comunidad Autónoma.",
+      "departamento": "MINISTERIO DEL INTERIOR",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27477",
+      "titulo": "Resolución de 23 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publica la tarifa de último recurso de gas natural.",
+      "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27478",
+      "titulo": "Real Decreto 1110/2026, de 28 de diciembre, por el que se aprueba el Programa anual 2027 del Plan Estadístico Nacional 2025-2028.",
+      "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27586",
+      "titulo": "Resolución de 9 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de la Comisión Paritaria en materia de retribuciones en la Comunidad Autónoma de las Islas Baleares, la Comunidad Autónoma del Principado de Asturias y la Comunidad de Madrid, del VII Convenio colectivo de empresas de enseñanza privada sostenidas total o parcialmente con fondos públicos.",
+      "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27587",
+      "titulo": "Resolución de 29 de diciembre de 2026, de la Secretaría de Estado de Política Territorial, por la que se acuerda la asignación de las subvenciones para la recuperación de daños en infraestructuras municipales y red viaria provincial e insular, previstas en el apartado tercero del Acuerdo del Consejo de Ministros de 10 de febrero de 2026, en el que se declara zona afectada gravemente por una emergencia de protección civil el territorio afectado por las inundaciones y otros sucesos acaecidos entre el 10 de noviembre de 2025 y el 9 de febrero de 2026.",
+      "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27591",
+      "titulo": "Resolución de 23 de diciembre de 2026, de la Secretaría General del Tesoro y Financiación Internacional, por la que se publica el tipo legal de interés de demora aplicable a las operaciones comerciales durante el primer semestre natural del año 2027.",
+      "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27593",
+      "titulo": "Resolución de 17 de diciembre de 2026, del Banco de España, por la que se publica el alta en el Registro de entidades de crédito de Unicredit, S.p.A., II, Sucursal en España.",
+      "departamento": "BANCO DE ESPAÑA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27594",
+      "titulo": "Resolución de 17 de diciembre de 2026, del Banco de España, por la que se publica la baja en el Registro de entidades de crédito de Unicredit, NV/SA, Sucursal en España.",
+      "departamento": "BANCO DE ESPAÑA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27595",
+      "titulo": "Resolución de 17 de diciembre de 2026, del Banco de España, por la que se publica la baja en el Registro de entidades de crédito de Unicredit, S.p.A., Sucursal en España.",
+      "departamento": "BANCO DE ESPAÑA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27596",
+      "titulo": "Resolución de 29 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 29 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+      "departamento": "BANCO DE ESPAÑA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27600",
+      "titulo": "Sentencia de 2 de diciembre de 2026, de la Sala Tercera del Tribunal Supremo, que estima parcialmente el recurso contencioso-administrativo 1/175/2024, interpuesto por la representación de Iberenergia, SAU, contra el Acuerdo del Consejo de Ministros de 27 de diciembre de 2023, por el que se aprueba el 7.º Plan General de Residuos Radiactivos.",
+      "departamento": "TRIBUNAL SUPREMO",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27601",
+      "titulo": "Ley Foral 18/2026, de 23 de noviembre, de Industria y de Fomento Empresarial.",
+      "departamento": "COMUNIDAD FORAL DE NAVARRA",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27602",
+      "titulo": "Ley Foral 19/2026, de 23 de noviembre, por la que se modifica la Ley Foral 14/2007, de 4 de abril, del Patrimonio de Navarra.",
+      "departamento": "COMUNIDAD FORAL DE NAVARRA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27603",
+      "titulo": "Ley Foral 20/2026, de 23 de noviembre, de reconocimiento y reparación de las víctimas del terrorismo.",
+      "departamento": "COMUNIDAD FORAL DE NAVARRA",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27653",
+      "titulo": "Resolución de 22 de diciembre de 2026, del Organismo Autónomo Mutualidad General Judicial, por la que se publica el Concierto para el aseguramiento del acceso a la asistencia sanitaria en territorio nacional al colectivo protegido por la misma durante el año 2027.",
+      "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27668",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Secretaría de Estado de Comercio, por la que se reconoce la categoría de entidades colaboradoras a Asociaciones y Federaciones de Exportadores.",
+      "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27669",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Secretaría de Estado de Comercio, por la que se revoca el reconocimiento como entidades colaboradoras a Asociaciones y Federaciones de Exportadores.",
+      "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27674",
+      "titulo": "Resolución de 30 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 30 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+      "departamento": "BANCO DE ESPAÑA",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27675",
+      "titulo": "Acuerdo 161/2026, de 3 de diciembre, de la Junta de Castilla y León, por el que se aprueba el cambio de denominación del municipio de Alcocero de Mola (Burgos) por el de Alcocero.",
+      "departamento": "COMUNIDAD DE CASTILLA Y LEÓN",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27676",
+      "titulo": "Resolución de 17 de diciembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se delegan competencias.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": true,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27677",
+      "titulo": "Resolución de 19 de octubre de 2026, de la Universidad de Vic-Universidad Central de Catalunya, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Administración y Dirección de Empresas.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27678",
+      "titulo": "Resolución de 19 de octubre de 2026, de la Universidad de Vic-Universidad Central de Catalunya, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Biología.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27679",
+      "titulo": "Resolución de 19 de octubre de 2026, de la Universidad de Vic-Universidad Central de Catalunya, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Biotecnología.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27680",
+      "titulo": "Resolución de 19 de octubre de 2026, de la Universidad de Vic-Universidad Central de Catalunya, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Derecho.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    },
+    {
+      "boe": "BOE-A-2026-27681",
+      "titulo": "Resolución de 19 de octubre de 2026, de la Universidad de Vic-Universidad Central de Catalunya, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Marketing y Comunicación Empresarial.",
+      "departamento": "UNIVERSIDADES",
+      "puntuacion": 2,
+      "recortada": false,
+      "coincidencias": []
+    }
+  ],
+  "cambiosPromesas": [],
+  "cambiosIndicadores": [
+    {
+      "indicador": "inflacion-ipc",
+      "antes": {
+        "valor": 4.1,
+        "periodo": "2026-11",
+        "publicado": "2026-11-27"
+      },
+      "despues": {
+        "valor": 3.5,
+        "periodo": "2026-12",
+        "publicado": "2027-01-02"
+      }
+    },
+    {
+      "indicador": "precio-electricidad",
+      "antes": {
+        "valor": 167.89,
+        "periodo": "2026-11",
+        "publicado": "2026-11-29"
+      },
+      "despues": {
+        "valor": 165.78,
+        "periodo": "2026-12",
+        "publicado": "2026-12-31"
+      }
+    },
+    {
+      "indicador": "prima-riesgo",
+      "antes": {
+        "valor": 55.9,
+        "periodo": "2026-12-22",
+        "publicado": "2026-12-26"
+      },
+      "despues": {
+        "valor": 56.8,
+        "periodo": "2026-12-29",
+        "publicado": "2027-01-02"
+      }
+    },
+    {
+      "indicador": "renovables",
+      "antes": {
+        "valor": 54.1,
+        "periodo": "2026-11",
+        "publicado": "2026-11-11"
+      },
+      "despues": {
+        "valor": 48,
+        "periodo": "2026-12",
+        "publicado": "2026-12-11"
+      }
+    }
+  ],
+  "revisarAMano": [],
+  "avisos": [
+    "El prefiltro encontró 157 candidatas; solo se analizan las 100 con más puntuación.",
+    "BOE-A-2026-27588: texto recortado a 24.000 de 55.394 caracteres.",
+    "BOE-A-2026-27661: texto recortado a 24.000 de 52.139 caracteres.",
+    "BOE-A-2026-27663: texto recortado a 24.000 de 56.597 caracteres.",
+    "BOE-A-2026-27664: texto recortado a 24.000 de 56.773 caracteres.",
+    "BOE-A-2026-27418: texto recortado a 24.000 de 3.695.398 caracteres.",
+    "BOE-A-2026-27467: texto recortado a 24.000 de 28.925 caracteres.",
+    "BOE-A-2026-27599: texto recortado a 24.000 de 56.055 caracteres.",
+    "BOE-A-2026-27672: texto recortado a 24.000 de 25.042 caracteres.",
+    "BOE-A-2027-71: texto recortado a 24.000 de 29.450 caracteres.",
+    "BOE-A-2027-76: texto recortado a 24.000 de 26.934 caracteres.",
+    "BOE-A-2027-77: texto recortado a 24.000 de 30.407 caracteres.",
+    "BOE-A-2026-27405: texto recortado a 24.000 de 124.744 caracteres.",
+    "BOE-A-2026-27406: texto recortado a 24.000 de 43.544 caracteres.",
+    "BOE-A-2026-27414: texto recortado a 24.000 de 31.452 caracteres.",
+    "BOE-A-2026-27420: texto recortado a 24.000 de 44.790 caracteres.",
+    "BOE-A-2026-27422: texto recortado a 24.000 de 43.257 caracteres.",
+    "BOE-A-2026-27423: texto recortado a 24.000 de 43.984 caracteres.",
+    "BOE-A-2026-27457: texto recortado a 24.000 de 73.395 caracteres.",
+    "BOE-A-2026-27465: texto recortado a 24.000 de 263.200 caracteres.",
+    "BOE-A-2026-27471: texto recortado a 24.000 de 30.959 caracteres.",
+    "BOE-A-2026-27478: texto recortado a 24.000 de 722.622 caracteres.",
+    "BOE-A-2026-27586: texto recortado a 24.000 de 32.384 caracteres.",
+    "BOE-A-2026-27587: texto recortado a 24.000 de 106.129 caracteres.",
+    "BOE-A-2026-27601: texto recortado a 24.000 de 245.466 caracteres.",
+    "BOE-A-2026-27603: texto recortado a 24.000 de 68.699 caracteres.",
+    "BOE-A-2026-27653: texto recortado a 24.000 de 343.384 caracteres.",
+    "BOE-A-2026-27676: texto recortado a 24.000 de 24.884 caracteres.",
+    "emisiones-gei: la fuente devuelve el periodo 2024, que no es posterior al actual (2025). No se cambia.",
+    "inflacion-ipc: la fuente no da la fecha de publicación; se usa la de hoy (2027-01-02).",
+    "prima-riesgo: la fuente no da la fecha de publicación; se usa la de hoy (2027-01-02)."
+  ]
+}
